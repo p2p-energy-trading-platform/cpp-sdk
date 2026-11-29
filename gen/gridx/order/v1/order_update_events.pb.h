@@ -59,6 +59,8 @@ extern const ::google::protobuf::internal::DescriptorTable descriptor_table_grid
 namespace gridx {
 namespace order {
 namespace v1 {
+enum OrderUpdateReason : int;
+extern const uint32_t OrderUpdateReason_internal_data_[];
 enum OrderUpdateType : int;
 extern const uint32_t OrderUpdateType_internal_data_[];
 class OrderUpdated;
@@ -75,6 +77,9 @@ extern const OrderUpdatedGlobalsTypeInternal OrderUpdated_globals_;
 namespace google {
 namespace protobuf {
 template <>
+internal::EnumTraitsT<::gridx::order::v1::OrderUpdateReason_internal_data_>
+    internal::EnumTraitsImpl::value<::gridx::order::v1::OrderUpdateReason>;
+template <>
 internal::EnumTraitsT<::gridx::order::v1::OrderUpdateType_internal_data_>
     internal::EnumTraitsImpl::value<::gridx::order::v1::OrderUpdateType>;
 }  // namespace protobuf
@@ -90,6 +95,7 @@ enum OrderUpdateType : int {
   ORDER_UPDATE_TYPE_FILLED = 3,
   ORDER_UPDATE_TYPE_CANCELLED = 4,
   ORDER_UPDATE_TYPE_EXPIRED = 5,
+  ORDER_UPDATE_TYPE_REJECTED = 6,
   OrderUpdateType_INT_MIN_SENTINEL_DO_NOT_USE_ =
       ::std::numeric_limits<::int32_t>::min(),
   OrderUpdateType_INT_MAX_SENTINEL_DO_NOT_USE_ =
@@ -100,11 +106,11 @@ extern const uint32_t OrderUpdateType_internal_data_[];
 inline constexpr OrderUpdateType OrderUpdateType_MIN =
     static_cast<OrderUpdateType>(0);
 inline constexpr OrderUpdateType OrderUpdateType_MAX =
-    static_cast<OrderUpdateType>(5);
+    static_cast<OrderUpdateType>(6);
 [[nodiscard]] inline bool OrderUpdateType_IsValid(int value) {
-  return 0 <= value && value <= 5;
+  return 0 <= value && value <= 6;
 }
-inline constexpr int OrderUpdateType_ARRAYSIZE = 5 + 1;
+inline constexpr int OrderUpdateType_ARRAYSIZE = 6 + 1;
 [[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
 OrderUpdateType_descriptor();
 [[nodiscard]] inline auto ProtobufInternalGetEnumDescriptor(OrderUpdateType) {
@@ -119,12 +125,58 @@ template <typename T>
 }
 template <>
 [[nodiscard]] inline const ::std::string& OrderUpdateType_Name(OrderUpdateType value) {
-  return ::google::protobuf::internal::NameOfDenseEnum<OrderUpdateType_descriptor, 0, 5>(
+  return ::google::protobuf::internal::NameOfDenseEnum<OrderUpdateType_descriptor, 0, 6>(
       static_cast<int>(value));
 }
 [[nodiscard]] inline bool OrderUpdateType_Parse(
     ::absl::string_view name, OrderUpdateType* PROTOBUF_NONNULL value) {
   return ::google::protobuf::internal::ParseNamedEnum<OrderUpdateType>(OrderUpdateType_descriptor(), name,
+                                           value);
+}
+enum OrderUpdateReason : int {
+  ORDER_UPDATE_REASON_UNSPECIFIED = 0,
+  ORDER_UPDATE_REASON_USER_REQUEST = 1,
+  ORDER_UPDATE_REASON_NO_LIQUIDITY = 2,
+  ORDER_UPDATE_REASON_IOC_REMAINDER = 3,
+  ORDER_UPDATE_REASON_SLOT_ENDED = 4,
+  ORDER_UPDATE_REASON_ORDER_EXPIRED = 5,
+  ORDER_UPDATE_REASON_INVALID_ORDER = 6,
+  ORDER_UPDATE_REASON_UNKNOWN_ORDER = 7,
+  OrderUpdateReason_INT_MIN_SENTINEL_DO_NOT_USE_ =
+      ::std::numeric_limits<::int32_t>::min(),
+  OrderUpdateReason_INT_MAX_SENTINEL_DO_NOT_USE_ =
+      ::std::numeric_limits<::int32_t>::max(),
+};
+
+extern const uint32_t OrderUpdateReason_internal_data_[];
+inline constexpr OrderUpdateReason OrderUpdateReason_MIN =
+    static_cast<OrderUpdateReason>(0);
+inline constexpr OrderUpdateReason OrderUpdateReason_MAX =
+    static_cast<OrderUpdateReason>(7);
+[[nodiscard]] inline bool OrderUpdateReason_IsValid(int value) {
+  return 0 <= value && value <= 7;
+}
+inline constexpr int OrderUpdateReason_ARRAYSIZE = 7 + 1;
+[[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
+OrderUpdateReason_descriptor();
+[[nodiscard]] inline auto ProtobufInternalGetEnumDescriptor(OrderUpdateReason) {
+  return OrderUpdateReason_descriptor();
+}
+template <typename T>
+[[nodiscard]] const ::std::string& OrderUpdateReason_Name(T value) {
+  static_assert(::std::is_same<T, OrderUpdateReason>::value ||
+                    ::std::is_integral<T>::value,
+                "Incorrect type passed to OrderUpdateReason_Name().");
+  return OrderUpdateReason_Name(static_cast<OrderUpdateReason>(value));
+}
+template <>
+[[nodiscard]] inline const ::std::string& OrderUpdateReason_Name(OrderUpdateReason value) {
+  return ::google::protobuf::internal::NameOfDenseEnum<OrderUpdateReason_descriptor, 0, 7>(
+      static_cast<int>(value));
+}
+[[nodiscard]] inline bool OrderUpdateReason_Parse(
+    ::absl::string_view name, OrderUpdateReason* PROTOBUF_NONNULL value) {
+  return ::google::protobuf::internal::ParseNamedEnum<OrderUpdateReason>(OrderUpdateReason_descriptor(), name,
                                            value);
 }
 using ::google::protobuf::internal::generated_enum::AbslParseFlag;
@@ -285,12 +337,14 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderUpdated final : public ::googl
   enum : int {
     kEventIdFieldNumber = 1,
     kUserIdFieldNumber = 7,
+    kOrderIdFieldNumber = 11,
     kUpdatedAtFieldNumber = 6,
-    kOrderIdFieldNumber = 3,
     kEventTypeFieldNumber = 2,
     kStatusFieldNumber = 4,
     kRemainingQuantityFieldNumber = 5,
     kOriginalQuantityFieldNumber = 8,
+    kOrderSeqFieldNumber = 9,
+    kReasonFieldNumber = 10,
   };
   // string event_id = 1 [json_name = "eventId"];
   void clear_event_id() ;
@@ -322,6 +376,21 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderUpdated final : public ::googl
   ::std::string* PROTOBUF_NONNULL _internal_mutable_user_id();
 
   public:
+  // string order_id = 11 [json_name = "orderId"];
+  void clear_order_id() ;
+  [[nodiscard]] const ::std::string& order_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_order_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_order_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_order_id();
+  void set_allocated_order_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_order_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_order_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_order_id();
+
+  public:
   // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
   [[nodiscard]] bool has_updated_at()
       const;
@@ -336,16 +405,6 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderUpdated final : public ::googl
   private:
   const ::google::protobuf::Timestamp& _internal_updated_at() const;
   ::google::protobuf::Timestamp* PROTOBUF_NONNULL _internal_mutable_updated_at();
-
-  public:
-  // uint64 order_id = 3 [json_name = "orderId"];
-  void clear_order_id() ;
-  [[nodiscard]] ::uint64_t order_id() const;
-  void set_order_id(::uint64_t value);
-
-  private:
-  ::uint64_t _internal_order_id() const;
-  void _internal_set_order_id(::uint64_t value);
 
   public:
   // .gridx.order.v1.OrderUpdateType event_type = 2 [json_name = "eventType"];
@@ -388,12 +447,32 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderUpdated final : public ::googl
   void _internal_set_original_quantity(::int64_t value);
 
   public:
+  // uint64 order_seq = 9 [json_name = "orderSeq"];
+  void clear_order_seq() ;
+  [[nodiscard]] ::uint64_t order_seq() const;
+  void set_order_seq(::uint64_t value);
+
+  private:
+  ::uint64_t _internal_order_seq() const;
+  void _internal_set_order_seq(::uint64_t value);
+
+  public:
+  // .gridx.order.v1.OrderUpdateReason reason = 10 [json_name = "reason"];
+  void clear_reason() ;
+  [[nodiscard]] ::gridx::order::v1::OrderUpdateReason reason() const;
+  void set_reason(::gridx::order::v1::OrderUpdateReason value);
+
+  private:
+  ::gridx::order::v1::OrderUpdateReason _internal_reason() const;
+  void _internal_set_reason(::gridx::order::v1::OrderUpdateReason value);
+
+  public:
   // @@protoc_insertion_point(class_scope:gridx.order.v1.OrderUpdated)
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<3, 8,
-                          1, 59,
+      ::google::protobuf::internal::TcParseTable<4, 10,
+                          1, 67,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -423,12 +502,14 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderUpdated final : public ::googl
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr event_id_;
     ::google::protobuf::internal::ArenaStringPtr user_id_;
+    ::google::protobuf::internal::ArenaStringPtr order_id_;
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE updated_at_;
-    ::uint64_t order_id_;
     int event_type_;
     int status_;
     ::int64_t remaining_quantity_;
     ::int64_t original_quantity_;
+    ::uint64_t order_seq_;
+    int reason_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
@@ -539,30 +620,6 @@ inline void OrderUpdated::_internal_set_event_type(::gridx::order::v1::OrderUpda
   _impl_.event_type_ = value;
 }
 
-// uint64 order_id = 3 [json_name = "orderId"];
-inline void OrderUpdated::clear_order_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.order_id_ = ::uint64_t{0u};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
-}
-inline ::uint64_t OrderUpdated::order_id() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderUpdated.order_id)
-  return _internal_order_id();
-}
-inline void OrderUpdated::set_order_id(::uint64_t value) {
-  _internal_set_order_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderUpdated.order_id)
-}
-inline ::uint64_t OrderUpdated::_internal_order_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.order_id_;
-}
-inline void OrderUpdated::_internal_set_order_id(::uint64_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.order_id_ = value;
-}
-
 // .gridx.order.v1.OrderStatus status = 4 [json_name = "status"];
 inline void OrderUpdated::clear_status() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
@@ -613,7 +670,7 @@ inline void OrderUpdated::_internal_set_remaining_quantity(::int64_t value) {
 
 // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
 inline bool OrderUpdated::has_updated_at() const {
-  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000004U);
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000008U);
   PROTOBUF_ASSUME(!value || _impl_.updated_at_ != nullptr);
   return value;
 }
@@ -634,16 +691,16 @@ inline void OrderUpdated::unsafe_arena_set_allocated_updated_at(
   }
   _impl_.updated_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   if (value != nullptr) {
-    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
   // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderUpdated.updated_at)
 }
 inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderUpdated::release_updated_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   ::google::protobuf::Timestamp* released = _impl_.updated_at_;
   _impl_.updated_at_ = nullptr;
   if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
@@ -663,7 +720,7 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderUpdated::unsafe_are
   ::google::protobuf::internal::TSanWrite(&_impl_);
   // @@protoc_insertion_point(field_release:gridx.order.v1.OrderUpdated.updated_at)
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   ::google::protobuf::Timestamp* temp = _impl_.updated_at_;
   _impl_.updated_at_ = nullptr;
   return temp;
@@ -678,7 +735,7 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderUpdated::_internal_m
 }
 inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderUpdated::mutable_updated_at()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   ::google::protobuf::Timestamp* _msg = _internal_mutable_updated_at();
   // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderUpdated.updated_at)
   return _msg;
@@ -695,9 +752,9 @@ inline void OrderUpdated::set_allocated_updated_at(::google::protobuf::Timestamp
     if (message_arena != submessage_arena) {
       value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
     }
-    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
 
   _impl_.updated_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
@@ -792,6 +849,118 @@ inline void OrderUpdated::_internal_set_original_quantity(::int64_t value) {
   _impl_.original_quantity_ = value;
 }
 
+// uint64 order_seq = 9 [json_name = "orderSeq"];
+inline void OrderUpdated::clear_order_seq() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_seq_ = ::uint64_t{0u};
+  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
+}
+inline ::uint64_t OrderUpdated::order_seq() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderUpdated.order_seq)
+  return _internal_order_seq();
+}
+inline void OrderUpdated::set_order_seq(::uint64_t value) {
+  _internal_set_order_seq(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderUpdated.order_seq)
+}
+inline ::uint64_t OrderUpdated::_internal_order_seq() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.order_seq_;
+}
+inline void OrderUpdated::_internal_set_order_seq(::uint64_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_seq_ = value;
+}
+
+// .gridx.order.v1.OrderUpdateReason reason = 10 [json_name = "reason"];
+inline void OrderUpdated::clear_reason() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.reason_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+}
+inline ::gridx::order::v1::OrderUpdateReason OrderUpdated::reason() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderUpdated.reason)
+  return _internal_reason();
+}
+inline void OrderUpdated::set_reason(::gridx::order::v1::OrderUpdateReason value) {
+  _internal_set_reason(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000200U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderUpdated.reason)
+}
+inline ::gridx::order::v1::OrderUpdateReason OrderUpdated::_internal_reason() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return static_cast<::gridx::order::v1::OrderUpdateReason>(_impl_.reason_);
+}
+inline void OrderUpdated::_internal_set_reason(::gridx::order::v1::OrderUpdateReason value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.reason_ = value;
+}
+
+// string order_id = 11 [json_name = "orderId"];
+inline void OrderUpdated::clear_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+}
+inline const ::std::string& OrderUpdated::order_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderUpdated.order_id)
+  return _internal_order_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void OrderUpdated::set_order_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  _impl_.order_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderUpdated.order_id)
+}
+inline ::std::string* PROTOBUF_NONNULL OrderUpdated::mutable_order_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ::std::string* _s = _internal_mutable_order_id();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderUpdated.order_id)
+  return _s;
+}
+inline const ::std::string& OrderUpdated::_internal_order_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.order_id_.Get();
+}
+inline void OrderUpdated::_internal_set_order_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL OrderUpdated::_internal_mutable_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.order_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE OrderUpdated::release_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderUpdated.order_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000004U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  auto* released = _impl_.order_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.order_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void OrderUpdated::set_allocated_order_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  }
+  _impl_.order_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.order_id_.IsDefault()) {
+    _impl_.order_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderUpdated.order_id)
+}
+
 #ifdef __GNUC__
 #pragma GCC diagnostic pop
 #endif  // __GNUC__
@@ -810,6 +979,12 @@ struct is_proto_enum<::gridx::order::v1::OrderUpdateType> : std::true_type {};
 template <>
 inline const EnumDescriptor* PROTOBUF_NONNULL GetEnumDescriptor<::gridx::order::v1::OrderUpdateType>() {
   return ::gridx::order::v1::OrderUpdateType_descriptor();
+}
+template <>
+struct is_proto_enum<::gridx::order::v1::OrderUpdateReason> : std::true_type {};
+template <>
+inline const EnumDescriptor* PROTOBUF_NONNULL GetEnumDescriptor<::gridx::order::v1::OrderUpdateReason>() {
+  return ::gridx::order::v1::OrderUpdateReason_descriptor();
 }
 
 }  // namespace protobuf

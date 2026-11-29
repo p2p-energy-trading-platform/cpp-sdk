@@ -49,11 +49,11 @@ constexpr OrderUpdated::ParseTableT_ OrderUpdated::InternalGenerateParseTable_(c
     {
       PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_._has_bits_),
       0, // no _extensions_
-      8, 56,  // max_field_number, fast_idx_mask
+      11, 120,  // max_field_number, fast_idx_mask
       offsetof(ParseTableT_, field_lookup_table),
-      4294967040,  // skipmap
+      4294965252,  // skipmap
       offsetof(ParseTableT_, field_entries),
-      8,  // num_field_entries
+      10,  // num_field_entries
       1,  // num_aux_entries
       offsetof(ParseTableT_, aux_entries),
       class_data,
@@ -63,10 +63,7 @@ constexpr OrderUpdated::ParseTableT_ OrderUpdated::InternalGenerateParseTable_(c
       ::_pbi::TcParser::GetTable<::gridx::order::v1::OrderUpdated>(),  // to_prefetch
       #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
     }, {{
-      // int64 original_quantity = 8 [json_name = "originalQuantity"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(OrderUpdated, _impl_.original_quantity_), 7>(),
-       {64, 7, 0,
-        PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.original_quantity_)}},
+      {::_pbi::TcParser::MiniParse, {}},
       // string event_id = 1 [json_name = "eventId"];
       {::_pbi::TcParser::FastUS1,
        {10, 0, 0,
@@ -75,10 +72,7 @@ constexpr OrderUpdated::ParseTableT_ OrderUpdated::InternalGenerateParseTable_(c
       {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(OrderUpdated, _impl_.event_type_), 4>(),
        {16, 4, 0,
         PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.event_type_)}},
-      // uint64 order_id = 3 [json_name = "orderId"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(OrderUpdated, _impl_.order_id_), 3>(),
-       {24, 3, 0,
-        PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.order_id_)}},
+      {::_pbi::TcParser::MiniParse, {}},
       // .gridx.order.v1.OrderStatus status = 4 [json_name = "status"];
       {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(OrderUpdated, _impl_.status_), 5>(),
        {32, 5, 0,
@@ -89,12 +83,32 @@ constexpr OrderUpdated::ParseTableT_ OrderUpdated::InternalGenerateParseTable_(c
         PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.remaining_quantity_)}},
       // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
       {::_pbi::TcParser::FastMtS1,
-       {50, 2, 0,
+       {50, 3, 0,
         PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.updated_at_)}},
       // string user_id = 7 [json_name = "userId"];
       {::_pbi::TcParser::FastUS1,
        {58, 1, 0,
         PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.user_id_)}},
+      // int64 original_quantity = 8 [json_name = "originalQuantity"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(OrderUpdated, _impl_.original_quantity_), 7>(),
+       {64, 7, 0,
+        PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.original_quantity_)}},
+      // uint64 order_seq = 9 [json_name = "orderSeq"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(OrderUpdated, _impl_.order_seq_), 8>(),
+       {72, 8, 0,
+        PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.order_seq_)}},
+      // .gridx.order.v1.OrderUpdateReason reason = 10 [json_name = "reason"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(OrderUpdated, _impl_.reason_), 9>(),
+       {80, 9, 0,
+        PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.reason_)}},
+      // string order_id = 11 [json_name = "orderId"];
+      {::_pbi::TcParser::FastUS1,
+       {90, 2, 0,
+        PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.order_id_)}},
+      {::_pbi::TcParser::MiniParse, {}},
+      {::_pbi::TcParser::MiniParse, {}},
+      {::_pbi::TcParser::MiniParse, {}},
+      {::_pbi::TcParser::MiniParse, {}},
     }}, {{
       65535, 65535
     }}, {{
@@ -102,18 +116,22 @@ constexpr OrderUpdated::ParseTableT_ OrderUpdated::InternalGenerateParseTable_(c
       {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.event_id_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
       // .gridx.order.v1.OrderUpdateType event_type = 2 [json_name = "eventType"];
       {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.event_type_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kOpenEnum)},
-      // uint64 order_id = 3 [json_name = "orderId"];
-      {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.order_id_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kUInt64)},
       // .gridx.order.v1.OrderStatus status = 4 [json_name = "status"];
       {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.status_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kOpenEnum)},
       // int64 remaining_quantity = 5 [json_name = "remainingQuantity"];
       {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.remaining_quantity_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
-      {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.updated_at_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
+      {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.updated_at_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
       // string user_id = 7 [json_name = "userId"];
       {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.user_id_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
       // int64 original_quantity = 8 [json_name = "originalQuantity"];
       {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.original_quantity_), _Internal::kHasBitsOffset + 7, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
+      // uint64 order_seq = 9 [json_name = "orderSeq"];
+      {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.order_seq_), _Internal::kHasBitsOffset + 8, 0, (0 | ::_fl::kFcOptional | ::_fl::kUInt64)},
+      // .gridx.order.v1.OrderUpdateReason reason = 10 [json_name = "reason"];
+      {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.reason_), _Internal::kHasBitsOffset + 9, 0, (0 | ::_fl::kFcOptional | ::_fl::kOpenEnum)},
+      // string order_id = 11 [json_name = "orderId"];
+      {PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.order_id_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     }},
     {{
         #ifndef PROTOBUF_MESSAGE_GLOBALS
@@ -123,10 +141,11 @@ constexpr OrderUpdated::ParseTableT_ OrderUpdated::InternalGenerateParseTable_(c
         #endif
     }},
     {{
-      "\33\10\0\0\0\0\0\7\0\0\0\0\0\0\0\0"
+      "\33\10\0\0\0\0\7\0\0\0\10\0\0\0\0\0"
       "gridx.order.v1.OrderUpdated"
       "event_id"
       "user_id"
+      "order_id"
     }},
   };
 }
@@ -142,12 +161,16 @@ inline constexpr OrderUpdated::Impl_::Impl_(
         user_id_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
+        order_id_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
         updated_at_{nullptr},
-        order_id_{::uint64_t{0u}},
         event_type_{static_cast< ::gridx::order::v1::OrderUpdateType >(0)},
         status_{static_cast< ::gridx::order::v1::OrderStatus >(0)},
         remaining_quantity_{::int64_t{0}},
-        original_quantity_{::int64_t{0}} {}
+        original_quantity_{::int64_t{0}},
+        order_seq_{::uint64_t{0u}},
+        reason_{static_cast< ::gridx::order::v1::OrderUpdateReason >(0)} {}
 
 template <typename>
 constexpr OrderUpdated::OrderUpdated(::_pbi::ConstantInitialized,
@@ -245,7 +268,7 @@ const ::_pbi::ClassData* OrderUpdated_get_class_data() {
 }  // namespace order
 }  // namespace gridx
 static const ::_pb::EnumDescriptor* PROTOBUF_NONNULL
-    file_level_enum_descriptors_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto[1];
+    file_level_enum_descriptors_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto[2];
 static constexpr const ::_pb::ServiceDescriptor* PROTOBUF_NONNULL* PROTOBUF_NULLABLE
     file_level_service_descriptors_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto = nullptr;
 const ::uint32_t
@@ -253,23 +276,27 @@ const ::uint32_t
         protodesc_cold) = {
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_._has_bits_),
-        11, // hasbit index offset
+        13, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.event_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.event_type_),
-        PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.order_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.status_),
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.remaining_quantity_),
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.updated_at_),
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.user_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.original_quantity_),
+        PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.order_seq_),
+        PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.reason_),
+        PROTOBUF_FIELD_OFFSET(::gridx::order::v1::OrderUpdated, _impl_.order_id_),
         0,
         4,
-        3,
         5,
         6,
-        2,
+        3,
         1,
         7,
+        8,
+        9,
+        2,
 };
 
 static const ::_pbi::MigrationSchema
@@ -285,23 +312,35 @@ const char descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fupdate_5fevent
     "\n(gridx/order/v1/order_update_events.pro"
     "to\022\016gridx.order.v1\032\037google/protobuf/time"
     "stamp.proto\032!gridx/order/v1/order_events"
-    ".proto\"\351\002\n\014OrderUpdated\022\031\n\010event_id\030\001 \001("
+    ".proto\"\307\003\n\014OrderUpdated\022\031\n\010event_id\030\001 \001("
     "\tR\007eventId\022>\n\nevent_type\030\002 \001(\0162\037.gridx.o"
-    "rder.v1.OrderUpdateTypeR\teventType\022\031\n\010or"
-    "der_id\030\003 \001(\004R\007orderId\0223\n\006status\030\004 \001(\0162\033."
-    "gridx.order.v1.OrderStatusR\006status\022-\n\022re"
-    "maining_quantity\030\005 \001(\003R\021remainingQuantit"
-    "y\0229\n\nupdated_at\030\006 \001(\0132\032.google.protobuf."
-    "TimestampR\tupdatedAt\022\027\n\007user_id\030\007 \001(\tR\006u"
-    "serId\022+\n\021original_quantity\030\010 \001(\003R\020origin"
-    "alQuantity*\331\001\n\017OrderUpdateType\022!\n\035ORDER_"
-    "UPDATE_TYPE_UNSPECIFIED\020\000\022\035\n\031ORDER_UPDAT"
-    "E_TYPE_UPDATED\020\001\022&\n\"ORDER_UPDATE_TYPE_PA"
-    "RTIALLY_FILLED\020\002\022\034\n\030ORDER_UPDATE_TYPE_FI"
-    "LLED\020\003\022\037\n\033ORDER_UPDATE_TYPE_CANCELLED\020\004\022"
-    "\035\n\031ORDER_UPDATE_TYPE_EXPIRED\020\005BJZHgithub"
-    ".com/p2p-energy-trading-platform/go-sdk/"
-    "gen/gridx/order/v1;orderv1b\006proto3"
+    "rder.v1.OrderUpdateTypeR\teventType\0223\n\006st"
+    "atus\030\004 \001(\0162\033.gridx.order.v1.OrderStatusR"
+    "\006status\022-\n\022remaining_quantity\030\005 \001(\003R\021rem"
+    "ainingQuantity\0229\n\nupdated_at\030\006 \001(\0132\032.goo"
+    "gle.protobuf.TimestampR\tupdatedAt\022\027\n\007use"
+    "r_id\030\007 \001(\tR\006userId\022+\n\021original_quantity\030"
+    "\010 \001(\003R\020originalQuantity\022\033\n\torder_seq\030\t \001"
+    "(\004R\010orderSeq\0229\n\006reason\030\n \001(\0162!.gridx.ord"
+    "er.v1.OrderUpdateReasonR\006reason\022\031\n\010order"
+    "_id\030\013 \001(\tR\007orderIdJ\004\010\003\020\004*\371\001\n\017OrderUpdate"
+    "Type\022!\n\035ORDER_UPDATE_TYPE_UNSPECIFIED\020\000\022"
+    "\035\n\031ORDER_UPDATE_TYPE_UPDATED\020\001\022&\n\"ORDER_"
+    "UPDATE_TYPE_PARTIALLY_FILLED\020\002\022\034\n\030ORDER_"
+    "UPDATE_TYPE_FILLED\020\003\022\037\n\033ORDER_UPDATE_TYP"
+    "E_CANCELLED\020\004\022\035\n\031ORDER_UPDATE_TYPE_EXPIR"
+    "ED\020\005\022\036\n\032ORDER_UPDATE_TYPE_REJECTED\020\006*\304\002\n"
+    "\021OrderUpdateReason\022#\n\037ORDER_UPDATE_REASO"
+    "N_UNSPECIFIED\020\000\022$\n ORDER_UPDATE_REASON_U"
+    "SER_REQUEST\020\001\022$\n ORDER_UPDATE_REASON_NO_"
+    "LIQUIDITY\020\002\022%\n!ORDER_UPDATE_REASON_IOC_R"
+    "EMAINDER\020\003\022\"\n\036ORDER_UPDATE_REASON_SLOT_E"
+    "NDED\020\004\022%\n!ORDER_UPDATE_REASON_ORDER_EXPI"
+    "RED\020\005\022%\n!ORDER_UPDATE_REASON_INVALID_ORD"
+    "ER\020\006\022%\n!ORDER_UPDATE_REASON_UNKNOWN_ORDE"
+    "R\020\007BJZHgithub.com/p2p-energy-trading-pla"
+    "tform/go-sdk/gen/gridx/order/v1;orderv1b"
+    "\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto_deps[2] = {
@@ -312,7 +351,7 @@ static ::absl::once_flag descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5f
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto = {
     false,
     false,
-    794,
+    1247,
     descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto,
     "gridx/order/v1/order_update_events.proto",
     &descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto_once,
@@ -334,13 +373,20 @@ OrderUpdateType_descriptor() {
   return file_level_enum_descriptors_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto[0];
 }
 PROTOBUF_CONSTINIT const uint32_t OrderUpdateType_internal_data_[] = {
-    393216u, 0u, };
+    458752u, 0u, };
+[[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
+OrderUpdateReason_descriptor() {
+  ::google::protobuf::internal::AssignDescriptors(&descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto);
+  return file_level_enum_descriptors_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto[1];
+}
+PROTOBUF_CONSTINIT const uint32_t OrderUpdateReason_internal_data_[] = {
+    524288u, 0u, };
 // ===================================================================
 
 void OrderUpdated::clear_updated_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (_impl_.updated_at_ != nullptr) _impl_.updated_at_->Clear();
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
 }
 OrderUpdated::OrderUpdated(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
 #if defined(PROTOBUF_CUSTOM_VTABLE)
@@ -358,7 +404,8 @@ PROTOBUF_NDEBUG_INLINE OrderUpdated::Impl_::Impl_(
       : _has_bits_{from._has_bits_},
         _cached_size_{0},
         event_id_(arena, from.event_id_),
-        user_id_(arena, from.user_id_) {}
+        user_id_(arena, from.user_id_),
+        order_id_(arena, from.order_id_) {}
 
 OrderUpdated::OrderUpdated(
     ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
@@ -375,16 +422,16 @@ OrderUpdated::OrderUpdated(
       from._internal_metadata_);
   new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
   ::uint32_t cached_has_bits = _impl_._has_bits_[0];
-  _impl_.updated_at_ = (CheckHasBit(cached_has_bits, 0x00000004U))
+  _impl_.updated_at_ = (CheckHasBit(cached_has_bits, 0x00000008U))
                 ? ::google::protobuf::Message::CopyConstruct(arena, *from._impl_.updated_at_)
                 : nullptr;
   ::memcpy(reinterpret_cast<char*>(&_impl_) +
-               offsetof(Impl_, order_id_),
+               offsetof(Impl_, event_type_),
            reinterpret_cast<const char*>(&from._impl_) +
-               offsetof(Impl_, order_id_),
-           offsetof(Impl_, original_quantity_) -
-               offsetof(Impl_, order_id_) +
-               sizeof(Impl_::original_quantity_));
+               offsetof(Impl_, event_type_),
+           offsetof(Impl_, reason_) -
+               offsetof(Impl_, event_type_) +
+               sizeof(Impl_::reason_));
 
   // @@protoc_insertion_point(copy_constructor:gridx.order.v1.OrderUpdated)
 }
@@ -393,16 +440,17 @@ PROTOBUF_NDEBUG_INLINE OrderUpdated::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
       : _cached_size_{0},
         event_id_(arena),
-        user_id_(arena) {}
+        user_id_(arena),
+        order_id_(arena) {}
 
 inline void OrderUpdated::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
   ::memset(reinterpret_cast<char*>(&_impl_) +
                offsetof(Impl_, updated_at_),
            0,
-           offsetof(Impl_, original_quantity_) -
+           offsetof(Impl_, reason_) -
                offsetof(Impl_, updated_at_) +
-               sizeof(Impl_::original_quantity_));
+               sizeof(Impl_::reason_));
 }
 OrderUpdated::~OrderUpdated() {
   // @@protoc_insertion_point(destructor:gridx.order.v1.OrderUpdated)
@@ -417,6 +465,7 @@ inline void OrderUpdated::SharedDtor(MessageLite& self) {
   ABSL_DCHECK(this_.GetArena() == nullptr);
   this_._impl_.event_id_.Destroy();
   this_._impl_.user_id_.Destroy();
+  this_._impl_.order_id_.Destroy();
   delete this_._impl_.updated_at_;
   this_._impl_.~Impl_();
 }
@@ -455,7 +504,7 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
   (void) cached_has_bits;
 
   cached_has_bits = _impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x00000007U)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000000fU)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       _impl_.event_id_.ClearNonDefaultToEmpty();
     }
@@ -463,14 +512,22 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
       _impl_.user_id_.ClearNonDefaultToEmpty();
     }
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      _impl_.order_id_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
       ABSL_DCHECK(_impl_.updated_at_ != nullptr);
       _impl_.updated_at_->Clear();
     }
   }
-  if (BatchCheckHasBit(cached_has_bits, 0x000000f8U)) {
-    ::memset(&_impl_.order_id_, 0, static_cast<::size_t>(
+  if (BatchCheckHasBit(cached_has_bits, 0x000000f0U)) {
+    ::memset(&_impl_.event_type_, 0, static_cast<::size_t>(
         reinterpret_cast<char*>(&_impl_.original_quantity_) -
-        reinterpret_cast<char*>(&_impl_.order_id_)) + sizeof(_impl_.original_quantity_));
+        reinterpret_cast<char*>(&_impl_.event_type_)) + sizeof(_impl_.original_quantity_));
+  }
+  if (BatchCheckHasBit(cached_has_bits, 0x00000300U)) {
+    ::memset(&_impl_.order_seq_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.reason_) -
+        reinterpret_cast<char*>(&_impl_.order_seq_)) + sizeof(_impl_.reason_));
   }
   _impl_._has_bits_.Clear();
   _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
@@ -514,15 +571,6 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
     }
   }
 
-  // uint64 order_id = 3 [json_name = "orderId"];
-  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
-    if (this_._internal_order_id() != 0) {
-      target = stream->EnsureSpace(target);
-      target = ::_pbi::WireFormatLite::WriteUInt64ToArray(
-          3, this_._internal_order_id(), target);
-    }
-  }
-
   // .gridx.order.v1.OrderStatus status = 4 [json_name = "status"];
   if (CheckHasBit(cached_has_bits, 0x00000020U)) {
     if (this_._internal_status() != 0) {
@@ -542,7 +590,7 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
   }
 
   // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
-  if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
     target = ::google::protobuf::internal::WireFormatLite::InternalWriteMessage(
         6, *this_._impl_.updated_at_, this_._impl_.updated_at_->GetCachedSize(), target,
         stream);
@@ -564,6 +612,34 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<8>(
               stream, this_._internal_original_quantity(), target);
+    }
+  }
+
+  // uint64 order_seq = 9 [json_name = "orderSeq"];
+  if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+    if (this_._internal_order_seq() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteUInt64ToArray(
+          9, this_._internal_order_seq(), target);
+    }
+  }
+
+  // .gridx.order.v1.OrderUpdateReason reason = 10 [json_name = "reason"];
+  if (CheckHasBit(cached_has_bits, 0x00000200U)) {
+    if (this_._internal_reason() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteEnumToArray(
+          10, this_._internal_reason(), target);
+    }
+  }
+
+  // string order_id = 11 [json_name = "orderId"];
+  if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+    if (!this_._internal_order_id().empty()) {
+      const ::std::string& _s = this_._internal_order_id();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.order.v1.OrderUpdated.order_id");
+      target = stream->WriteStringMaybeAliased(11, _s, target);
     }
   }
 
@@ -607,17 +683,17 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
                                         this_._internal_user_id());
       }
     }
-    // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
+    // string order_id = 11 [json_name = "orderId"];
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      if (!this_._internal_order_id().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_order_id());
+      }
+    }
+    // .google.protobuf.Timestamp updated_at = 6 [json_name = "updatedAt"];
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
       total_size += 1 +
                     ::google::protobuf::internal::WireFormatLite::MessageSize(*this_._impl_.updated_at_);
-    }
-    // uint64 order_id = 3 [json_name = "orderId"];
-    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
-      if (this_._internal_order_id() != 0) {
-        total_size += ::_pbi::WireFormatLite::UInt64SizePlusOne(
-            this_._internal_order_id());
-      }
     }
     // .gridx.order.v1.OrderUpdateType event_type = 2 [json_name = "eventType"];
     if (CheckHasBit(cached_has_bits, 0x00000010U)) {
@@ -645,6 +721,22 @@ PROTOBUF_NOINLINE void OrderUpdated::Clear() {
       if (this_._internal_original_quantity() != 0) {
         total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
             this_._internal_original_quantity());
+      }
+    }
+  }
+  if (BatchCheckHasBit(cached_has_bits, 0x00000300U)) {
+    // uint64 order_seq = 9 [json_name = "orderSeq"];
+    if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+      if (this_._internal_order_seq() != 0) {
+        total_size += ::_pbi::WireFormatLite::UInt64SizePlusOne(
+            this_._internal_order_seq());
+      }
+    }
+    // .gridx.order.v1.OrderUpdateReason reason = 10 [json_name = "reason"];
+    if (CheckHasBit(cached_has_bits, 0x00000200U)) {
+      if (this_._internal_reason() != 0) {
+        total_size += 1 +
+                      ::_pbi::WireFormatLite::EnumSize(this_._internal_reason());
       }
     }
   }
@@ -686,16 +778,20 @@ void OrderUpdated::MergeImpl(::google::protobuf::MessageLite& to_msg,
       }
     }
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      if (!from._internal_order_id().empty()) {
+        _this->_internal_set_order_id(from._internal_order_id());
+      } else {
+        if (_this->_impl_.order_id_.IsDefault()) {
+          _this->_internal_set_order_id("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
       ABSL_DCHECK(from._impl_.updated_at_ != nullptr);
       if (_this->_impl_.updated_at_ == nullptr) {
         _this->_impl_.updated_at_ = ::google::protobuf::Message::CopyConstruct(arena, *from._impl_.updated_at_);
       } else {
         _this->_impl_.updated_at_->MergeFrom(*from._impl_.updated_at_);
-      }
-    }
-    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
-      if (from._internal_order_id() != 0) {
-        _this->_impl_.order_id_ = from._impl_.order_id_;
       }
     }
     if (CheckHasBit(cached_has_bits, 0x00000010U)) {
@@ -716,6 +812,18 @@ void OrderUpdated::MergeImpl(::google::protobuf::MessageLite& to_msg,
     if (CheckHasBit(cached_has_bits, 0x00000080U)) {
       if (from._internal_original_quantity() != 0) {
         _this->_impl_.original_quantity_ = from._impl_.original_quantity_;
+      }
+    }
+  }
+  if (BatchCheckHasBit(cached_has_bits, 0x00000300U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+      if (from._internal_order_seq() != 0) {
+        _this->_impl_.order_seq_ = from._impl_.order_seq_;
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000200U)) {
+      if (from._internal_reason() != 0) {
+        _this->_impl_.reason_ = from._impl_.reason_;
       }
     }
   }
@@ -740,9 +848,10 @@ void OrderUpdated::InternalSwap(OrderUpdated* PROTOBUF_RESTRICT PROTOBUF_NONNULL
   swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.event_id_, &other->_impl_.event_id_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.user_id_, &other->_impl_.user_id_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.order_id_, &other->_impl_.order_id_, arena);
   ::google::protobuf::internal::memswap<
-      PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.original_quantity_)
-      + sizeof(OrderUpdated::_impl_.original_quantity_)
+      PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.reason_)
+      + sizeof(OrderUpdated::_impl_.reason_)
       - PROTOBUF_FIELD_OFFSET(OrderUpdated, _impl_.updated_at_)>(
           reinterpret_cast<char*>(&_impl_.updated_at_),
           reinterpret_cast<char*>(&other->_impl_.updated_at_));

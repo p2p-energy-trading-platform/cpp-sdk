@@ -233,12 +233,12 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
     kEventIdFieldNumber = 1,
     kBuyerUserIdFieldNumber = 14,
     kSellerUserIdFieldNumber = 15,
+    kBuyerGridIdFieldNumber = 16,
+    kSellerGridIdFieldNumber = 17,
+    kBuyOrderIdFieldNumber = 18,
+    kSellOrderIdFieldNumber = 19,
     kExecutedAtFieldNumber = 13,
     kTradeIdFieldNumber = 2,
-    kBuyOrderIdFieldNumber = 3,
-    kSellOrderIdFieldNumber = 4,
-    kBuyerGridZoneIdFieldNumber = 7,
-    kSellerGridZoneIdFieldNumber = 8,
     kExecutionPriceFieldNumber = 9,
     kGridFeePerKwhFieldNumber = 10,
     kQuantityFieldNumber = 11,
@@ -289,6 +289,66 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
   ::std::string* PROTOBUF_NONNULL _internal_mutable_seller_user_id();
 
   public:
+  // string buyer_grid_id = 16 [json_name = "buyerGridId"];
+  void clear_buyer_grid_id() ;
+  [[nodiscard]] const ::std::string& buyer_grid_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_buyer_grid_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_buyer_grid_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_buyer_grid_id();
+  void set_allocated_buyer_grid_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_buyer_grid_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_buyer_grid_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_buyer_grid_id();
+
+  public:
+  // string seller_grid_id = 17 [json_name = "sellerGridId"];
+  void clear_seller_grid_id() ;
+  [[nodiscard]] const ::std::string& seller_grid_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_seller_grid_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_seller_grid_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_seller_grid_id();
+  void set_allocated_seller_grid_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_seller_grid_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_seller_grid_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_seller_grid_id();
+
+  public:
+  // string buy_order_id = 18 [json_name = "buyOrderId"];
+  void clear_buy_order_id() ;
+  [[nodiscard]] const ::std::string& buy_order_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_buy_order_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_buy_order_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_buy_order_id();
+  void set_allocated_buy_order_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_buy_order_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_buy_order_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_buy_order_id();
+
+  public:
+  // string sell_order_id = 19 [json_name = "sellOrderId"];
+  void clear_sell_order_id() ;
+  [[nodiscard]] const ::std::string& sell_order_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_sell_order_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_sell_order_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_sell_order_id();
+  void set_allocated_sell_order_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_sell_order_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_sell_order_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_sell_order_id();
+
+  public:
   // .google.protobuf.Timestamp executed_at = 13 [json_name = "executedAt"];
   [[nodiscard]] bool has_executed_at()
       const;
@@ -313,46 +373,6 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
   private:
   ::uint64_t _internal_trade_id() const;
   void _internal_set_trade_id(::uint64_t value);
-
-  public:
-  // uint64 buy_order_id = 3 [json_name = "buyOrderId"];
-  void clear_buy_order_id() ;
-  [[nodiscard]] ::uint64_t buy_order_id() const;
-  void set_buy_order_id(::uint64_t value);
-
-  private:
-  ::uint64_t _internal_buy_order_id() const;
-  void _internal_set_buy_order_id(::uint64_t value);
-
-  public:
-  // uint64 sell_order_id = 4 [json_name = "sellOrderId"];
-  void clear_sell_order_id() ;
-  [[nodiscard]] ::uint64_t sell_order_id() const;
-  void set_sell_order_id(::uint64_t value);
-
-  private:
-  ::uint64_t _internal_sell_order_id() const;
-  void _internal_set_sell_order_id(::uint64_t value);
-
-  public:
-  // uint32 buyer_grid_zone_id = 7 [json_name = "buyerGridZoneId"];
-  void clear_buyer_grid_zone_id() ;
-  [[nodiscard]] ::uint32_t buyer_grid_zone_id() const;
-  void set_buyer_grid_zone_id(::uint32_t value);
-
-  private:
-  ::uint32_t _internal_buyer_grid_zone_id() const;
-  void _internal_set_buyer_grid_zone_id(::uint32_t value);
-
-  public:
-  // uint32 seller_grid_zone_id = 8 [json_name = "sellerGridZoneId"];
-  void clear_seller_grid_zone_id() ;
-  [[nodiscard]] ::uint32_t seller_grid_zone_id() const;
-  void set_seller_grid_zone_id(::uint32_t value);
-
-  private:
-  ::uint32_t _internal_seller_grid_zone_id() const;
-  void _internal_set_seller_grid_zone_id(::uint32_t value);
 
   public:
   // int64 execution_price = 9 [json_name = "executionPrice"];
@@ -400,7 +420,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
   class _Internal;
   using ParseTableT_ =
       ::google::protobuf::internal::TcParseTable<4, 13,
-                          1, 80,
+                          1, 132,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -431,12 +451,12 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
     ::google::protobuf::internal::ArenaStringPtr event_id_;
     ::google::protobuf::internal::ArenaStringPtr buyer_user_id_;
     ::google::protobuf::internal::ArenaStringPtr seller_user_id_;
+    ::google::protobuf::internal::ArenaStringPtr buyer_grid_id_;
+    ::google::protobuf::internal::ArenaStringPtr seller_grid_id_;
+    ::google::protobuf::internal::ArenaStringPtr buy_order_id_;
+    ::google::protobuf::internal::ArenaStringPtr sell_order_id_;
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE executed_at_;
     ::uint64_t trade_id_;
-    ::uint64_t buy_order_id_;
-    ::uint64_t sell_order_id_;
-    ::uint32_t buyer_grid_zone_id_;
-    ::uint32_t seller_grid_zone_id_;
     ::int64_t execution_price_;
     ::int64_t grid_fee_per_kwh_;
     ::int64_t quantity_;
@@ -531,7 +551,7 @@ inline void TradeExecuted::set_allocated_event_id(::std::string* PROTOBUF_NULLAB
 inline void TradeExecuted::clear_trade_id() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.trade_id_ = ::uint64_t{0u};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
 }
 inline ::uint64_t TradeExecuted::trade_id() const {
   // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.trade_id)
@@ -539,7 +559,7 @@ inline ::uint64_t TradeExecuted::trade_id() const {
 }
 inline void TradeExecuted::set_trade_id(::uint64_t value) {
   _internal_set_trade_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
   // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.trade_id)
 }
 inline ::uint64_t TradeExecuted::_internal_trade_id() const {
@@ -549,54 +569,6 @@ inline ::uint64_t TradeExecuted::_internal_trade_id() const {
 inline void TradeExecuted::_internal_set_trade_id(::uint64_t value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.trade_id_ = value;
-}
-
-// uint64 buy_order_id = 3 [json_name = "buyOrderId"];
-inline void TradeExecuted::clear_buy_order_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.buy_order_id_ = ::uint64_t{0u};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
-}
-inline ::uint64_t TradeExecuted::buy_order_id() const {
-  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.buy_order_id)
-  return _internal_buy_order_id();
-}
-inline void TradeExecuted::set_buy_order_id(::uint64_t value) {
-  _internal_set_buy_order_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
-  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.buy_order_id)
-}
-inline ::uint64_t TradeExecuted::_internal_buy_order_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.buy_order_id_;
-}
-inline void TradeExecuted::_internal_set_buy_order_id(::uint64_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.buy_order_id_ = value;
-}
-
-// uint64 sell_order_id = 4 [json_name = "sellOrderId"];
-inline void TradeExecuted::clear_sell_order_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.sell_order_id_ = ::uint64_t{0u};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
-}
-inline ::uint64_t TradeExecuted::sell_order_id() const {
-  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.sell_order_id)
-  return _internal_sell_order_id();
-}
-inline void TradeExecuted::set_sell_order_id(::uint64_t value) {
-  _internal_set_sell_order_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
-  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.sell_order_id)
-}
-inline ::uint64_t TradeExecuted::_internal_sell_order_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.sell_order_id_;
-}
-inline void TradeExecuted::_internal_set_sell_order_id(::uint64_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.sell_order_id_ = value;
 }
 
 // string buyer_user_id = 14 [json_name = "buyerUserId"];
@@ -727,54 +699,6 @@ inline void TradeExecuted::set_allocated_seller_user_id(::std::string* PROTOBUF_
   // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.seller_user_id)
 }
 
-// uint32 buyer_grid_zone_id = 7 [json_name = "buyerGridZoneId"];
-inline void TradeExecuted::clear_buyer_grid_zone_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.buyer_grid_zone_id_ = 0u;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
-}
-inline ::uint32_t TradeExecuted::buyer_grid_zone_id() const {
-  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.buyer_grid_zone_id)
-  return _internal_buyer_grid_zone_id();
-}
-inline void TradeExecuted::set_buyer_grid_zone_id(::uint32_t value) {
-  _internal_set_buyer_grid_zone_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000080U);
-  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.buyer_grid_zone_id)
-}
-inline ::uint32_t TradeExecuted::_internal_buyer_grid_zone_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.buyer_grid_zone_id_;
-}
-inline void TradeExecuted::_internal_set_buyer_grid_zone_id(::uint32_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.buyer_grid_zone_id_ = value;
-}
-
-// uint32 seller_grid_zone_id = 8 [json_name = "sellerGridZoneId"];
-inline void TradeExecuted::clear_seller_grid_zone_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.seller_grid_zone_id_ = 0u;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
-}
-inline ::uint32_t TradeExecuted::seller_grid_zone_id() const {
-  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.seller_grid_zone_id)
-  return _internal_seller_grid_zone_id();
-}
-inline void TradeExecuted::set_seller_grid_zone_id(::uint32_t value) {
-  _internal_set_seller_grid_zone_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
-  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.seller_grid_zone_id)
-}
-inline ::uint32_t TradeExecuted::_internal_seller_grid_zone_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.seller_grid_zone_id_;
-}
-inline void TradeExecuted::_internal_set_seller_grid_zone_id(::uint32_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.seller_grid_zone_id_ = value;
-}
-
 // int64 execution_price = 9 [json_name = "executionPrice"];
 inline void TradeExecuted::clear_execution_price() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
@@ -873,7 +797,7 @@ inline void TradeExecuted::_internal_set_grid_rule_version(::uint32_t value) {
 
 // .google.protobuf.Timestamp executed_at = 13 [json_name = "executedAt"];
 inline bool TradeExecuted::has_executed_at() const {
-  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000008U);
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000080U);
   PROTOBUF_ASSUME(!value || _impl_.executed_at_ != nullptr);
   return value;
 }
@@ -894,16 +818,16 @@ inline void TradeExecuted::unsafe_arena_set_allocated_executed_at(
   }
   _impl_.executed_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   if (value != nullptr) {
-    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000080U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
   }
   // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.trade.v1.TradeExecuted.executed_at)
 }
 inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE TradeExecuted::release_executed_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
   ::google::protobuf::Timestamp* released = _impl_.executed_at_;
   _impl_.executed_at_ = nullptr;
   if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
@@ -923,7 +847,7 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE TradeExecuted::unsafe_ar
   ::google::protobuf::internal::TSanWrite(&_impl_);
   // @@protoc_insertion_point(field_release:gridx.trade.v1.TradeExecuted.executed_at)
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
   ::google::protobuf::Timestamp* temp = _impl_.executed_at_;
   _impl_.executed_at_ = nullptr;
   return temp;
@@ -938,7 +862,7 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL TradeExecuted::_internal_
 }
 inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL TradeExecuted::mutable_executed_at()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000080U);
   ::google::protobuf::Timestamp* _msg = _internal_mutable_executed_at();
   // @@protoc_insertion_point(field_mutable:gridx.trade.v1.TradeExecuted.executed_at)
   return _msg;
@@ -955,13 +879,269 @@ inline void TradeExecuted::set_allocated_executed_at(::google::protobuf::Timesta
     if (message_arena != submessage_arena) {
       value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
     }
-    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000080U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
   }
 
   _impl_.executed_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.executed_at)
+}
+
+// string buyer_grid_id = 16 [json_name = "buyerGridId"];
+inline void TradeExecuted::clear_buyer_grid_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.buyer_grid_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+}
+inline const ::std::string& TradeExecuted::buyer_grid_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.buyer_grid_id)
+  return _internal_buyer_grid_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void TradeExecuted::set_buyer_grid_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  _impl_.buyer_grid_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.buyer_grid_id)
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::mutable_buyer_grid_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ::std::string* _s = _internal_mutable_buyer_grid_id();
+  // @@protoc_insertion_point(field_mutable:gridx.trade.v1.TradeExecuted.buyer_grid_id)
+  return _s;
+}
+inline const ::std::string& TradeExecuted::_internal_buyer_grid_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.buyer_grid_id_.Get();
+}
+inline void TradeExecuted::_internal_set_buyer_grid_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.buyer_grid_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::_internal_mutable_buyer_grid_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.buyer_grid_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE TradeExecuted::release_buyer_grid_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.trade.v1.TradeExecuted.buyer_grid_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000008U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  auto* released = _impl_.buyer_grid_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.buyer_grid_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void TradeExecuted::set_allocated_buyer_grid_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  }
+  _impl_.buyer_grid_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.buyer_grid_id_.IsDefault()) {
+    _impl_.buyer_grid_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.buyer_grid_id)
+}
+
+// string seller_grid_id = 17 [json_name = "sellerGridId"];
+inline void TradeExecuted::clear_seller_grid_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.seller_grid_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+}
+inline const ::std::string& TradeExecuted::seller_grid_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.seller_grid_id)
+  return _internal_seller_grid_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void TradeExecuted::set_seller_grid_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  _impl_.seller_grid_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.seller_grid_id)
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::mutable_seller_grid_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  ::std::string* _s = _internal_mutable_seller_grid_id();
+  // @@protoc_insertion_point(field_mutable:gridx.trade.v1.TradeExecuted.seller_grid_id)
+  return _s;
+}
+inline const ::std::string& TradeExecuted::_internal_seller_grid_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.seller_grid_id_.Get();
+}
+inline void TradeExecuted::_internal_set_seller_grid_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.seller_grid_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::_internal_mutable_seller_grid_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.seller_grid_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE TradeExecuted::release_seller_grid_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.trade.v1.TradeExecuted.seller_grid_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000010U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  auto* released = _impl_.seller_grid_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.seller_grid_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void TradeExecuted::set_allocated_seller_grid_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  }
+  _impl_.seller_grid_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.seller_grid_id_.IsDefault()) {
+    _impl_.seller_grid_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.seller_grid_id)
+}
+
+// string buy_order_id = 18 [json_name = "buyOrderId"];
+inline void TradeExecuted::clear_buy_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.buy_order_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+}
+inline const ::std::string& TradeExecuted::buy_order_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.buy_order_id)
+  return _internal_buy_order_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void TradeExecuted::set_buy_order_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  _impl_.buy_order_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.buy_order_id)
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::mutable_buy_order_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  ::std::string* _s = _internal_mutable_buy_order_id();
+  // @@protoc_insertion_point(field_mutable:gridx.trade.v1.TradeExecuted.buy_order_id)
+  return _s;
+}
+inline const ::std::string& TradeExecuted::_internal_buy_order_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.buy_order_id_.Get();
+}
+inline void TradeExecuted::_internal_set_buy_order_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.buy_order_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::_internal_mutable_buy_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.buy_order_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE TradeExecuted::release_buy_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.trade.v1.TradeExecuted.buy_order_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000020U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  auto* released = _impl_.buy_order_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.buy_order_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void TradeExecuted::set_allocated_buy_order_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  }
+  _impl_.buy_order_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.buy_order_id_.IsDefault()) {
+    _impl_.buy_order_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.buy_order_id)
+}
+
+// string sell_order_id = 19 [json_name = "sellOrderId"];
+inline void TradeExecuted::clear_sell_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.sell_order_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+}
+inline const ::std::string& TradeExecuted::sell_order_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.sell_order_id)
+  return _internal_sell_order_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void TradeExecuted::set_sell_order_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
+  _impl_.sell_order_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.sell_order_id)
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::mutable_sell_order_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
+  ::std::string* _s = _internal_mutable_sell_order_id();
+  // @@protoc_insertion_point(field_mutable:gridx.trade.v1.TradeExecuted.sell_order_id)
+  return _s;
+}
+inline const ::std::string& TradeExecuted::_internal_sell_order_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.sell_order_id_.Get();
+}
+inline void TradeExecuted::_internal_set_sell_order_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.sell_order_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL TradeExecuted::_internal_mutable_sell_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.sell_order_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE TradeExecuted::release_sell_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.trade.v1.TradeExecuted.sell_order_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000040U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+  auto* released = _impl_.sell_order_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.sell_order_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void TradeExecuted::set_allocated_sell_order_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000040U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+  }
+  _impl_.sell_order_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.sell_order_id_.IsDefault()) {
+    _impl_.sell_order_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.sell_order_id)
 }
 
 #ifdef __GNUC__

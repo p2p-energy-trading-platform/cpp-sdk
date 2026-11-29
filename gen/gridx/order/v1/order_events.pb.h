@@ -80,6 +80,14 @@ extern const ::google::protobuf::internal::ClassDataFull OrderAccepted_class_dat
 #else
 extern const OrderAcceptedGlobalsTypeInternal OrderAccepted_globals_;
 #endif  // PROTOBUF_MESSAGE_GLOBALS
+class OrderCancelRequested;
+struct OrderCancelRequestedGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern OrderCancelRequestedGlobalsTypeInternal OrderCancelRequested_globals_;
+extern const ::google::protobuf::internal::ClassDataFull OrderCancelRequested_class_data_;
+#else
+extern const OrderCancelRequestedGlobalsTypeInternal OrderCancelRequested_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
 }  // namespace v1
 }  // namespace order
 }  // namespace gridx
@@ -144,6 +152,7 @@ template <>
 enum OrderType : int {
   ORDER_TYPE_UNSPECIFIED = 0,
   ORDER_TYPE_LIMIT = 1,
+  ORDER_TYPE_MARKET = 2,
   OrderType_INT_MIN_SENTINEL_DO_NOT_USE_ =
       ::std::numeric_limits<::int32_t>::min(),
   OrderType_INT_MAX_SENTINEL_DO_NOT_USE_ =
@@ -154,11 +163,11 @@ extern const uint32_t OrderType_internal_data_[];
 inline constexpr OrderType OrderType_MIN =
     static_cast<OrderType>(0);
 inline constexpr OrderType OrderType_MAX =
-    static_cast<OrderType>(1);
+    static_cast<OrderType>(2);
 [[nodiscard]] inline bool OrderType_IsValid(int value) {
-  return 0 <= value && value <= 1;
+  return 0 <= value && value <= 2;
 }
-inline constexpr int OrderType_ARRAYSIZE = 1 + 1;
+inline constexpr int OrderType_ARRAYSIZE = 2 + 1;
 [[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
 OrderType_descriptor();
 [[nodiscard]] inline auto ProtobufInternalGetEnumDescriptor(OrderType) {
@@ -173,7 +182,7 @@ template <typename T>
 }
 template <>
 [[nodiscard]] inline const ::std::string& OrderType_Name(OrderType value) {
-  return ::google::protobuf::internal::NameOfDenseEnum<OrderType_descriptor, 0, 1>(
+  return ::google::protobuf::internal::NameOfDenseEnum<OrderType_descriptor, 0, 2>(
       static_cast<int>(value));
 }
 [[nodiscard]] inline bool OrderType_Parse(
@@ -188,6 +197,7 @@ enum OrderStatus : int {
   ORDER_STATUS_FILLED = 3,
   ORDER_STATUS_CANCELLED = 4,
   ORDER_STATUS_EXPIRED = 5,
+  ORDER_STATUS_REJECTED = 6,
   OrderStatus_INT_MIN_SENTINEL_DO_NOT_USE_ =
       ::std::numeric_limits<::int32_t>::min(),
   OrderStatus_INT_MAX_SENTINEL_DO_NOT_USE_ =
@@ -198,11 +208,11 @@ extern const uint32_t OrderStatus_internal_data_[];
 inline constexpr OrderStatus OrderStatus_MIN =
     static_cast<OrderStatus>(0);
 inline constexpr OrderStatus OrderStatus_MAX =
-    static_cast<OrderStatus>(5);
+    static_cast<OrderStatus>(6);
 [[nodiscard]] inline bool OrderStatus_IsValid(int value) {
-  return 0 <= value && value <= 5;
+  return 0 <= value && value <= 6;
 }
-inline constexpr int OrderStatus_ARRAYSIZE = 5 + 1;
+inline constexpr int OrderStatus_ARRAYSIZE = 6 + 1;
 [[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
 OrderStatus_descriptor();
 [[nodiscard]] inline auto ProtobufInternalGetEnumDescriptor(OrderStatus) {
@@ -217,7 +227,7 @@ template <typename T>
 }
 template <>
 [[nodiscard]] inline const ::std::string& OrderStatus_Name(OrderStatus value) {
-  return ::google::protobuf::internal::NameOfDenseEnum<OrderStatus_descriptor, 0, 5>(
+  return ::google::protobuf::internal::NameOfDenseEnum<OrderStatus_descriptor, 0, 6>(
       static_cast<int>(value));
 }
 [[nodiscard]] inline bool OrderStatus_Parse(
@@ -231,6 +241,264 @@ using ::google::protobuf::internal::generated_enum::AbslUnparseFlag;
 // ===================================================================
 
 
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderCancelRequested final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.order.v1.OrderCancelRequested) */ {
+ public:
+  inline OrderCancelRequested() : OrderCancelRequested(nullptr) {}
+  ~OrderCancelRequested() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(OrderCancelRequested* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(OrderCancelRequested));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr OrderCancelRequested(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline OrderCancelRequested(const OrderCancelRequested& from) : OrderCancelRequested(nullptr, from) {}
+  inline OrderCancelRequested(OrderCancelRequested&& from) noexcept : OrderCancelRequested(nullptr, ::std::move(from)) {}
+  inline OrderCancelRequested& operator=(const OrderCancelRequested& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline OrderCancelRequested& operator=(OrderCancelRequested&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const OrderCancelRequested& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<OrderCancelRequested>(&OrderCancelRequested_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 2;
+  friend void swap(OrderCancelRequested& a, OrderCancelRequested& b) { a.Swap(&b); }
+  inline void Swap(OrderCancelRequested* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(OrderCancelRequested* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] OrderCancelRequested* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<OrderCancelRequested>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const OrderCancelRequested& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const OrderCancelRequested& from) { OrderCancelRequested::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(OrderCancelRequested* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.order.v1.OrderCancelRequested"; }
+
+  explicit OrderCancelRequested(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  OrderCancelRequested(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const OrderCancelRequested& from);
+  OrderCancelRequested(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, OrderCancelRequested&& from) noexcept
+      : OrderCancelRequested(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kEventIdFieldNumber = 1,
+    kOrderIdFieldNumber = 2,
+    kUserIdFieldNumber = 3,
+    kRequestedAtFieldNumber = 4,
+  };
+  // string event_id = 1 [json_name = "eventId"];
+  void clear_event_id() ;
+  [[nodiscard]] const ::std::string& event_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_event_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_event_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_event_id();
+  void set_allocated_event_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_event_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_event_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_event_id();
+
+  public:
+  // string order_id = 2 [json_name = "orderId"];
+  void clear_order_id() ;
+  [[nodiscard]] const ::std::string& order_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_order_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_order_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_order_id();
+  void set_allocated_order_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_order_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_order_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_order_id();
+
+  public:
+  // string user_id = 3 [json_name = "userId"];
+  void clear_user_id() ;
+  [[nodiscard]] const ::std::string& user_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_user_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_user_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_user_id();
+  void set_allocated_user_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_user_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_user_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_user_id();
+
+  public:
+  // .google.protobuf.Timestamp requested_at = 4 [json_name = "requestedAt"];
+  [[nodiscard]] bool has_requested_at()
+      const;
+  void clear_requested_at() ;
+  [[nodiscard]] const ::google::protobuf::Timestamp& requested_at() const;
+  [[nodiscard]] ::google::protobuf::Timestamp* PROTOBUF_NULLABLE release_requested_at();
+  ::google::protobuf::Timestamp* PROTOBUF_NONNULL mutable_requested_at();
+  void set_allocated_requested_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value);
+  void unsafe_arena_set_allocated_requested_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value);
+  ::google::protobuf::Timestamp* PROTOBUF_NULLABLE unsafe_arena_release_requested_at();
+
+  private:
+  const ::google::protobuf::Timestamp& _internal_requested_at() const;
+  ::google::protobuf::Timestamp* PROTOBUF_NONNULL _internal_mutable_requested_at();
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.order.v1.OrderCancelRequested)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<2, 4,
+                          1, 67,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const OrderCancelRequested& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr event_id_;
+    ::google::protobuf::internal::ArenaStringPtr order_id_;
+    ::google::protobuf::internal::ArenaStringPtr user_id_;
+    ::google::protobuf::Timestamp* PROTOBUF_NULLABLE requested_at_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2forder_2fv1_2forder_5fevents_2eproto;
+};
 // -------------------------------------------------------------------
 
 class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED MarketId final : public ::google::protobuf::Message
@@ -590,17 +858,16 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderAccepted final : public ::goog
   enum : int {
     kEventIdFieldNumber = 1,
     kUserIdFieldNumber = 14,
+    kGridZoneFieldNumber = 15,
+    kOrderIdFieldNumber = 16,
     kMarketIdFieldNumber = 4,
     kExpiresAtFieldNumber = 12,
     kCreatedAtFieldNumber = 13,
-    kOrderIdFieldNumber = 2,
-    kGridZoneIdFieldNumber = 5,
     kSideFieldNumber = 6,
     kOrderTypeFieldNumber = 7,
-    kStatusFieldNumber = 8,
     kPriceFieldNumber = 9,
     kQuantityFieldNumber = 10,
-    kRemainingQuantityFieldNumber = 11,
+    kStatusFieldNumber = 8,
   };
   // string event_id = 1 [json_name = "eventId"];
   void clear_event_id() ;
@@ -630,6 +897,36 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderAccepted final : public ::goog
   const ::std::string& _internal_user_id() const;
   PROTOBUF_ALWAYS_INLINE void _internal_set_user_id(const ::std::string& value);
   ::std::string* PROTOBUF_NONNULL _internal_mutable_user_id();
+
+  public:
+  // string grid_zone = 15 [json_name = "gridZone"];
+  void clear_grid_zone() ;
+  [[nodiscard]] const ::std::string& grid_zone() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_grid_zone(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_grid_zone();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_grid_zone();
+  void set_allocated_grid_zone(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_grid_zone() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_grid_zone(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_grid_zone();
+
+  public:
+  // string order_id = 16 [json_name = "orderId"];
+  void clear_order_id() ;
+  [[nodiscard]] const ::std::string& order_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_order_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_order_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_order_id();
+  void set_allocated_order_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_order_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_order_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_order_id();
 
   public:
   // .gridx.order.v1.MarketId market_id = 4 [json_name = "marketId"];
@@ -680,26 +977,6 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderAccepted final : public ::goog
   ::google::protobuf::Timestamp* PROTOBUF_NONNULL _internal_mutable_created_at();
 
   public:
-  // uint64 order_id = 2 [json_name = "orderId"];
-  void clear_order_id() ;
-  [[nodiscard]] ::uint64_t order_id() const;
-  void set_order_id(::uint64_t value);
-
-  private:
-  ::uint64_t _internal_order_id() const;
-  void _internal_set_order_id(::uint64_t value);
-
-  public:
-  // uint32 grid_zone_id = 5 [json_name = "gridZoneId"];
-  void clear_grid_zone_id() ;
-  [[nodiscard]] ::uint32_t grid_zone_id() const;
-  void set_grid_zone_id(::uint32_t value);
-
-  private:
-  ::uint32_t _internal_grid_zone_id() const;
-  void _internal_set_grid_zone_id(::uint32_t value);
-
-  public:
   // .gridx.order.v1.Side side = 6 [json_name = "side"];
   void clear_side() ;
   [[nodiscard]] ::gridx::order::v1::Side side() const;
@@ -718,16 +995,6 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderAccepted final : public ::goog
   private:
   ::gridx::order::v1::OrderType _internal_order_type() const;
   void _internal_set_order_type(::gridx::order::v1::OrderType value);
-
-  public:
-  // .gridx.order.v1.OrderStatus status = 8 [json_name = "status"];
-  void clear_status() ;
-  [[nodiscard]] ::gridx::order::v1::OrderStatus status() const;
-  void set_status(::gridx::order::v1::OrderStatus value);
-
-  private:
-  ::gridx::order::v1::OrderStatus _internal_status() const;
-  void _internal_set_status(::gridx::order::v1::OrderStatus value);
 
   public:
   // int64 price = 9 [json_name = "price"];
@@ -750,22 +1017,22 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderAccepted final : public ::goog
   void _internal_set_quantity(::int64_t value);
 
   public:
-  // double remaining_quantity = 11 [json_name = "remainingQuantity"];
-  void clear_remaining_quantity() ;
-  [[nodiscard]] double remaining_quantity() const;
-  void set_remaining_quantity(double value);
+  // .gridx.order.v1.OrderStatus status = 8 [json_name = "status"];
+  void clear_status() ;
+  [[nodiscard]] ::gridx::order::v1::OrderStatus status() const;
+  void set_status(::gridx::order::v1::OrderStatus value);
 
   private:
-  double _internal_remaining_quantity() const;
-  void _internal_set_remaining_quantity(double value);
+  ::gridx::order::v1::OrderStatus _internal_status() const;
+  void _internal_set_status(::gridx::order::v1::OrderStatus value);
 
   public:
   // @@protoc_insertion_point(class_scope:gridx.order.v1.OrderAccepted)
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<4, 13,
-                          3, 60,
+      ::google::protobuf::internal::TcParseTable<4, 12,
+                          3, 77,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -795,17 +1062,16 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED OrderAccepted final : public ::goog
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr event_id_;
     ::google::protobuf::internal::ArenaStringPtr user_id_;
+    ::google::protobuf::internal::ArenaStringPtr grid_zone_;
+    ::google::protobuf::internal::ArenaStringPtr order_id_;
     ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE market_id_;
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE expires_at_;
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE created_at_;
-    ::uint64_t order_id_;
-    ::uint32_t grid_zone_id_;
     int side_;
     int order_type_;
-    int status_;
     ::int64_t price_;
     ::int64_t quantity_;
-    double remaining_quantity_;
+    int status_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
@@ -989,28 +1255,408 @@ inline void OrderAccepted::set_allocated_event_id(::std::string* PROTOBUF_NULLAB
   // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.event_id)
 }
 
-// uint64 order_id = 2 [json_name = "orderId"];
-inline void OrderAccepted::clear_order_id() {
+// .gridx.order.v1.MarketId market_id = 4 [json_name = "marketId"];
+inline bool OrderAccepted::has_market_id() const {
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000010U);
+  PROTOBUF_ASSUME(!value || _impl_.market_id_ != nullptr);
+  return value;
+}
+inline void OrderAccepted::clear_market_id() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.order_id_ = ::uint64_t{0u};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  if (_impl_.market_id_ != nullptr) _impl_.market_id_->Clear();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
 }
-inline ::uint64_t OrderAccepted::order_id() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.order_id)
-  return _internal_order_id();
-}
-inline void OrderAccepted::set_order_id(::uint64_t value) {
-  _internal_set_order_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.order_id)
-}
-inline ::uint64_t OrderAccepted::_internal_order_id() const {
+inline const ::gridx::order::v1::MarketId& OrderAccepted::_internal_market_id() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.order_id_;
+  const ::gridx::order::v1::MarketId* p = _impl_.market_id_;
+  return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::gridx::order::v1::MarketId>(&::gridx::order::v1::MarketId_globals_);
 }
-inline void OrderAccepted::_internal_set_order_id(::uint64_t value) {
+inline const ::gridx::order::v1::MarketId& OrderAccepted::market_id() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.market_id)
+  return _internal_market_id();
+}
+inline void OrderAccepted::unsafe_arena_set_allocated_market_id(
+    ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.order_id_ = value;
+  if (GetArena() == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.market_id_);
+  }
+  _impl_.market_id_ = reinterpret_cast<::gridx::order::v1::MarketId*>(value);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  }
+  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderAccepted.market_id)
+}
+inline ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE OrderAccepted::release_market_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  ::gridx::order::v1::MarketId* released = _impl_.market_id_;
+  _impl_.market_id_ = nullptr;
+  if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
+    auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
+    released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    if (GetArena() == nullptr) {
+      delete old;
+    }
+  } else {
+    if (GetArena() != nullptr) {
+      released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    }
+  }
+  return released;
+}
+inline ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE OrderAccepted::unsafe_arena_release_market_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.market_id)
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  ::gridx::order::v1::MarketId* temp = _impl_.market_id_;
+  _impl_.market_id_ = nullptr;
+  return temp;
+}
+inline ::gridx::order::v1::MarketId* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_market_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (_impl_.market_id_ == nullptr) {
+    auto* p = ::google::protobuf::Message::DefaultConstruct<::gridx::order::v1::MarketId>(GetArena());
+    _impl_.market_id_ = reinterpret_cast<::gridx::order::v1::MarketId*>(p);
+  }
+  return _impl_.market_id_;
+}
+inline ::gridx::order::v1::MarketId* PROTOBUF_NONNULL OrderAccepted::mutable_market_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  ::gridx::order::v1::MarketId* _msg = _internal_mutable_market_id();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.market_id)
+  return _msg;
+}
+inline void OrderAccepted::set_allocated_market_id(::gridx::order::v1::MarketId* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::Arena* message_arena = GetArena();
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (message_arena == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.market_id_);
+  }
+
+  if (value != nullptr) {
+    ::google::protobuf::Arena* submessage_arena = value->GetArena();
+    if (message_arena != submessage_arena) {
+      value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
+    }
+    SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  }
+
+  _impl_.market_id_ = reinterpret_cast<::gridx::order::v1::MarketId*>(value);
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.market_id)
+}
+
+// .gridx.order.v1.Side side = 6 [json_name = "side"];
+inline void OrderAccepted::clear_side() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.side_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
+}
+inline ::gridx::order::v1::Side OrderAccepted::side() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.side)
+  return _internal_side();
+}
+inline void OrderAccepted::set_side(::gridx::order::v1::Side value) {
+  _internal_set_side(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000080U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.side)
+}
+inline ::gridx::order::v1::Side OrderAccepted::_internal_side() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return static_cast<::gridx::order::v1::Side>(_impl_.side_);
+}
+inline void OrderAccepted::_internal_set_side(::gridx::order::v1::Side value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.side_ = value;
+}
+
+// .gridx.order.v1.OrderType order_type = 7 [json_name = "orderType"];
+inline void OrderAccepted::clear_order_type() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_type_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
+}
+inline ::gridx::order::v1::OrderType OrderAccepted::order_type() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.order_type)
+  return _internal_order_type();
+}
+inline void OrderAccepted::set_order_type(::gridx::order::v1::OrderType value) {
+  _internal_set_order_type(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.order_type)
+}
+inline ::gridx::order::v1::OrderType OrderAccepted::_internal_order_type() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return static_cast<::gridx::order::v1::OrderType>(_impl_.order_type_);
+}
+inline void OrderAccepted::_internal_set_order_type(::gridx::order::v1::OrderType value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_type_ = value;
+}
+
+// .gridx.order.v1.OrderStatus status = 8 [json_name = "status"];
+inline void OrderAccepted::clear_status() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000800U);
+}
+inline ::gridx::order::v1::OrderStatus OrderAccepted::status() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.status)
+  return _internal_status();
+}
+inline void OrderAccepted::set_status(::gridx::order::v1::OrderStatus value) {
+  _internal_set_status(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000800U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.status)
+}
+inline ::gridx::order::v1::OrderStatus OrderAccepted::_internal_status() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return static_cast<::gridx::order::v1::OrderStatus>(_impl_.status_);
+}
+inline void OrderAccepted::_internal_set_status(::gridx::order::v1::OrderStatus value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = value;
+}
+
+// int64 price = 9 [json_name = "price"];
+inline void OrderAccepted::clear_price() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.price_ = ::int64_t{0};
+  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+}
+inline ::int64_t OrderAccepted::price() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.price)
+  return _internal_price();
+}
+inline void OrderAccepted::set_price(::int64_t value) {
+  _internal_set_price(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000200U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.price)
+}
+inline ::int64_t OrderAccepted::_internal_price() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.price_;
+}
+inline void OrderAccepted::_internal_set_price(::int64_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.price_ = value;
+}
+
+// int64 quantity = 10 [json_name = "quantity"];
+inline void OrderAccepted::clear_quantity() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.quantity_ = ::int64_t{0};
+  ClearHasBit(_impl_._has_bits_[0], 0x00000400U);
+}
+inline ::int64_t OrderAccepted::quantity() const {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.quantity)
+  return _internal_quantity();
+}
+inline void OrderAccepted::set_quantity(::int64_t value) {
+  _internal_set_quantity(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000400U);
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.quantity)
+}
+inline ::int64_t OrderAccepted::_internal_quantity() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.quantity_;
+}
+inline void OrderAccepted::_internal_set_quantity(::int64_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.quantity_ = value;
+}
+
+// .google.protobuf.Timestamp expires_at = 12 [json_name = "expiresAt"];
+inline bool OrderAccepted::has_expires_at() const {
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000020U);
+  PROTOBUF_ASSUME(!value || _impl_.expires_at_ != nullptr);
+  return value;
+}
+inline const ::google::protobuf::Timestamp& OrderAccepted::_internal_expires_at() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  const ::google::protobuf::Timestamp* p = _impl_.expires_at_;
+  return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::google::protobuf::Timestamp>(&::google::protobuf::Timestamp_globals_);
+}
+inline const ::google::protobuf::Timestamp& OrderAccepted::expires_at() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.expires_at)
+  return _internal_expires_at();
+}
+inline void OrderAccepted::unsafe_arena_set_allocated_expires_at(
+    ::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (GetArena() == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.expires_at_);
+  }
+  _impl_.expires_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  }
+  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderAccepted.expires_at)
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::release_expires_at() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  ::google::protobuf::Timestamp* released = _impl_.expires_at_;
+  _impl_.expires_at_ = nullptr;
+  if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
+    auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
+    released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    if (GetArena() == nullptr) {
+      delete old;
+    }
+  } else {
+    if (GetArena() != nullptr) {
+      released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    }
+  }
+  return released;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::unsafe_arena_release_expires_at() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.expires_at)
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  ::google::protobuf::Timestamp* temp = _impl_.expires_at_;
+  _impl_.expires_at_ = nullptr;
+  return temp;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_expires_at() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (_impl_.expires_at_ == nullptr) {
+    auto* p = ::google::protobuf::Message::DefaultConstruct<::google::protobuf::Timestamp>(GetArena());
+    _impl_.expires_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(p);
+  }
+  return _impl_.expires_at_;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::mutable_expires_at()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  ::google::protobuf::Timestamp* _msg = _internal_mutable_expires_at();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.expires_at)
+  return _msg;
+}
+inline void OrderAccepted::set_allocated_expires_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::Arena* message_arena = GetArena();
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (message_arena == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.expires_at_);
+  }
+
+  if (value != nullptr) {
+    ::google::protobuf::Arena* submessage_arena = reinterpret_cast<::google::protobuf::Message*>(value)->GetArena();
+    if (message_arena != submessage_arena) {
+      value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
+    }
+    SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  }
+
+  _impl_.expires_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.expires_at)
+}
+
+// .google.protobuf.Timestamp created_at = 13 [json_name = "createdAt"];
+inline bool OrderAccepted::has_created_at() const {
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000040U);
+  PROTOBUF_ASSUME(!value || _impl_.created_at_ != nullptr);
+  return value;
+}
+inline const ::google::protobuf::Timestamp& OrderAccepted::_internal_created_at() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  const ::google::protobuf::Timestamp* p = _impl_.created_at_;
+  return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::google::protobuf::Timestamp>(&::google::protobuf::Timestamp_globals_);
+}
+inline const ::google::protobuf::Timestamp& OrderAccepted::created_at() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.created_at)
+  return _internal_created_at();
+}
+inline void OrderAccepted::unsafe_arena_set_allocated_created_at(
+    ::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (GetArena() == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.created_at_);
+  }
+  _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000040U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+  }
+  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderAccepted.created_at)
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::release_created_at() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+  ::google::protobuf::Timestamp* released = _impl_.created_at_;
+  _impl_.created_at_ = nullptr;
+  if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
+    auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
+    released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    if (GetArena() == nullptr) {
+      delete old;
+    }
+  } else {
+    if (GetArena() != nullptr) {
+      released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    }
+  }
+  return released;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::unsafe_arena_release_created_at() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.created_at)
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+  ::google::protobuf::Timestamp* temp = _impl_.created_at_;
+  _impl_.created_at_ = nullptr;
+  return temp;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_created_at() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (_impl_.created_at_ == nullptr) {
+    auto* p = ::google::protobuf::Message::DefaultConstruct<::google::protobuf::Timestamp>(GetArena());
+    _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(p);
+  }
+  return _impl_.created_at_;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::mutable_created_at()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
+  ::google::protobuf::Timestamp* _msg = _internal_mutable_created_at();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.created_at)
+  return _msg;
+}
+inline void OrderAccepted::set_allocated_created_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::Arena* message_arena = GetArena();
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (message_arena == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.created_at_);
+  }
+
+  if (value != nullptr) {
+    ::google::protobuf::Arena* submessage_arena = reinterpret_cast<::google::protobuf::Message*>(value)->GetArena();
+    if (message_arena != submessage_arena) {
+      value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
+    }
+    SetHasBit(_impl_._has_bits_[0], 0x00000040U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
+  }
+
+  _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.created_at)
 }
 
 // string user_id = 14 [json_name = "userId"];
@@ -1077,400 +1723,365 @@ inline void OrderAccepted::set_allocated_user_id(::std::string* PROTOBUF_NULLABL
   // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.user_id)
 }
 
-// .gridx.order.v1.MarketId market_id = 4 [json_name = "marketId"];
-inline bool OrderAccepted::has_market_id() const {
-  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000004U);
-  PROTOBUF_ASSUME(!value || _impl_.market_id_ != nullptr);
-  return value;
-}
-inline void OrderAccepted::clear_market_id() {
+// string grid_zone = 15 [json_name = "gridZone"];
+inline void OrderAccepted::clear_grid_zone() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (_impl_.market_id_ != nullptr) _impl_.market_id_->Clear();
+  _impl_.grid_zone_.ClearToEmpty();
   ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
 }
-inline const ::gridx::order::v1::MarketId& OrderAccepted::_internal_market_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  const ::gridx::order::v1::MarketId* p = _impl_.market_id_;
-  return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::gridx::order::v1::MarketId>(&::gridx::order::v1::MarketId_globals_);
+inline const ::std::string& OrderAccepted::grid_zone() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.grid_zone)
+  return _internal_grid_zone();
 }
-inline const ::gridx::order::v1::MarketId& OrderAccepted::market_id() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.market_id)
-  return _internal_market_id();
-}
-inline void OrderAccepted::unsafe_arena_set_allocated_market_id(
-    ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE value) {
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void OrderAccepted::set_grid_zone(Arg_&& arg, Args_... args) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (GetArena() == nullptr) {
-    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.market_id_);
-  }
-  _impl_.market_id_ = reinterpret_cast<::gridx::order::v1::MarketId*>(value);
-  if (value != nullptr) {
-    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
-  } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
-  }
-  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderAccepted.market_id)
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  _impl_.grid_zone_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.grid_zone)
 }
-inline ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE OrderAccepted::release_market_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
-  ::gridx::order::v1::MarketId* released = _impl_.market_id_;
-  _impl_.market_id_ = nullptr;
-  if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
-    auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
-    released = ::google::protobuf::internal::DuplicateIfNonNull(released);
-    if (GetArena() == nullptr) {
-      delete old;
-    }
-  } else {
-    if (GetArena() != nullptr) {
-      released = ::google::protobuf::internal::DuplicateIfNonNull(released);
-    }
-  }
-  return released;
-}
-inline ::gridx::order::v1::MarketId* PROTOBUF_NULLABLE OrderAccepted::unsafe_arena_release_market_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.market_id)
-
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
-  ::gridx::order::v1::MarketId* temp = _impl_.market_id_;
-  _impl_.market_id_ = nullptr;
-  return temp;
-}
-inline ::gridx::order::v1::MarketId* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_market_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (_impl_.market_id_ == nullptr) {
-    auto* p = ::google::protobuf::Message::DefaultConstruct<::gridx::order::v1::MarketId>(GetArena());
-    _impl_.market_id_ = reinterpret_cast<::gridx::order::v1::MarketId*>(p);
-  }
-  return _impl_.market_id_;
-}
-inline ::gridx::order::v1::MarketId* PROTOBUF_NONNULL OrderAccepted::mutable_market_id()
+inline ::std::string* PROTOBUF_NONNULL OrderAccepted::mutable_grid_zone()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
   SetHasBit(_impl_._has_bits_[0], 0x00000004U);
-  ::gridx::order::v1::MarketId* _msg = _internal_mutable_market_id();
-  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.market_id)
-  return _msg;
+  ::std::string* _s = _internal_mutable_grid_zone();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.grid_zone)
+  return _s;
 }
-inline void OrderAccepted::set_allocated_market_id(::gridx::order::v1::MarketId* PROTOBUF_NULLABLE value) {
-  ::google::protobuf::Arena* message_arena = GetArena();
+inline const ::std::string& OrderAccepted::_internal_grid_zone() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grid_zone_.Get();
+}
+inline void OrderAccepted::_internal_set_grid_zone(const ::std::string& value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (message_arena == nullptr) {
-    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.market_id_);
+  _impl_.grid_zone_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_grid_zone() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.grid_zone_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE OrderAccepted::release_grid_zone() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.grid_zone)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000004U)) {
+    return nullptr;
   }
-
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  auto* released = _impl_.grid_zone_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.grid_zone_.Set("", GetArena());
+  }
+  return released;
+}
+inline void OrderAccepted::set_allocated_grid_zone(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
   if (value != nullptr) {
-    ::google::protobuf::Arena* submessage_arena = value->GetArena();
-    if (message_arena != submessage_arena) {
-      value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
-    }
     SetHasBit(_impl_._has_bits_[0], 0x00000004U);
   } else {
     ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
   }
-
-  _impl_.market_id_ = reinterpret_cast<::gridx::order::v1::MarketId*>(value);
-  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.market_id)
-}
-
-// uint32 grid_zone_id = 5 [json_name = "gridZoneId"];
-inline void OrderAccepted::clear_grid_zone_id() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.grid_zone_id_ = 0u;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
-}
-inline ::uint32_t OrderAccepted::grid_zone_id() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.grid_zone_id)
-  return _internal_grid_zone_id();
-}
-inline void OrderAccepted::set_grid_zone_id(::uint32_t value) {
-  _internal_set_grid_zone_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.grid_zone_id)
-}
-inline ::uint32_t OrderAccepted::_internal_grid_zone_id() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.grid_zone_id_;
-}
-inline void OrderAccepted::_internal_set_grid_zone_id(::uint32_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.grid_zone_id_ = value;
-}
-
-// .gridx.order.v1.Side side = 6 [json_name = "side"];
-inline void OrderAccepted::clear_side() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.side_ = 0;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
-}
-inline ::gridx::order::v1::Side OrderAccepted::side() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.side)
-  return _internal_side();
-}
-inline void OrderAccepted::set_side(::gridx::order::v1::Side value) {
-  _internal_set_side(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000080U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.side)
-}
-inline ::gridx::order::v1::Side OrderAccepted::_internal_side() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return static_cast<::gridx::order::v1::Side>(_impl_.side_);
-}
-inline void OrderAccepted::_internal_set_side(::gridx::order::v1::Side value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.side_ = value;
-}
-
-// .gridx.order.v1.OrderType order_type = 7 [json_name = "orderType"];
-inline void OrderAccepted::clear_order_type() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.order_type_ = 0;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
-}
-inline ::gridx::order::v1::OrderType OrderAccepted::order_type() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.order_type)
-  return _internal_order_type();
-}
-inline void OrderAccepted::set_order_type(::gridx::order::v1::OrderType value) {
-  _internal_set_order_type(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.order_type)
-}
-inline ::gridx::order::v1::OrderType OrderAccepted::_internal_order_type() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return static_cast<::gridx::order::v1::OrderType>(_impl_.order_type_);
-}
-inline void OrderAccepted::_internal_set_order_type(::gridx::order::v1::OrderType value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.order_type_ = value;
-}
-
-// .gridx.order.v1.OrderStatus status = 8 [json_name = "status"];
-inline void OrderAccepted::clear_status() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.status_ = 0;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
-}
-inline ::gridx::order::v1::OrderStatus OrderAccepted::status() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.status)
-  return _internal_status();
-}
-inline void OrderAccepted::set_status(::gridx::order::v1::OrderStatus value) {
-  _internal_set_status(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000200U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.status)
-}
-inline ::gridx::order::v1::OrderStatus OrderAccepted::_internal_status() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return static_cast<::gridx::order::v1::OrderStatus>(_impl_.status_);
-}
-inline void OrderAccepted::_internal_set_status(::gridx::order::v1::OrderStatus value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.status_ = value;
-}
-
-// int64 price = 9 [json_name = "price"];
-inline void OrderAccepted::clear_price() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.price_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000400U);
-}
-inline ::int64_t OrderAccepted::price() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.price)
-  return _internal_price();
-}
-inline void OrderAccepted::set_price(::int64_t value) {
-  _internal_set_price(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000400U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.price)
-}
-inline ::int64_t OrderAccepted::_internal_price() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.price_;
-}
-inline void OrderAccepted::_internal_set_price(::int64_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.price_ = value;
-}
-
-// int64 quantity = 10 [json_name = "quantity"];
-inline void OrderAccepted::clear_quantity() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.quantity_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000800U);
-}
-inline ::int64_t OrderAccepted::quantity() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.quantity)
-  return _internal_quantity();
-}
-inline void OrderAccepted::set_quantity(::int64_t value) {
-  _internal_set_quantity(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000800U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.quantity)
-}
-inline ::int64_t OrderAccepted::_internal_quantity() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.quantity_;
-}
-inline void OrderAccepted::_internal_set_quantity(::int64_t value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.quantity_ = value;
-}
-
-// double remaining_quantity = 11 [json_name = "remainingQuantity"];
-inline void OrderAccepted::clear_remaining_quantity() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.remaining_quantity_ = 0;
-  ClearHasBit(_impl_._has_bits_[0], 0x00001000U);
-}
-inline double OrderAccepted::remaining_quantity() const {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.remaining_quantity)
-  return _internal_remaining_quantity();
-}
-inline void OrderAccepted::set_remaining_quantity(double value) {
-  _internal_set_remaining_quantity(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00001000U);
-  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.remaining_quantity)
-}
-inline double OrderAccepted::_internal_remaining_quantity() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  return _impl_.remaining_quantity_;
-}
-inline void OrderAccepted::_internal_set_remaining_quantity(double value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  _impl_.remaining_quantity_ = value;
-}
-
-// .google.protobuf.Timestamp expires_at = 12 [json_name = "expiresAt"];
-inline bool OrderAccepted::has_expires_at() const {
-  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000008U);
-  PROTOBUF_ASSUME(!value || _impl_.expires_at_ != nullptr);
-  return value;
-}
-inline const ::google::protobuf::Timestamp& OrderAccepted::_internal_expires_at() const {
-  ::google::protobuf::internal::TSanRead(&_impl_);
-  const ::google::protobuf::Timestamp* p = _impl_.expires_at_;
-  return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::google::protobuf::Timestamp>(&::google::protobuf::Timestamp_globals_);
-}
-inline const ::google::protobuf::Timestamp& OrderAccepted::expires_at() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.expires_at)
-  return _internal_expires_at();
-}
-inline void OrderAccepted::unsafe_arena_set_allocated_expires_at(
-    ::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (GetArena() == nullptr) {
-    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.expires_at_);
+  _impl_.grid_zone_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.grid_zone_.IsDefault()) {
+    _impl_.grid_zone_.Set("", GetArena());
   }
-  _impl_.expires_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
-  if (value != nullptr) {
-    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
-  } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
-  }
-  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderAccepted.expires_at)
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.grid_zone)
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::release_expires_at() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
 
+// string order_id = 16 [json_name = "orderId"];
+inline void OrderAccepted::clear_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_id_.ClearToEmpty();
   ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
-  ::google::protobuf::Timestamp* released = _impl_.expires_at_;
-  _impl_.expires_at_ = nullptr;
-  if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
-    auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
-    released = ::google::protobuf::internal::DuplicateIfNonNull(released);
-    if (GetArena() == nullptr) {
-      delete old;
-    }
-  } else {
-    if (GetArena() != nullptr) {
-      released = ::google::protobuf::internal::DuplicateIfNonNull(released);
-    }
-  }
-  return released;
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::unsafe_arena_release_expires_at() {
+inline const ::std::string& OrderAccepted::order_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.order_id)
+  return _internal_order_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void OrderAccepted::set_order_id(Arg_&& arg, Args_... args) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.expires_at)
-
-  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
-  ::google::protobuf::Timestamp* temp = _impl_.expires_at_;
-  _impl_.expires_at_ = nullptr;
-  return temp;
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  _impl_.order_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderAccepted.order_id)
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_expires_at() {
-  ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (_impl_.expires_at_ == nullptr) {
-    auto* p = ::google::protobuf::Message::DefaultConstruct<::google::protobuf::Timestamp>(GetArena());
-    _impl_.expires_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(p);
-  }
-  return _impl_.expires_at_;
-}
-inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::mutable_expires_at()
+inline ::std::string* PROTOBUF_NONNULL OrderAccepted::mutable_order_id()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
   SetHasBit(_impl_._has_bits_[0], 0x00000008U);
-  ::google::protobuf::Timestamp* _msg = _internal_mutable_expires_at();
-  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.expires_at)
-  return _msg;
+  ::std::string* _s = _internal_mutable_order_id();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.order_id)
+  return _s;
 }
-inline void OrderAccepted::set_allocated_expires_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
-  ::google::protobuf::Arena* message_arena = GetArena();
+inline const ::std::string& OrderAccepted::_internal_order_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.order_id_.Get();
+}
+inline void OrderAccepted::_internal_set_order_id(const ::std::string& value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (message_arena == nullptr) {
-    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.expires_at_);
+  _impl_.order_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.order_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE OrderAccepted::release_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.order_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000008U)) {
+    return nullptr;
   }
-
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  auto* released = _impl_.order_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.order_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void OrderAccepted::set_allocated_order_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
   if (value != nullptr) {
-    ::google::protobuf::Arena* submessage_arena = reinterpret_cast<::google::protobuf::Message*>(value)->GetArena();
-    if (message_arena != submessage_arena) {
-      value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
-    }
     SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
     ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
-
-  _impl_.expires_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
-  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.expires_at)
+  _impl_.order_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.order_id_.IsDefault()) {
+    _impl_.order_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.order_id)
 }
 
-// .google.protobuf.Timestamp created_at = 13 [json_name = "createdAt"];
-inline bool OrderAccepted::has_created_at() const {
-  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000010U);
-  PROTOBUF_ASSUME(!value || _impl_.created_at_ != nullptr);
+// -------------------------------------------------------------------
+
+// OrderCancelRequested
+
+// string event_id = 1 [json_name = "eventId"];
+inline void OrderCancelRequested::clear_event_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.event_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::std::string& OrderCancelRequested::event_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderCancelRequested.event_id)
+  return _internal_event_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void OrderCancelRequested::set_event_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  _impl_.event_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderCancelRequested.event_id)
+}
+inline ::std::string* PROTOBUF_NONNULL OrderCancelRequested::mutable_event_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  ::std::string* _s = _internal_mutable_event_id();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderCancelRequested.event_id)
+  return _s;
+}
+inline const ::std::string& OrderCancelRequested::_internal_event_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.event_id_.Get();
+}
+inline void OrderCancelRequested::_internal_set_event_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.event_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL OrderCancelRequested::_internal_mutable_event_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.event_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE OrderCancelRequested::release_event_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderCancelRequested.event_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  auto* released = _impl_.event_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.event_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void OrderCancelRequested::set_allocated_event_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  }
+  _impl_.event_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.event_id_.IsDefault()) {
+    _impl_.event_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderCancelRequested.event_id)
+}
+
+// string order_id = 2 [json_name = "orderId"];
+inline void OrderCancelRequested::clear_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+}
+inline const ::std::string& OrderCancelRequested::order_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderCancelRequested.order_id)
+  return _internal_order_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void OrderCancelRequested::set_order_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  _impl_.order_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderCancelRequested.order_id)
+}
+inline ::std::string* PROTOBUF_NONNULL OrderCancelRequested::mutable_order_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  ::std::string* _s = _internal_mutable_order_id();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderCancelRequested.order_id)
+  return _s;
+}
+inline const ::std::string& OrderCancelRequested::_internal_order_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.order_id_.Get();
+}
+inline void OrderCancelRequested::_internal_set_order_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.order_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL OrderCancelRequested::_internal_mutable_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.order_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE OrderCancelRequested::release_order_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderCancelRequested.order_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000002U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  auto* released = _impl_.order_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.order_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void OrderCancelRequested::set_allocated_order_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  }
+  _impl_.order_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.order_id_.IsDefault()) {
+    _impl_.order_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderCancelRequested.order_id)
+}
+
+// string user_id = 3 [json_name = "userId"];
+inline void OrderCancelRequested::clear_user_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.user_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+}
+inline const ::std::string& OrderCancelRequested::user_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderCancelRequested.user_id)
+  return _internal_user_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void OrderCancelRequested::set_user_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  _impl_.user_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.order.v1.OrderCancelRequested.user_id)
+}
+inline ::std::string* PROTOBUF_NONNULL OrderCancelRequested::mutable_user_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ::std::string* _s = _internal_mutable_user_id();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderCancelRequested.user_id)
+  return _s;
+}
+inline const ::std::string& OrderCancelRequested::_internal_user_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.user_id_.Get();
+}
+inline void OrderCancelRequested::_internal_set_user_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.user_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL OrderCancelRequested::_internal_mutable_user_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.user_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE OrderCancelRequested::release_user_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderCancelRequested.user_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000004U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  auto* released = _impl_.user_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.user_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void OrderCancelRequested::set_allocated_user_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  }
+  _impl_.user_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.user_id_.IsDefault()) {
+    _impl_.user_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderCancelRequested.user_id)
+}
+
+// .google.protobuf.Timestamp requested_at = 4 [json_name = "requestedAt"];
+inline bool OrderCancelRequested::has_requested_at() const {
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000008U);
+  PROTOBUF_ASSUME(!value || _impl_.requested_at_ != nullptr);
   return value;
 }
-inline const ::google::protobuf::Timestamp& OrderAccepted::_internal_created_at() const {
+inline const ::google::protobuf::Timestamp& OrderCancelRequested::_internal_requested_at() const {
   ::google::protobuf::internal::TSanRead(&_impl_);
-  const ::google::protobuf::Timestamp* p = _impl_.created_at_;
+  const ::google::protobuf::Timestamp* p = _impl_.requested_at_;
   return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::google::protobuf::Timestamp>(&::google::protobuf::Timestamp_globals_);
 }
-inline const ::google::protobuf::Timestamp& OrderAccepted::created_at() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderAccepted.created_at)
-  return _internal_created_at();
+inline const ::google::protobuf::Timestamp& OrderCancelRequested::requested_at() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.order.v1.OrderCancelRequested.requested_at)
+  return _internal_requested_at();
 }
-inline void OrderAccepted::unsafe_arena_set_allocated_created_at(
+inline void OrderCancelRequested::unsafe_arena_set_allocated_requested_at(
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (GetArena() == nullptr) {
-    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.created_at_);
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.requested_at_);
   }
-  _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  _impl_.requested_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   if (value != nullptr) {
-    SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
-  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderAccepted.created_at)
+  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.order.v1.OrderCancelRequested.requested_at)
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::release_created_at() {
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderCancelRequested::release_requested_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
-  ::google::protobuf::Timestamp* released = _impl_.created_at_;
-  _impl_.created_at_ = nullptr;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ::google::protobuf::Timestamp* released = _impl_.requested_at_;
+  _impl_.requested_at_ = nullptr;
   if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
     auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
     released = ::google::protobuf::internal::DuplicateIfNonNull(released);
@@ -1484,35 +2095,35 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::release_c
   }
   return released;
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderAccepted::unsafe_arena_release_created_at() {
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE OrderCancelRequested::unsafe_arena_release_requested_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderAccepted.created_at)
+  // @@protoc_insertion_point(field_release:gridx.order.v1.OrderCancelRequested.requested_at)
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
-  ::google::protobuf::Timestamp* temp = _impl_.created_at_;
-  _impl_.created_at_ = nullptr;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ::google::protobuf::Timestamp* temp = _impl_.requested_at_;
+  _impl_.requested_at_ = nullptr;
   return temp;
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::_internal_mutable_created_at() {
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderCancelRequested::_internal_mutable_requested_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
-  if (_impl_.created_at_ == nullptr) {
+  if (_impl_.requested_at_ == nullptr) {
     auto* p = ::google::protobuf::Message::DefaultConstruct<::google::protobuf::Timestamp>(GetArena());
-    _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(p);
+    _impl_.requested_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(p);
   }
-  return _impl_.created_at_;
+  return _impl_.requested_at_;
 }
-inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderAccepted::mutable_created_at()
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL OrderCancelRequested::mutable_requested_at()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
-  ::google::protobuf::Timestamp* _msg = _internal_mutable_created_at();
-  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderAccepted.created_at)
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ::google::protobuf::Timestamp* _msg = _internal_mutable_requested_at();
+  // @@protoc_insertion_point(field_mutable:gridx.order.v1.OrderCancelRequested.requested_at)
   return _msg;
 }
-inline void OrderAccepted::set_allocated_created_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+inline void OrderCancelRequested::set_allocated_requested_at(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
   ::google::protobuf::Arena* message_arena = GetArena();
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (message_arena == nullptr) {
-    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.created_at_);
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.requested_at_);
   }
 
   if (value != nullptr) {
@@ -1520,13 +2131,13 @@ inline void OrderAccepted::set_allocated_created_at(::google::protobuf::Timestam
     if (message_arena != submessage_arena) {
       value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
     }
-    SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
 
-  _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
-  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderAccepted.created_at)
+  _impl_.requested_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  // @@protoc_insertion_point(field_set_allocated:gridx.order.v1.OrderCancelRequested.requested_at)
 }
 
 #ifdef __GNUC__
