@@ -65,6 +65,8 @@ namespace billing {
 namespace v1 {
 enum DepositStatus : int;
 extern const uint32_t DepositStatus_internal_data_[];
+enum TransactionStatus : int;
+extern const uint32_t TransactionStatus_internal_data_[];
 enum WalletStatus : int;
 extern const uint32_t WalletStatus_internal_data_[];
 enum WithdrawalStatus : int;
@@ -246,6 +248,9 @@ template <>
 internal::EnumTraitsT<::gridx::billing::v1::DepositStatus_internal_data_>
     internal::EnumTraitsImpl::value<::gridx::billing::v1::DepositStatus>;
 template <>
+internal::EnumTraitsT<::gridx::billing::v1::TransactionStatus_internal_data_>
+    internal::EnumTraitsImpl::value<::gridx::billing::v1::TransactionStatus>;
+template <>
 internal::EnumTraitsT<::gridx::billing::v1::WalletStatus_internal_data_>
     internal::EnumTraitsImpl::value<::gridx::billing::v1::WalletStatus>;
 template <>
@@ -387,6 +392,47 @@ template <>
 [[nodiscard]] inline bool WithdrawalStatus_Parse(
     ::absl::string_view name, WithdrawalStatus* PROTOBUF_NONNULL value) {
   return ::google::protobuf::internal::ParseNamedEnum<WithdrawalStatus>(WithdrawalStatus_descriptor(), name,
+                                           value);
+}
+enum TransactionStatus : int {
+  TRANSACTION_STATUS_UNSPECIFIED = 0,
+  TRANSACTION_STATUS_PENDING = 1,
+  TRANSACTION_STATUS_COMPLETED = 2,
+  TransactionStatus_INT_MIN_SENTINEL_DO_NOT_USE_ =
+      ::std::numeric_limits<::int32_t>::min(),
+  TransactionStatus_INT_MAX_SENTINEL_DO_NOT_USE_ =
+      ::std::numeric_limits<::int32_t>::max(),
+};
+
+extern const uint32_t TransactionStatus_internal_data_[];
+inline constexpr TransactionStatus TransactionStatus_MIN =
+    static_cast<TransactionStatus>(0);
+inline constexpr TransactionStatus TransactionStatus_MAX =
+    static_cast<TransactionStatus>(2);
+[[nodiscard]] inline bool TransactionStatus_IsValid(int value) {
+  return 0 <= value && value <= 2;
+}
+inline constexpr int TransactionStatus_ARRAYSIZE = 2 + 1;
+[[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
+TransactionStatus_descriptor();
+[[nodiscard]] inline auto ProtobufInternalGetEnumDescriptor(TransactionStatus) {
+  return TransactionStatus_descriptor();
+}
+template <typename T>
+[[nodiscard]] const ::std::string& TransactionStatus_Name(T value) {
+  static_assert(::std::is_same<T, TransactionStatus>::value ||
+                    ::std::is_integral<T>::value,
+                "Incorrect type passed to TransactionStatus_Name().");
+  return TransactionStatus_Name(static_cast<TransactionStatus>(value));
+}
+template <>
+[[nodiscard]] inline const ::std::string& TransactionStatus_Name(TransactionStatus value) {
+  return ::google::protobuf::internal::NameOfDenseEnum<TransactionStatus_descriptor, 0, 2>(
+      static_cast<int>(value));
+}
+[[nodiscard]] inline bool TransactionStatus_Parse(
+    ::absl::string_view name, TransactionStatus* PROTOBUF_NONNULL value) {
+  return ::google::protobuf::internal::ParseNamedEnum<TransactionStatus>(TransactionStatus_descriptor(), name,
                                            value);
 }
 using ::google::protobuf::internal::generated_enum::AbslParseFlag;
@@ -999,6 +1045,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListTransactionsRequest final : pub
   // accessors -------------------------------------------------------
   enum : int {
     kPageTokenFieldNumber = 2,
+    kTypeFieldNumber = 3,
     kPageSizeFieldNumber = 1,
   };
   // string page_token = 2 [json_name = "pageToken"];
@@ -1016,6 +1063,21 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListTransactionsRequest final : pub
   ::std::string* PROTOBUF_NONNULL _internal_mutable_page_token();
 
   public:
+  // string type = 3 [json_name = "type"];
+  void clear_type() ;
+  [[nodiscard]] const ::std::string& type() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_type(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_type();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_type();
+  void set_allocated_type(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_type() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_type(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_type();
+
+  public:
   // int32 page_size = 1 [json_name = "pageSize"];
   void clear_page_size() ;
   [[nodiscard]] ::int32_t page_size() const;
@@ -1030,8 +1092,8 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListTransactionsRequest final : pub
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<1, 2,
-                          0, 59,
+      ::google::protobuf::internal::TcParseTable<2, 3,
+                          0, 63,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -1060,6 +1122,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListTransactionsRequest final : pub
     ::google::protobuf::internal::HasBits<1> _has_bits_;
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr page_token_;
+    ::google::protobuf::internal::ArenaStringPtr type_;
     ::int32_t page_size_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
@@ -2871,10 +2934,12 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TransactionItem final : public ::go
   enum : int {
     kJournalIdFieldNumber = 2,
     kTypeFieldNumber = 3,
+    kReferenceIdFieldNumber = 8,
     kCreatedAtFieldNumber = 6,
     kEntryIdFieldNumber = 1,
     kAmountFieldNumber = 4,
     kBalanceAfterFieldNumber = 5,
+    kStatusFieldNumber = 7,
   };
   // string journal_id = 2 [json_name = "journalId"];
   void clear_journal_id() ;
@@ -2904,6 +2969,21 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TransactionItem final : public ::go
   const ::std::string& _internal_type() const;
   PROTOBUF_ALWAYS_INLINE void _internal_set_type(const ::std::string& value);
   ::std::string* PROTOBUF_NONNULL _internal_mutable_type();
+
+  public:
+  // string reference_id = 8 [json_name = "referenceId"];
+  void clear_reference_id() ;
+  [[nodiscard]] const ::std::string& reference_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_reference_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_reference_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_reference_id();
+  void set_allocated_reference_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_reference_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_reference_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_reference_id();
 
   public:
   // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
@@ -2952,12 +3032,22 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TransactionItem final : public ::go
   void _internal_set_balance_after(::int64_t value);
 
   public:
+  // .gridx.billing.v1.TransactionStatus status = 7 [json_name = "status"];
+  void clear_status() ;
+  [[nodiscard]] ::gridx::billing::v1::TransactionStatus status() const;
+  void set_status(::gridx::billing::v1::TransactionStatus value);
+
+  private:
+  ::gridx::billing::v1::TransactionStatus _internal_status() const;
+  void _internal_set_status(::gridx::billing::v1::TransactionStatus value);
+
+  public:
   // @@protoc_insertion_point(class_scope:gridx.billing.v1.TransactionItem)
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<3, 6,
-                          1, 55,
+      ::google::protobuf::internal::TcParseTable<3, 8,
+                          1, 75,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -2987,10 +3077,12 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TransactionItem final : public ::go
     ::google::protobuf::internal::CachedSize _cached_size_;
     ::google::protobuf::internal::ArenaStringPtr journal_id_;
     ::google::protobuf::internal::ArenaStringPtr type_;
+    ::google::protobuf::internal::ArenaStringPtr reference_id_;
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE created_at_;
     ::int64_t entry_id_;
     ::int64_t amount_;
     ::int64_t balance_after_;
+    int status_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
@@ -7645,7 +7737,7 @@ inline void ListWithdrawalsResponse::set_allocated_next_page_token(::std::string
 inline void ListTransactionsRequest::clear_page_size() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.page_size_ = 0;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
 }
 inline ::int32_t ListTransactionsRequest::page_size() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.ListTransactionsRequest.page_size)
@@ -7653,7 +7745,7 @@ inline ::int32_t ListTransactionsRequest::page_size() const {
 }
 inline void ListTransactionsRequest::set_page_size(::int32_t value) {
   _internal_set_page_size(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.ListTransactionsRequest.page_size)
 }
 inline ::int32_t ListTransactionsRequest::_internal_page_size() const {
@@ -7729,6 +7821,70 @@ inline void ListTransactionsRequest::set_allocated_page_token(::std::string* PRO
   // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.ListTransactionsRequest.page_token)
 }
 
+// string type = 3 [json_name = "type"];
+inline void ListTransactionsRequest::clear_type() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.type_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+}
+inline const ::std::string& ListTransactionsRequest::type() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.ListTransactionsRequest.type)
+  return _internal_type();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void ListTransactionsRequest::set_type(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  _impl_.type_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.ListTransactionsRequest.type)
+}
+inline ::std::string* PROTOBUF_NONNULL ListTransactionsRequest::mutable_type()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  ::std::string* _s = _internal_mutable_type();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.ListTransactionsRequest.type)
+  return _s;
+}
+inline const ::std::string& ListTransactionsRequest::_internal_type() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.type_.Get();
+}
+inline void ListTransactionsRequest::_internal_set_type(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.type_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL ListTransactionsRequest::_internal_mutable_type() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.type_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE ListTransactionsRequest::release_type() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.ListTransactionsRequest.type)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000002U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  auto* released = _impl_.type_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.type_.Set("", GetArena());
+  }
+  return released;
+}
+inline void ListTransactionsRequest::set_allocated_type(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  }
+  _impl_.type_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.type_.IsDefault()) {
+    _impl_.type_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.ListTransactionsRequest.type)
+}
+
 // -------------------------------------------------------------------
 
 // TransactionItem
@@ -7737,7 +7893,7 @@ inline void ListTransactionsRequest::set_allocated_page_token(::std::string* PRO
 inline void TransactionItem::clear_entry_id() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.entry_id_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
 }
 inline ::int64_t TransactionItem::entry_id() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.TransactionItem.entry_id)
@@ -7745,7 +7901,7 @@ inline ::int64_t TransactionItem::entry_id() const {
 }
 inline void TransactionItem::set_entry_id(::int64_t value) {
   _internal_set_entry_id(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.TransactionItem.entry_id)
 }
 inline ::int64_t TransactionItem::_internal_entry_id() const {
@@ -7889,7 +8045,7 @@ inline void TransactionItem::set_allocated_type(::std::string* PROTOBUF_NULLABLE
 inline void TransactionItem::clear_amount() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.amount_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
 }
 inline ::int64_t TransactionItem::amount() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.TransactionItem.amount)
@@ -7897,7 +8053,7 @@ inline ::int64_t TransactionItem::amount() const {
 }
 inline void TransactionItem::set_amount(::int64_t value) {
   _internal_set_amount(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.TransactionItem.amount)
 }
 inline ::int64_t TransactionItem::_internal_amount() const {
@@ -7913,7 +8069,7 @@ inline void TransactionItem::_internal_set_amount(::int64_t value) {
 inline void TransactionItem::clear_balance_after() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.balance_after_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
 }
 inline ::int64_t TransactionItem::balance_after() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.TransactionItem.balance_after)
@@ -7921,7 +8077,7 @@ inline ::int64_t TransactionItem::balance_after() const {
 }
 inline void TransactionItem::set_balance_after(::int64_t value) {
   _internal_set_balance_after(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.TransactionItem.balance_after)
 }
 inline ::int64_t TransactionItem::_internal_balance_after() const {
@@ -7935,7 +8091,7 @@ inline void TransactionItem::_internal_set_balance_after(::int64_t value) {
 
 // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
 inline bool TransactionItem::has_created_at() const {
-  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000004U);
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000008U);
   PROTOBUF_ASSUME(!value || _impl_.created_at_ != nullptr);
   return value;
 }
@@ -7956,16 +8112,16 @@ inline void TransactionItem::unsafe_arena_set_allocated_created_at(
   }
   _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   if (value != nullptr) {
-    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
   // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.billing.v1.TransactionItem.created_at)
 }
 inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE TransactionItem::release_created_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   ::google::protobuf::Timestamp* released = _impl_.created_at_;
   _impl_.created_at_ = nullptr;
   if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
@@ -7985,7 +8141,7 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE TransactionItem::unsafe_
   ::google::protobuf::internal::TSanWrite(&_impl_);
   // @@protoc_insertion_point(field_release:gridx.billing.v1.TransactionItem.created_at)
 
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   ::google::protobuf::Timestamp* temp = _impl_.created_at_;
   _impl_.created_at_ = nullptr;
   return temp;
@@ -8000,7 +8156,7 @@ inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL TransactionItem::_interna
 }
 inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL TransactionItem::mutable_created_at()
     ABSL_ATTRIBUTE_LIFETIME_BOUND {
-  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   ::google::protobuf::Timestamp* _msg = _internal_mutable_created_at();
   // @@protoc_insertion_point(field_mutable:gridx.billing.v1.TransactionItem.created_at)
   return _msg;
@@ -8017,13 +8173,101 @@ inline void TransactionItem::set_allocated_created_at(::google::protobuf::Timest
     if (message_arena != submessage_arena) {
       value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
     }
-    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
   } else {
-    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
   }
 
   _impl_.created_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.TransactionItem.created_at)
+}
+
+// .gridx.billing.v1.TransactionStatus status = 7 [json_name = "status"];
+inline void TransactionItem::clear_status() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000080U);
+}
+inline ::gridx::billing::v1::TransactionStatus TransactionItem::status() const {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.TransactionItem.status)
+  return _internal_status();
+}
+inline void TransactionItem::set_status(::gridx::billing::v1::TransactionStatus value) {
+  _internal_set_status(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000080U);
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.TransactionItem.status)
+}
+inline ::gridx::billing::v1::TransactionStatus TransactionItem::_internal_status() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return static_cast<::gridx::billing::v1::TransactionStatus>(_impl_.status_);
+}
+inline void TransactionItem::_internal_set_status(::gridx::billing::v1::TransactionStatus value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.status_ = value;
+}
+
+// string reference_id = 8 [json_name = "referenceId"];
+inline void TransactionItem::clear_reference_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.reference_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+}
+inline const ::std::string& TransactionItem::reference_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.TransactionItem.reference_id)
+  return _internal_reference_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void TransactionItem::set_reference_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  _impl_.reference_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.TransactionItem.reference_id)
+}
+inline ::std::string* PROTOBUF_NONNULL TransactionItem::mutable_reference_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ::std::string* _s = _internal_mutable_reference_id();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.TransactionItem.reference_id)
+  return _s;
+}
+inline const ::std::string& TransactionItem::_internal_reference_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.reference_id_.Get();
+}
+inline void TransactionItem::_internal_set_reference_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.reference_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL TransactionItem::_internal_mutable_reference_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.reference_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE TransactionItem::release_reference_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.TransactionItem.reference_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000004U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  auto* released = _impl_.reference_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.reference_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void TransactionItem::set_allocated_reference_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  }
+  _impl_.reference_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.reference_id_.IsDefault()) {
+    _impl_.reference_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.TransactionItem.reference_id)
 }
 
 // -------------------------------------------------------------------
@@ -8179,6 +8423,12 @@ struct is_proto_enum<::gridx::billing::v1::WithdrawalStatus> : std::true_type {}
 template <>
 inline const EnumDescriptor* PROTOBUF_NONNULL GetEnumDescriptor<::gridx::billing::v1::WithdrawalStatus>() {
   return ::gridx::billing::v1::WithdrawalStatus_descriptor();
+}
+template <>
+struct is_proto_enum<::gridx::billing::v1::TransactionStatus> : std::true_type {};
+template <>
+inline const EnumDescriptor* PROTOBUF_NONNULL GetEnumDescriptor<::gridx::billing::v1::TransactionStatus>() {
+  return ::gridx::billing::v1::TransactionStatus_descriptor();
 }
 
 }  // namespace protobuf

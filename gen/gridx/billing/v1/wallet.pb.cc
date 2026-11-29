@@ -405,11 +405,11 @@ constexpr ListTransactionsRequest::ParseTableT_ ListTransactionsRequest::Interna
     {
       PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_._has_bits_),
       0, // no _extensions_
-      2, 8,  // max_field_number, fast_idx_mask
+      3, 24,  // max_field_number, fast_idx_mask
       offsetof(ParseTableT_, field_lookup_table),
-      4294967292,  // skipmap
+      4294967288,  // skipmap
       offsetof(ParseTableT_, field_entries),
-      2,  // num_field_entries
+      3,  // num_field_entries
       0,  // num_aux_entries
       offsetof(ParseTableT_, field_names),  // no aux_entries
       class_data,
@@ -419,27 +419,35 @@ constexpr ListTransactionsRequest::ParseTableT_ ListTransactionsRequest::Interna
       ::_pbi::TcParser::GetTable<::gridx::billing::v1::ListTransactionsRequest>(),  // to_prefetch
       #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
     }, {{
+      {::_pbi::TcParser::MiniParse, {}},
+      // int32 page_size = 1 [json_name = "pageSize"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(ListTransactionsRequest, _impl_.page_size_), 2>(),
+       {8, 2, 0,
+        PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.page_size_)}},
       // string page_token = 2 [json_name = "pageToken"];
       {::_pbi::TcParser::FastUS1,
        {18, 0, 0,
         PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.page_token_)}},
-      // int32 page_size = 1 [json_name = "pageSize"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(ListTransactionsRequest, _impl_.page_size_), 1>(),
-       {8, 1, 0,
-        PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.page_size_)}},
+      // string type = 3 [json_name = "type"];
+      {::_pbi::TcParser::FastUS1,
+       {26, 1, 0,
+        PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.type_)}},
     }}, {{
       65535, 65535
     }}, {{
       // int32 page_size = 1 [json_name = "pageSize"];
-      {PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.page_size_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+      {PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.page_size_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
       // string page_token = 2 [json_name = "pageToken"];
       {PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.page_token_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+      // string type = 3 [json_name = "type"];
+      {PROTOBUF_FIELD_OFFSET(ListTransactionsRequest, _impl_.type_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     }},
     // no aux_entries
     {{
-      "\50\0\12\0\0\0\0\0"
+      "\50\0\12\4\0\0\0\0"
       "gridx.billing.v1.ListTransactionsRequest"
       "page_token"
+      "type"
     }},
   };
 }
@@ -450,6 +458,9 @@ inline constexpr ListTransactionsRequest::Impl_::Impl_(
     ::_pbi::ConstantInitialized) noexcept
       : _cached_size_{0},
         page_token_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        type_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
         page_size_{0} {}
@@ -1840,11 +1851,11 @@ constexpr TransactionItem::ParseTableT_ TransactionItem::InternalGenerateParseTa
     {
       PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_._has_bits_),
       0, // no _extensions_
-      6, 56,  // max_field_number, fast_idx_mask
+      8, 56,  // max_field_number, fast_idx_mask
       offsetof(ParseTableT_, field_lookup_table),
-      4294967232,  // skipmap
+      4294967040,  // skipmap
       offsetof(ParseTableT_, field_entries),
-      6,  // num_field_entries
+      8,  // num_field_entries
       1,  // num_aux_entries
       offsetof(ParseTableT_, aux_entries),
       class_data,
@@ -1854,10 +1865,13 @@ constexpr TransactionItem::ParseTableT_ TransactionItem::InternalGenerateParseTa
       ::_pbi::TcParser::GetTable<::gridx::billing::v1::TransactionItem>(),  // to_prefetch
       #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
     }, {{
-      {::_pbi::TcParser::MiniParse, {}},
+      // string reference_id = 8 [json_name = "referenceId"];
+      {::_pbi::TcParser::FastUS1,
+       {66, 2, 0,
+        PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.reference_id_)}},
       // int64 entry_id = 1 [json_name = "entryId"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(TransactionItem, _impl_.entry_id_), 3>(),
-       {8, 3, 0,
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(TransactionItem, _impl_.entry_id_), 4>(),
+       {8, 4, 0,
         PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.entry_id_)}},
       // string journal_id = 2 [json_name = "journalId"];
       {::_pbi::TcParser::FastUS1,
@@ -1868,33 +1882,40 @@ constexpr TransactionItem::ParseTableT_ TransactionItem::InternalGenerateParseTa
        {26, 1, 0,
         PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.type_)}},
       // int64 amount = 4 [json_name = "amount"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(TransactionItem, _impl_.amount_), 4>(),
-       {32, 4, 0,
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(TransactionItem, _impl_.amount_), 5>(),
+       {32, 5, 0,
         PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.amount_)}},
       // int64 balance_after = 5 [json_name = "balanceAfter"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(TransactionItem, _impl_.balance_after_), 5>(),
-       {40, 5, 0,
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(TransactionItem, _impl_.balance_after_), 6>(),
+       {40, 6, 0,
         PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.balance_after_)}},
       // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
       {::_pbi::TcParser::FastMtS1,
-       {50, 2, 0,
+       {50, 3, 0,
         PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.created_at_)}},
-      {::_pbi::TcParser::MiniParse, {}},
+      // .gridx.billing.v1.TransactionStatus status = 7 [json_name = "status"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(TransactionItem, _impl_.status_), 7>(),
+       {56, 7, 0,
+        PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.status_)}},
     }}, {{
       65535, 65535
     }}, {{
       // int64 entry_id = 1 [json_name = "entryId"];
-      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.entry_id_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
+      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.entry_id_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // string journal_id = 2 [json_name = "journalId"];
       {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.journal_id_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
       // string type = 3 [json_name = "type"];
       {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.type_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
       // int64 amount = 4 [json_name = "amount"];
-      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.amount_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
+      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.amount_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // int64 balance_after = 5 [json_name = "balanceAfter"];
-      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.balance_after_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
+      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.balance_after_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
-      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.created_at_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
+      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.created_at_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
+      // .gridx.billing.v1.TransactionStatus status = 7 [json_name = "status"];
+      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.status_), _Internal::kHasBitsOffset + 7, 0, (0 | ::_fl::kFcOptional | ::_fl::kOpenEnum)},
+      // string reference_id = 8 [json_name = "referenceId"];
+      {PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.reference_id_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     }},
     {{
         #ifndef PROTOBUF_MESSAGE_GLOBALS
@@ -1904,10 +1925,11 @@ constexpr TransactionItem::ParseTableT_ TransactionItem::InternalGenerateParseTa
         #endif
     }},
     {{
-      "\40\0\12\4\0\0\0\0"
+      "\40\0\12\4\0\0\0\0\14\0\0\0\0\0\0\0"
       "gridx.billing.v1.TransactionItem"
       "journal_id"
       "type"
+      "reference_id"
     }},
   };
 }
@@ -1923,10 +1945,14 @@ inline constexpr TransactionItem::Impl_::Impl_(
         type_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
+        reference_id_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
         created_at_{nullptr},
         entry_id_{::int64_t{0}},
         amount_{::int64_t{0}},
-        balance_after_{::int64_t{0}} {}
+        balance_after_{::int64_t{0}},
+        status_{static_cast< ::gridx::billing::v1::TransactionStatus >(0)} {}
 
 template <typename>
 constexpr TransactionItem::TransactionItem(::_pbi::ConstantInitialized,
@@ -3453,7 +3479,7 @@ const ::_pbi::ClassData* CancelWithdrawalResponse_get_class_data() {
 }  // namespace billing
 }  // namespace gridx
 static const ::_pb::EnumDescriptor* PROTOBUF_NONNULL
-    file_level_enum_descriptors_gridx_2fbilling_2fv1_2fwallet_2eproto[3];
+    file_level_enum_descriptors_gridx_2fbilling_2fv1_2fwallet_2eproto[4];
 static constexpr const ::_pb::ServiceDescriptor* PROTOBUF_NONNULL* PROTOBUF_NULLABLE
     file_level_service_descriptors_gridx_2fbilling_2fv1_2fwallet_2eproto = nullptr;
 const ::uint32_t
@@ -3605,25 +3631,31 @@ const ::uint32_t
         1,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListTransactionsRequest, _impl_._has_bits_),
-        5, // hasbit index offset
+        6, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListTransactionsRequest, _impl_.page_size_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListTransactionsRequest, _impl_.page_token_),
-        1,
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListTransactionsRequest, _impl_.type_),
+        2,
         0,
+        1,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_._has_bits_),
-        9, // hasbit index offset
+        11, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.entry_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.journal_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.type_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.amount_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.balance_after_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.created_at_),
-        3,
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.status_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::TransactionItem, _impl_.reference_id_),
+        4,
         0,
         1,
-        4,
         5,
+        6,
+        3,
+        7,
         2,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListTransactionsResponse, _impl_._has_bits_),
@@ -3655,8 +3687,8 @@ static const ::_pbi::MigrationSchema
         {130, sizeof(::gridx::billing::v1::ListWithdrawalsRequest)},
         {137, sizeof(::gridx::billing::v1::ListWithdrawalsResponse)},
         {144, sizeof(::gridx::billing::v1::ListTransactionsRequest)},
-        {151, sizeof(::gridx::billing::v1::TransactionItem)},
-        {166, sizeof(::gridx::billing::v1::ListTransactionsResponse)},
+        {153, sizeof(::gridx::billing::v1::TransactionItem)},
+        {172, sizeof(::gridx::billing::v1::ListTransactionsResponse)},
 };
 static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
     file_message_globals[] = {
@@ -3744,56 +3776,62 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto[] ABS
     "Token\"\201\001\n\027ListWithdrawalsResponse\022>\n\013wit"
     "hdrawals\030\001 \003(\0132\034.gridx.billing.v1.Withdr"
     "awalR\013withdrawals\022&\n\017next_page_token\030\002 \001"
-    "(\tR\rnextPageToken\"U\n\027ListTransactionsReq"
+    "(\tR\rnextPageToken\"i\n\027ListTransactionsReq"
     "uest\022\033\n\tpage_size\030\001 \001(\005R\010pageSize\022\035\n\npag"
-    "e_token\030\002 \001(\tR\tpageToken\"\327\001\n\017Transaction"
-    "Item\022\031\n\010entry_id\030\001 \001(\003R\007entryId\022\035\n\njourn"
-    "al_id\030\002 \001(\tR\tjournalId\022\022\n\004type\030\003 \001(\tR\004ty"
-    "pe\022\026\n\006amount\030\004 \001(\003R\006amount\022#\n\rbalance_af"
-    "ter\030\005 \001(\003R\014balanceAfter\0229\n\ncreated_at\030\006 "
-    "\001(\0132\032.google.protobuf.TimestampR\tcreated"
-    "At\"\211\001\n\030ListTransactionsResponse\022E\n\014trans"
-    "actions\030\001 \003(\0132!.gridx.billing.v1.Transac"
-    "tionItemR\014transactions\022&\n\017next_page_toke"
-    "n\030\002 \001(\tR\rnextPageToken*{\n\014WalletStatus\022\035"
-    "\n\031WALLET_STATUS_UNSPECIFIED\020\000\022\030\n\024WALLET_"
-    "STATUS_ACTIVE\020\001\022\030\n\024WALLET_STATUS_FROZEN\020"
-    "\002\022\030\n\024WALLET_STATUS_CLOSED\020\003*\332\001\n\rDepositS"
-    "tatus\022\036\n\032DEPOSIT_STATUS_UNSPECIFIED\020\000\022\032\n"
-    "\026DEPOSIT_STATUS_PENDING\020\001\022\034\n\030DEPOSIT_STA"
-    "TUS_COMPLETED\020\002\022\031\n\025DEPOSIT_STATUS_FAILED"
-    "\020\003\022\032\n\026DEPOSIT_STATUS_EXPIRED\020\004\022\033\n\027DEPOSI"
-    "T_STATUS_REFUNDED\020\005\022\033\n\027DEPOSIT_STATUS_DI"
-    "SPUTED\020\006*\357\001\n\020WithdrawalStatus\022!\n\035WITHDRA"
-    "WAL_STATUS_UNSPECIFIED\020\000\022\035\n\031WITHDRAWAL_S"
-    "TATUS_PENDING\020\001\022\036\n\032WITHDRAWAL_STATUS_APP"
-    "ROVED\020\002\022\032\n\026WITHDRAWAL_STATUS_PAID\020\003\022\036\n\032W"
-    "ITHDRAWAL_STATUS_REJECTED\020\004\022\037\n\033WITHDRAWA"
-    "L_STATUS_CANCELLED\020\005\022\034\n\030WITHDRAWAL_STATU"
-    "S_FAILED\020\0062\303\006\n\rWalletService\022T\n\tGetWalle"
-    "t\022\".gridx.billing.v1.GetWalletRequest\032#."
-    "gridx.billing.v1.GetWalletResponse\022i\n\020Li"
-    "stTransactions\022).gridx.billing.v1.ListTr"
-    "ansactionsRequest\032*.gridx.billing.v1.Lis"
-    "tTransactionsResponse\022r\n\023CreateDepositIn"
-    "tent\022,.gridx.billing.v1.CreateDepositInt"
-    "entRequest\032-.gridx.billing.v1.CreateDepo"
-    "sitIntentResponse\022c\n\016ConfirmDeposit\022\'.gr"
-    "idx.billing.v1.ConfirmDepositRequest\032(.g"
-    "ridx.billing.v1.ConfirmDepositResponse\022W"
-    "\n\nGetDeposit\022#.gridx.billing.v1.GetDepos"
-    "itRequest\032$.gridx.billing.v1.GetDepositR"
-    "esponse\022l\n\021RequestWithdrawal\022*.gridx.bil"
-    "ling.v1.RequestWithdrawalRequest\032+.gridx"
-    ".billing.v1.RequestWithdrawalResponse\022i\n"
-    "\020CancelWithdrawal\022).gridx.billing.v1.Can"
-    "celWithdrawalRequest\032*.gridx.billing.v1."
-    "CancelWithdrawalResponse\022f\n\017ListWithdraw"
-    "als\022(.gridx.billing.v1.ListWithdrawalsRe"
-    "quest\032).gridx.billing.v1.ListWithdrawals"
-    "ResponseBQZOgithub.com/p2p-energy-tradin"
-    "g-platform/go-sdk/v2/gen/gridx/billing/v"
-    "1;billingv1b\006proto3"
+    "e_token\030\002 \001(\tR\tpageToken\022\022\n\004type\030\003 \001(\tR\004"
+    "type\"\267\002\n\017TransactionItem\022\031\n\010entry_id\030\001 \001"
+    "(\003R\007entryId\022\035\n\njournal_id\030\002 \001(\tR\tjournal"
+    "Id\022\022\n\004type\030\003 \001(\tR\004type\022\026\n\006amount\030\004 \001(\003R\006"
+    "amount\022#\n\rbalance_after\030\005 \001(\003R\014balanceAf"
+    "ter\0229\n\ncreated_at\030\006 \001(\0132\032.google.protobu"
+    "f.TimestampR\tcreatedAt\022;\n\006status\030\007 \001(\0162#"
+    ".gridx.billing.v1.TransactionStatusR\006sta"
+    "tus\022!\n\014reference_id\030\010 \001(\tR\013referenceId\"\211"
+    "\001\n\030ListTransactionsResponse\022E\n\014transacti"
+    "ons\030\001 \003(\0132!.gridx.billing.v1.Transaction"
+    "ItemR\014transactions\022&\n\017next_page_token\030\002 "
+    "\001(\tR\rnextPageToken*{\n\014WalletStatus\022\035\n\031WA"
+    "LLET_STATUS_UNSPECIFIED\020\000\022\030\n\024WALLET_STAT"
+    "US_ACTIVE\020\001\022\030\n\024WALLET_STATUS_FROZEN\020\002\022\030\n"
+    "\024WALLET_STATUS_CLOSED\020\003*\332\001\n\rDepositStatu"
+    "s\022\036\n\032DEPOSIT_STATUS_UNSPECIFIED\020\000\022\032\n\026DEP"
+    "OSIT_STATUS_PENDING\020\001\022\034\n\030DEPOSIT_STATUS_"
+    "COMPLETED\020\002\022\031\n\025DEPOSIT_STATUS_FAILED\020\003\022\032"
+    "\n\026DEPOSIT_STATUS_EXPIRED\020\004\022\033\n\027DEPOSIT_ST"
+    "ATUS_REFUNDED\020\005\022\033\n\027DEPOSIT_STATUS_DISPUT"
+    "ED\020\006*\357\001\n\020WithdrawalStatus\022!\n\035WITHDRAWAL_"
+    "STATUS_UNSPECIFIED\020\000\022\035\n\031WITHDRAWAL_STATU"
+    "S_PENDING\020\001\022\036\n\032WITHDRAWAL_STATUS_APPROVE"
+    "D\020\002\022\032\n\026WITHDRAWAL_STATUS_PAID\020\003\022\036\n\032WITHD"
+    "RAWAL_STATUS_REJECTED\020\004\022\037\n\033WITHDRAWAL_ST"
+    "ATUS_CANCELLED\020\005\022\034\n\030WITHDRAWAL_STATUS_FA"
+    "ILED\020\006*y\n\021TransactionStatus\022\"\n\036TRANSACTI"
+    "ON_STATUS_UNSPECIFIED\020\000\022\036\n\032TRANSACTION_S"
+    "TATUS_PENDING\020\001\022 \n\034TRANSACTION_STATUS_CO"
+    "MPLETED\020\0022\303\006\n\rWalletService\022T\n\tGetWallet"
+    "\022\".gridx.billing.v1.GetWalletRequest\032#.g"
+    "ridx.billing.v1.GetWalletResponse\022i\n\020Lis"
+    "tTransactions\022).gridx.billing.v1.ListTra"
+    "nsactionsRequest\032*.gridx.billing.v1.List"
+    "TransactionsResponse\022r\n\023CreateDepositInt"
+    "ent\022,.gridx.billing.v1.CreateDepositInte"
+    "ntRequest\032-.gridx.billing.v1.CreateDepos"
+    "itIntentResponse\022c\n\016ConfirmDeposit\022\'.gri"
+    "dx.billing.v1.ConfirmDepositRequest\032(.gr"
+    "idx.billing.v1.ConfirmDepositResponse\022W\n"
+    "\nGetDeposit\022#.gridx.billing.v1.GetDeposi"
+    "tRequest\032$.gridx.billing.v1.GetDepositRe"
+    "sponse\022l\n\021RequestWithdrawal\022*.gridx.bill"
+    "ing.v1.RequestWithdrawalRequest\032+.gridx."
+    "billing.v1.RequestWithdrawalResponse\022i\n\020"
+    "CancelWithdrawal\022).gridx.billing.v1.Canc"
+    "elWithdrawalRequest\032*.gridx.billing.v1.C"
+    "ancelWithdrawalResponse\022f\n\017ListWithdrawa"
+    "ls\022(.gridx.billing.v1.ListWithdrawalsReq"
+    "uest\032).gridx.billing.v1.ListWithdrawalsR"
+    "esponseBQZOgithub.com/p2p-energy-trading"
+    "-platform/go-sdk/v2/gen/gridx/billing/v1"
+    ";billingv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_deps[1] = {
@@ -3803,7 +3841,7 @@ static ::absl::once_flag descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto = {
     false,
     false,
-    4379,
+    4618,
     descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto,
     "gridx/billing/v1/wallet.proto",
     &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_once,
@@ -3840,6 +3878,13 @@ WithdrawalStatus_descriptor() {
 }
 PROTOBUF_CONSTINIT const uint32_t WithdrawalStatus_internal_data_[] = {
     458752u, 0u, };
+[[nodiscard]] const ::google::protobuf::EnumDescriptor* PROTOBUF_NONNULL
+TransactionStatus_descriptor() {
+  ::google::protobuf::internal::AssignDescriptors(&descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto);
+  return file_level_enum_descriptors_gridx_2fbilling_2fv1_2fwallet_2eproto[3];
+}
+PROTOBUF_CONSTINIT const uint32_t TransactionStatus_internal_data_[] = {
+    196608u, 0u, };
 // ===================================================================
 
 void Wallet::clear_updated_at() {
@@ -8313,7 +8358,8 @@ PROTOBUF_NDEBUG_INLINE ListTransactionsRequest::Impl_::Impl_(
     [[maybe_unused]] const ::gridx::billing::v1::ListTransactionsRequest& from_msg)
       : _has_bits_{from._has_bits_},
         _cached_size_{0},
-        page_token_(arena, from.page_token_) {}
+        page_token_(arena, from.page_token_),
+        type_(arena, from.type_) {}
 
 ListTransactionsRequest::ListTransactionsRequest(
     ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
@@ -8337,7 +8383,8 @@ PROTOBUF_NDEBUG_INLINE ListTransactionsRequest::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
     [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
       : _cached_size_{0},
-        page_token_(arena) {}
+        page_token_(arena),
+        type_(arena) {}
 
 inline void ListTransactionsRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
@@ -8355,6 +8402,7 @@ inline void ListTransactionsRequest::SharedDtor(MessageLite& self) {
   this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
   ABSL_DCHECK(this_.GetArena() == nullptr);
   this_._impl_.page_token_.Destroy();
+  this_._impl_.type_.Destroy();
   this_._impl_.~Impl_();
 }
 
@@ -8392,8 +8440,13 @@ PROTOBUF_NOINLINE void ListTransactionsRequest::Clear() {
   (void) cached_has_bits;
 
   cached_has_bits = _impl_._has_bits_[0];
-  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
-    _impl_.page_token_.ClearNonDefaultToEmpty();
+  if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      _impl_.page_token_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      _impl_.type_.ClearNonDefaultToEmpty();
+    }
   }
   _impl_.page_size_ = 0;
   _impl_._has_bits_.Clear();
@@ -8420,7 +8473,7 @@ PROTOBUF_NOINLINE void ListTransactionsRequest::Clear() {
 
   cached_has_bits = this_._impl_._has_bits_[0];
   // int32 page_size = 1 [json_name = "pageSize"];
-  if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000004U)) {
     if (this_._internal_page_size() != 0) {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<1>(
@@ -8435,6 +8488,16 @@ PROTOBUF_NOINLINE void ListTransactionsRequest::Clear() {
       ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
           _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.ListTransactionsRequest.page_token");
       target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  // string type = 3 [json_name = "type"];
+  if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+    if (!this_._internal_type().empty()) {
+      const ::std::string& _s = this_._internal_type();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.ListTransactionsRequest.type");
+      target = stream->WriteStringMaybeAliased(3, _s, target);
     }
   }
 
@@ -8463,7 +8526,7 @@ PROTOBUF_NOINLINE void ListTransactionsRequest::Clear() {
 
   ::_pbi::Prefetch5LinesFrom7Lines(&this_);
   cached_has_bits = this_._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x00000007U)) {
     // string page_token = 2 [json_name = "pageToken"];
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!this_._internal_page_token().empty()) {
@@ -8471,8 +8534,15 @@ PROTOBUF_NOINLINE void ListTransactionsRequest::Clear() {
                                         this_._internal_page_token());
       }
     }
-    // int32 page_size = 1 [json_name = "pageSize"];
+    // string type = 3 [json_name = "type"];
     if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      if (!this_._internal_type().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_type());
+      }
+    }
+    // int32 page_size = 1 [json_name = "pageSize"];
+    if (CheckHasBit(cached_has_bits, 0x00000004U)) {
       if (this_._internal_page_size() != 0) {
         total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
             this_._internal_page_size());
@@ -8496,7 +8566,7 @@ void ListTransactionsRequest::MergeImpl(::google::protobuf::MessageLite& to_msg,
   (void)cached_has_bits;
 
   cached_has_bits = from._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x00000007U)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!from._internal_page_token().empty()) {
         _this->_internal_set_page_token(from._internal_page_token());
@@ -8507,6 +8577,15 @@ void ListTransactionsRequest::MergeImpl(::google::protobuf::MessageLite& to_msg,
       }
     }
     if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      if (!from._internal_type().empty()) {
+        _this->_internal_set_type(from._internal_type());
+      } else {
+        if (_this->_impl_.type_.IsDefault()) {
+          _this->_internal_set_type("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000004U)) {
       if (from._internal_page_size() != 0) {
         _this->_impl_.page_size_ = from._impl_.page_size_;
       }
@@ -8532,6 +8611,7 @@ void ListTransactionsRequest::InternalSwap(ListTransactionsRequest* PROTOBUF_RES
   _internal_metadata_.InternalSwap(&other->_internal_metadata_);
   swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.page_token_, &other->_impl_.page_token_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.type_, &other->_impl_.type_, arena);
   swap(_impl_.page_size_, other->_impl_.page_size_);
 }
 
@@ -8543,7 +8623,7 @@ void ListTransactionsRequest::InternalSwap(ListTransactionsRequest* PROTOBUF_RES
 void TransactionItem::clear_created_at() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   if (_impl_.created_at_ != nullptr) _impl_.created_at_->Clear();
-  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
 }
 TransactionItem::TransactionItem(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
 #if defined(PROTOBUF_CUSTOM_VTABLE)
@@ -8561,7 +8641,8 @@ PROTOBUF_NDEBUG_INLINE TransactionItem::Impl_::Impl_(
       : _has_bits_{from._has_bits_},
         _cached_size_{0},
         journal_id_(arena, from.journal_id_),
-        type_(arena, from.type_) {}
+        type_(arena, from.type_),
+        reference_id_(arena, from.reference_id_) {}
 
 TransactionItem::TransactionItem(
     ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
@@ -8578,16 +8659,16 @@ TransactionItem::TransactionItem(
       from._internal_metadata_);
   new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
   ::uint32_t cached_has_bits = _impl_._has_bits_[0];
-  _impl_.created_at_ = (CheckHasBit(cached_has_bits, 0x00000004U))
+  _impl_.created_at_ = (CheckHasBit(cached_has_bits, 0x00000008U))
                 ? ::google::protobuf::Message::CopyConstruct(arena, *from._impl_.created_at_)
                 : nullptr;
   ::memcpy(reinterpret_cast<char*>(&_impl_) +
                offsetof(Impl_, entry_id_),
            reinterpret_cast<const char*>(&from._impl_) +
                offsetof(Impl_, entry_id_),
-           offsetof(Impl_, balance_after_) -
+           offsetof(Impl_, status_) -
                offsetof(Impl_, entry_id_) +
-               sizeof(Impl_::balance_after_));
+               sizeof(Impl_::status_));
 
   // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.TransactionItem)
 }
@@ -8596,16 +8677,17 @@ PROTOBUF_NDEBUG_INLINE TransactionItem::Impl_::Impl_(
     [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
       : _cached_size_{0},
         journal_id_(arena),
-        type_(arena) {}
+        type_(arena),
+        reference_id_(arena) {}
 
 inline void TransactionItem::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
   ::memset(reinterpret_cast<char*>(&_impl_) +
                offsetof(Impl_, created_at_),
            0,
-           offsetof(Impl_, balance_after_) -
+           offsetof(Impl_, status_) -
                offsetof(Impl_, created_at_) +
-               sizeof(Impl_::balance_after_));
+               sizeof(Impl_::status_));
 }
 TransactionItem::~TransactionItem() {
   // @@protoc_insertion_point(destructor:gridx.billing.v1.TransactionItem)
@@ -8620,6 +8702,7 @@ inline void TransactionItem::SharedDtor(MessageLite& self) {
   ABSL_DCHECK(this_.GetArena() == nullptr);
   this_._impl_.journal_id_.Destroy();
   this_._impl_.type_.Destroy();
+  this_._impl_.reference_id_.Destroy();
   delete this_._impl_.created_at_;
   this_._impl_.~Impl_();
 }
@@ -8658,7 +8741,7 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
   (void) cached_has_bits;
 
   cached_has_bits = _impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x00000007U)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000000fU)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       _impl_.journal_id_.ClearNonDefaultToEmpty();
     }
@@ -8666,14 +8749,17 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
       _impl_.type_.ClearNonDefaultToEmpty();
     }
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      _impl_.reference_id_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
       ABSL_DCHECK(_impl_.created_at_ != nullptr);
       _impl_.created_at_->Clear();
     }
   }
-  if (BatchCheckHasBit(cached_has_bits, 0x00000038U)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x000000f0U)) {
     ::memset(&_impl_.entry_id_, 0, static_cast<::size_t>(
-        reinterpret_cast<char*>(&_impl_.balance_after_) -
-        reinterpret_cast<char*>(&_impl_.entry_id_)) + sizeof(_impl_.balance_after_));
+        reinterpret_cast<char*>(&_impl_.status_) -
+        reinterpret_cast<char*>(&_impl_.entry_id_)) + sizeof(_impl_.status_));
   }
   _impl_._has_bits_.Clear();
   _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
@@ -8699,7 +8785,7 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
 
   cached_has_bits = this_._impl_._has_bits_[0];
   // int64 entry_id = 1 [json_name = "entryId"];
-  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000010U)) {
     if (this_._internal_entry_id() != 0) {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<1>(
@@ -8728,7 +8814,7 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
   }
 
   // int64 amount = 4 [json_name = "amount"];
-  if (CheckHasBit(cached_has_bits, 0x00000010U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000020U)) {
     if (this_._internal_amount() != 0) {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<4>(
@@ -8737,7 +8823,7 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
   }
 
   // int64 balance_after = 5 [json_name = "balanceAfter"];
-  if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000040U)) {
     if (this_._internal_balance_after() != 0) {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<5>(
@@ -8746,10 +8832,29 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
   }
 
   // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
-  if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
     target = ::google::protobuf::internal::WireFormatLite::InternalWriteMessage(
         6, *this_._impl_.created_at_, this_._impl_.created_at_->GetCachedSize(), target,
         stream);
+  }
+
+  // .gridx.billing.v1.TransactionStatus status = 7 [json_name = "status"];
+  if (CheckHasBit(cached_has_bits, 0x00000080U)) {
+    if (this_._internal_status() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteEnumToArray(
+          7, this_._internal_status(), target);
+    }
+  }
+
+  // string reference_id = 8 [json_name = "referenceId"];
+  if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+    if (!this_._internal_reference_id().empty()) {
+      const ::std::string& _s = this_._internal_reference_id();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.TransactionItem.reference_id");
+      target = stream->WriteStringMaybeAliased(8, _s, target);
+    }
   }
 
   if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
@@ -8777,7 +8882,7 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
 
   ::_pbi::Prefetch5LinesFrom7Lines(&this_);
   cached_has_bits = this_._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x0000003fU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x000000ffU)) {
     // string journal_id = 2 [json_name = "journalId"];
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!this_._internal_journal_id().empty()) {
@@ -8792,30 +8897,44 @@ PROTOBUF_NOINLINE void TransactionItem::Clear() {
                                         this_._internal_type());
       }
     }
-    // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
+    // string reference_id = 8 [json_name = "referenceId"];
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      if (!this_._internal_reference_id().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_reference_id());
+      }
+    }
+    // .google.protobuf.Timestamp created_at = 6 [json_name = "createdAt"];
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
       total_size += 1 +
                     ::google::protobuf::internal::WireFormatLite::MessageSize(*this_._impl_.created_at_);
     }
     // int64 entry_id = 1 [json_name = "entryId"];
-    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
       if (this_._internal_entry_id() != 0) {
         total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
             this_._internal_entry_id());
       }
     }
     // int64 amount = 4 [json_name = "amount"];
-    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000020U)) {
       if (this_._internal_amount() != 0) {
         total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
             this_._internal_amount());
       }
     }
     // int64 balance_after = 5 [json_name = "balanceAfter"];
-    if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000040U)) {
       if (this_._internal_balance_after() != 0) {
         total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
             this_._internal_balance_after());
+      }
+    }
+    // .gridx.billing.v1.TransactionStatus status = 7 [json_name = "status"];
+    if (CheckHasBit(cached_has_bits, 0x00000080U)) {
+      if (this_._internal_status() != 0) {
+        total_size += 1 +
+                      ::_pbi::WireFormatLite::EnumSize(this_._internal_status());
       }
     }
   }
@@ -8837,7 +8956,7 @@ void TransactionItem::MergeImpl(::google::protobuf::MessageLite& to_msg,
   (void)cached_has_bits;
 
   cached_has_bits = from._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x0000003fU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x000000ffU)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!from._internal_journal_id().empty()) {
         _this->_internal_set_journal_id(from._internal_journal_id());
@@ -8857,6 +8976,15 @@ void TransactionItem::MergeImpl(::google::protobuf::MessageLite& to_msg,
       }
     }
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      if (!from._internal_reference_id().empty()) {
+        _this->_internal_set_reference_id(from._internal_reference_id());
+      } else {
+        if (_this->_impl_.reference_id_.IsDefault()) {
+          _this->_internal_set_reference_id("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
       ABSL_DCHECK(from._impl_.created_at_ != nullptr);
       if (_this->_impl_.created_at_ == nullptr) {
         _this->_impl_.created_at_ = ::google::protobuf::Message::CopyConstruct(arena, *from._impl_.created_at_);
@@ -8864,19 +8992,24 @@ void TransactionItem::MergeImpl(::google::protobuf::MessageLite& to_msg,
         _this->_impl_.created_at_->MergeFrom(*from._impl_.created_at_);
       }
     }
-    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
       if (from._internal_entry_id() != 0) {
         _this->_impl_.entry_id_ = from._impl_.entry_id_;
       }
     }
-    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000020U)) {
       if (from._internal_amount() != 0) {
         _this->_impl_.amount_ = from._impl_.amount_;
       }
     }
-    if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000040U)) {
       if (from._internal_balance_after() != 0) {
         _this->_impl_.balance_after_ = from._impl_.balance_after_;
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000080U)) {
+      if (from._internal_status() != 0) {
+        _this->_impl_.status_ = from._impl_.status_;
       }
     }
   }
@@ -8901,9 +9034,10 @@ void TransactionItem::InternalSwap(TransactionItem* PROTOBUF_RESTRICT PROTOBUF_N
   swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.journal_id_, &other->_impl_.journal_id_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.type_, &other->_impl_.type_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.reference_id_, &other->_impl_.reference_id_, arena);
   ::google::protobuf::internal::memswap<
-      PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.balance_after_)
-      + sizeof(TransactionItem::_impl_.balance_after_)
+      PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.status_)
+      + sizeof(TransactionItem::_impl_.status_)
       - PROTOBUF_FIELD_OFFSET(TransactionItem, _impl_.created_at_)>(
           reinterpret_cast<char*>(&_impl_.created_at_),
           reinterpret_cast<char*>(&other->_impl_.created_at_));
