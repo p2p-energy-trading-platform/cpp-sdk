@@ -355,9 +355,9 @@ const char descriptor_table_protodef_gridx_2ftrade_2fv1_2ftrade_5fevents_2eproto
     " \n\014buy_order_id\030\022 \001(\tR\nbuyOrderId\022\"\n\rsel"
     "l_order_id\030\023 \001(\tR\013sellOrderIdJ\004\010\003\020\004J\004\010\004\020"
     "\005J\004\010\005\020\006J\004\010\006\020\007J\004\010\007\020\010J\004\010\010\020\tR\010buyer_idR\tsel"
-    "ler_idBJZHgithub.com/p2p-energy-trading-"
-    "platform/go-sdk/gen/gridx/trade/v1;trade"
-    "v1b\006proto3"
+    "ler_idBMZKgithub.com/p2p-energy-trading-"
+    "platform/go-sdk/v2/gen/gridx/trade/v1;tr"
+    "adev1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2ftrade_2fv1_2ftrade_5fevents_2eproto_deps[1] = {
@@ -367,7 +367,7 @@ static ::absl::once_flag descriptor_table_gridx_2ftrade_2fv1_2ftrade_5fevents_2e
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2ftrade_2fv1_2ftrade_5fevents_2eproto = {
     false,
     false,
-    730,
+    733,
     descriptor_table_protodef_gridx_2ftrade_2fv1_2ftrade_5fevents_2eproto,
     "gridx/trade/v1/trade_events.proto",
     &descriptor_table_gridx_2ftrade_2fv1_2ftrade_5fevents_2eproto_once,

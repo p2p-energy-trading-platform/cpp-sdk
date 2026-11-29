@@ -719,9 +719,9 @@ const char descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fevents_2eproto
     "R_STATUS_PARTIALLY_FILLED\020\002\022\027\n\023ORDER_STA"
     "TUS_FILLED\020\003\022\032\n\026ORDER_STATUS_CANCELLED\020\004"
     "\022\030\n\024ORDER_STATUS_EXPIRED\020\005\022\031\n\025ORDER_STAT"
-    "US_REJECTED\020\006BJZHgithub.com/p2p-energy-t"
-    "rading-platform/go-sdk/gen/gridx/order/v"
-    "1;orderv1b\006proto3"
+    "US_REJECTED\020\006BMZKgithub.com/p2p-energy-t"
+    "rading-platform/go-sdk/v2/gen/gridx/orde"
+    "r/v1;orderv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2forder_2fv1_2forder_5fevents_2eproto_deps[1] = {
@@ -731,7 +731,7 @@ static ::absl::once_flag descriptor_table_gridx_2forder_2fv1_2forder_5fevents_2e
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2forder_2fv1_2forder_5fevents_2eproto = {
     false,
     false,
-    1337,
+    1340,
     descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fevents_2eproto,
     "gridx/order/v1/order_events.proto",
     &descriptor_table_gridx_2forder_2fv1_2forder_5fevents_2eproto_once,

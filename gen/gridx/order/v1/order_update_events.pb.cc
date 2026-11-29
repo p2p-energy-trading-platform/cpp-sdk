@@ -338,9 +338,9 @@ const char descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fupdate_5fevent
     "NDED\020\004\022%\n!ORDER_UPDATE_REASON_ORDER_EXPI"
     "RED\020\005\022%\n!ORDER_UPDATE_REASON_INVALID_ORD"
     "ER\020\006\022%\n!ORDER_UPDATE_REASON_UNKNOWN_ORDE"
-    "R\020\007BJZHgithub.com/p2p-energy-trading-pla"
-    "tform/go-sdk/gen/gridx/order/v1;orderv1b"
-    "\006proto3"
+    "R\020\007BMZKgithub.com/p2p-energy-trading-pla"
+    "tform/go-sdk/v2/gen/gridx/order/v1;order"
+    "v1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto_deps[2] = {
@@ -351,7 +351,7 @@ static ::absl::once_flag descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5f
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto = {
     false,
     false,
-    1247,
+    1250,
     descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto,
     "gridx/order/v1/order_update_events.proto",
     &descriptor_table_gridx_2forder_2fv1_2forder_5fupdate_5fevents_2eproto_once,

@@ -1115,9 +1115,9 @@ const char descriptor_table_protodef_gridx_2forder_2fv1_2forder_5frecovery_5feve
     "UNAVAILABLE_REASON_UNRECONCILED_ORDERS\020\002"
     "\0224\n0RECOVERY_UNAVAILABLE_REASON_DATABASE"
     "_UNAVAILABLE\020\003\022(\n$RECOVERY_UNAVAILABLE_R"
-    "EASON_INTERNAL\020\004BJZHgithub.com/p2p-energ"
-    "y-trading-platform/go-sdk/gen/gridx/orde"
-    "r/v1;orderv1b\006proto3"
+    "EASON_INTERNAL\020\004BMZKgithub.com/p2p-energ"
+    "y-trading-platform/go-sdk/v2/gen/gridx/o"
+    "rder/v1;orderv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2forder_2fv1_2forder_5frecovery_5fevents_2eproto_deps[2] = {
@@ -1128,7 +1128,7 @@ static ::absl::once_flag descriptor_table_gridx_2forder_2fv1_2forder_5frecovery_
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2forder_2fv1_2forder_5frecovery_5fevents_2eproto = {
     false,
     false,
-    1700,
+    1703,
     descriptor_table_protodef_gridx_2forder_2fv1_2forder_5frecovery_5fevents_2eproto,
     "gridx/order/v1/order_recovery_events.proto",
     &descriptor_table_gridx_2forder_2fv1_2forder_5frecovery_5fevents_2eproto_once,

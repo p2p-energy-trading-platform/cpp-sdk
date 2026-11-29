@@ -591,15 +591,15 @@ const char descriptor_table_protodef_gridx_2ftest_2fv1_2ftest_5fasset_2eproto[] 
     "ame\030\001 \001(\tR\004name\022\024\n\005price\030\002 \001(\003R\005price\022\022\n"
     "\004type\030\003 \001(\tR\004type\022\035\n\ntest_price\030\004 \001(\005R\tt"
     "estPrice\022\031\n\010fix_bump\030\005 \001(\tR\007fixBump\"$\n\016T"
-    "estAssetExtra\022\022\n\004name\030\001 \001(\tR\004nameBHZFgit"
+    "estAssetExtra\022\022\n\004name\030\001 \001(\tR\004nameBKZIgit"
     "hub.com/p2p-energy-trading-platform/go-s"
-    "dk/gen/gridx/test/v1;testv1b\006proto3"
+    "dk/v2/gen/gridx/test/v1;testv1b\006proto3"
 };
 static ::absl::once_flag descriptor_table_gridx_2ftest_2fv1_2ftest_5fasset_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2ftest_2fv1_2ftest_5fasset_2eproto = {
     false,
     false,
-    395,
+    398,
     descriptor_table_protodef_gridx_2ftest_2fv1_2ftest_5fasset_2eproto,
     "gridx/test/v1/test_asset.proto",
     &descriptor_table_gridx_2ftest_2fv1_2ftest_5fasset_2eproto_once,

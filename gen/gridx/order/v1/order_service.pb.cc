@@ -1777,9 +1777,9 @@ const char descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fservice_2eprot
     "rsRequest\032\".gridx.order.v1.ListOrdersRes"
     "ponse\022V\n\013CancelOrder\022\".gridx.order.v1.Ca"
     "ncelOrderRequest\032#.gridx.order.v1.Cancel"
-    "OrderResponseBJZHgithub.com/p2p-energy-t"
-    "rading-platform/go-sdk/gen/gridx/order/v"
-    "1;orderv1b\006proto3"
+    "OrderResponseBMZKgithub.com/p2p-energy-t"
+    "rading-platform/go-sdk/v2/gen/gridx/orde"
+    "r/v1;orderv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2forder_2fv1_2forder_5fservice_2eproto_deps[2] = {
@@ -1790,7 +1790,7 @@ static ::absl::once_flag descriptor_table_gridx_2forder_2fv1_2forder_5fservice_2
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2forder_2fv1_2forder_5fservice_2eproto = {
     false,
     false,
-    2577,
+    2580,
     descriptor_table_protodef_gridx_2forder_2fv1_2forder_5fservice_2eproto,
     "gridx/order/v1/order_service.proto",
     &descriptor_table_gridx_2forder_2fv1_2forder_5fservice_2eproto_once,

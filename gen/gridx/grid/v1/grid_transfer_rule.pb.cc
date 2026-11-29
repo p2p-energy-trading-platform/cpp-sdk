@@ -275,9 +275,9 @@ const char descriptor_table_protodef_gridx_2fgrid_2fv1_2fgrid_5ftransfer_5frule_
     ".TimestampR\tupdatedAt\022$\n\016seller_grid_id\030"
     "\t \001(\tR\014sellerGridId\022\"\n\rbuyer_grid_id\030\n \001"
     "(\tR\013buyerGridIdJ\004\010\001\020\002J\004\010\002\020\003J\004\010\007\020\010J\004\010\010\020\tR"
-    "\020seller_grid_zoneR\017buyer_grid_zoneBHZFgi"
+    "\020seller_grid_zoneR\017buyer_grid_zoneBKZIgi"
     "thub.com/p2p-energy-trading-platform/go-"
-    "sdk/gen/gridx/grid/v1;gridv1b\006proto3"
+    "sdk/v2/gen/gridx/grid/v1;gridv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fgrid_2fv1_2fgrid_5ftransfer_5frule_2eproto_deps[1] = {
@@ -287,7 +287,7 @@ static ::absl::once_flag descriptor_table_gridx_2fgrid_2fv1_2fgrid_5ftransfer_5f
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fgrid_2fv1_2fgrid_5ftransfer_5frule_2eproto = {
     false,
     false,
-    476,
+    479,
     descriptor_table_protodef_gridx_2fgrid_2fv1_2fgrid_5ftransfer_5frule_2eproto,
     "gridx/grid/v1/grid_transfer_rule.proto",
     &descriptor_table_gridx_2fgrid_2fv1_2fgrid_5ftransfer_5frule_2eproto_once,

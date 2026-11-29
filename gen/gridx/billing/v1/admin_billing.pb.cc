@@ -635,9 +635,9 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2fadmin_5fbilling_2epr
     "ing.v1.FeeConfigR\tfeeConfig2t\n\023AdminBill"
     "ingService\022]\n\014SetFeeConfig\022%.gridx.billi"
     "ng.v1.SetFeeConfigRequest\032&.gridx.billin"
-    "g.v1.SetFeeConfigResponseBNZLgithub.com/"
-    "p2p-energy-trading-platform/go-sdk/gen/g"
-    "ridx/billing/v1;billingv1b\006proto3"
+    "g.v1.SetFeeConfigResponseBQZOgithub.com/"
+    "p2p-energy-trading-platform/go-sdk/v2/ge"
+    "n/gridx/billing/v1;billingv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fbilling_2fv1_2fadmin_5fbilling_2eproto_deps[1] = {
@@ -647,7 +647,7 @@ static ::absl::once_flag descriptor_table_gridx_2fbilling_2fv1_2fadmin_5fbilling
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fbilling_2fv1_2fadmin_5fbilling_2eproto = {
     false,
     false,
-    913,
+    916,
     descriptor_table_protodef_gridx_2fbilling_2fv1_2fadmin_5fbilling_2eproto,
     "gridx/billing/v1/admin_billing.proto",
     &descriptor_table_gridx_2fbilling_2fv1_2fadmin_5fbilling_2eproto_once,

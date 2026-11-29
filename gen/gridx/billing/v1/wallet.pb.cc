@@ -3791,9 +3791,9 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto[] ABS
     "CancelWithdrawalResponse\022f\n\017ListWithdraw"
     "als\022(.gridx.billing.v1.ListWithdrawalsRe"
     "quest\032).gridx.billing.v1.ListWithdrawals"
-    "ResponseBNZLgithub.com/p2p-energy-tradin"
-    "g-platform/go-sdk/gen/gridx/billing/v1;b"
-    "illingv1b\006proto3"
+    "ResponseBQZOgithub.com/p2p-energy-tradin"
+    "g-platform/go-sdk/v2/gen/gridx/billing/v"
+    "1;billingv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_deps[1] = {
@@ -3803,7 +3803,7 @@ static ::absl::once_flag descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto = {
     false,
     false,
-    4376,
+    4379,
     descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto,
     "gridx/billing/v1/wallet.proto",
     &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_once,

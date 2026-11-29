@@ -1254,9 +1254,9 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2forder_5fbilling_2epr
     ",.gridx.billing.v1.ReleaseReservationRes"
     "ponse\022Z\n\013SettleTrade\022$.gridx.billing.v1."
     "SettleTradeRequest\032%.gridx.billing.v1.Se"
-    "ttleTradeResponseBNZLgithub.com/p2p-ener"
-    "gy-trading-platform/go-sdk/gen/gridx/bil"
-    "ling/v1;billingv1b\006proto3"
+    "ttleTradeResponseBQZOgithub.com/p2p-ener"
+    "gy-trading-platform/go-sdk/v2/gen/gridx/"
+    "billing/v1;billingv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto_deps[1] = {
@@ -1266,7 +1266,7 @@ static ::absl::once_flag descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto = {
     false,
     false,
-    1945,
+    1948,
     descriptor_table_protodef_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto,
     "gridx/billing/v1/order_billing.proto",
     &descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto_once,

@@ -7350,9 +7350,9 @@ const char descriptor_table_protodef_gridx_2fauth_2fv1_2fauth_2eproto[] ABSL_ATT
     "\032#.gridx.auth.v1.RefreshTokenResponse\022`\n"
     "\017LoginWithGoogle\022%.gridx.auth.v1.LoginWi"
     "thGoogleRequest\032&.gridx.auth.v1.LoginWit"
-    "hGoogleResponseBHZFgithub.com/p2p-energy"
-    "-trading-platform/go-sdk/gen/gridx/auth/"
-    "v1;authv1b\006proto3"
+    "hGoogleResponseBKZIgithub.com/p2p-energy"
+    "-trading-platform/go-sdk/v2/gen/gridx/au"
+    "th/v1;authv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_deps[2] = {
@@ -7363,7 +7363,7 @@ static ::absl::once_flag descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto = {
     false,
     false,
-    6377,
+    6380,
     descriptor_table_protodef_gridx_2fauth_2fv1_2fauth_2eproto,
     "gridx/auth/v1/auth.proto",
     &descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_once,

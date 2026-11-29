@@ -6183,8 +6183,9 @@ const char descriptor_table_protodef_gridx_2fiot_2fv1_2fiot_2eproto[] ABSL_ATTRI
     "sponse\022p\n\025GetRegistrationByUser\022*.gridx."
     "iot.v1.GetRegistrationByUserRequest\032+.gr"
     "idx.iot.v1.GetRegistrationByUserResponse"
-    "BFZDgithub.com/p2p-energy-trading-platfo"
-    "rm/go-sdk/gen/gridx/iot/v1;iotv1b\006proto3"
+    "BIZGgithub.com/p2p-energy-trading-platfo"
+    "rm/go-sdk/v2/gen/gridx/iot/v1;iotv1b\006pro"
+    "to3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fiot_2fv1_2fiot_2eproto_deps[2] = {
@@ -6195,7 +6196,7 @@ static ::absl::once_flag descriptor_table_gridx_2fiot_2fv1_2fiot_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fiot_2fv1_2fiot_2eproto = {
     false,
     false,
-    6960,
+    6963,
     descriptor_table_protodef_gridx_2fiot_2fv1_2fiot_2eproto,
     "gridx/iot/v1/iot.proto",
     &descriptor_table_gridx_2fiot_2fv1_2fiot_2eproto_once,
