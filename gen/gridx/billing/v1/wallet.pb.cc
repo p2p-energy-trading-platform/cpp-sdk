@@ -71,12 +71,300 @@ PROTOBUF_CONSTINIT ::google::protobuf::internal::ReflectionData
         {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
         // ::gridx::billing::v1::ListTransactionsResponse
         {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::PaymentMethod
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::ListPaymentMethodsRequest
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::ListPaymentMethodsResponse
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::CreateCardSetupSessionRequest
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::CreateCardSetupSessionResponse
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::RemovePaymentMethodRequest
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::RemovePaymentMethodResponse
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::SetDefaultPaymentMethodRequest
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::billing::v1::SetDefaultPaymentMethodResponse
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto, /* tracker*/ nullptr,},
 };
 }  // namespace
 #endif
 namespace gridx {
 namespace billing {
 namespace v1 {
+class SetDefaultPaymentMethodResponse::_Internal {
+ public:
+};
+
+constexpr SetDefaultPaymentMethodResponse::ParseTableT_ SetDefaultPaymentMethodResponse::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodResponse,
+                            _impl_._cached_size_),  // no hasbits
+      0, // no _extensions_
+      0, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967295,  // skipmap
+      offsetof(ParseTableT_, field_names),  // no field_entries
+      0,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::SetDefaultPaymentMethodResponse>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      {::_pbi::TcParser::MiniParse, {}},
+    }}, {{
+      65535, 65535
+    }}, // no field_entries, or aux_entries
+    {{
+    }},
+  };
+}
+
+template <typename>
+constexpr SetDefaultPaymentMethodResponse::SetDefaultPaymentMethodResponse(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::internal::ZeroFieldsBase(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      ) {
+}
+inline void* PROTOBUF_NONNULL SetDefaultPaymentMethodResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) SetDefaultPaymentMethodResponse(arena);
+}
+constexpr auto SetDefaultPaymentMethodResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(SetDefaultPaymentMethodResponse), alignof(SetDefaultPaymentMethodResponse));
+}
+constexpr auto SetDefaultPaymentMethodResponse::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &SetDefaultPaymentMethodResponse::MergeImpl,
+          ::google::protobuf::internal::ZeroFieldsBase::GetNewImpl<SetDefaultPaymentMethodResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &SetDefaultPaymentMethodResponse::SharedDtor,
+          ::google::protobuf::internal::ZeroFieldsBase::GetClearImpl<SetDefaultPaymentMethodResponse>(), &SetDefaultPaymentMethodResponse::ByteSizeLong,
+              &SetDefaultPaymentMethodResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodResponse, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[29],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct SetDefaultPaymentMethodResponseGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr SetDefaultPaymentMethodResponseGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 SetDefaultPaymentMethodResponse_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(SetDefaultPaymentMethodResponse::InternalGenerateClassData_(
+            _default, &SetDefaultPaymentMethodResponse_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<SetDefaultPaymentMethodResponse>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~SetDefaultPaymentMethodResponseGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) SetDefaultPaymentMethodResponse _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<SetDefaultPaymentMethodResponse>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodResponseGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST SetDefaultPaymentMethodResponseGlobalsTypeInternal SetDefaultPaymentMethodResponse_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* SetDefaultPaymentMethodResponse_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return SetDefaultPaymentMethodResponse_globals_.GetClassData();
+#else
+  return SetDefaultPaymentMethodResponse_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class SetDefaultPaymentMethodRequest::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<SetDefaultPaymentMethodRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodRequest, _impl_._has_bits_);
+};
+
+constexpr SetDefaultPaymentMethodRequest::ParseTableT_ SetDefaultPaymentMethodRequest::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodRequest, _impl_._has_bits_),
+      0, // no _extensions_
+      1, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967294,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      1,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::SetDefaultPaymentMethodRequest>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      // string payment_method_id = 1 [json_name = "paymentMethodId"];
+      {::_pbi::TcParser::FastUS1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodRequest, _impl_.payment_method_id_)}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // string payment_method_id = 1 [json_name = "paymentMethodId"];
+      {PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodRequest, _impl_.payment_method_id_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    }},
+    // no aux_entries
+    {{
+      "\57\21\0\0\0\0\0\0"
+      "gridx.billing.v1.SetDefaultPaymentMethodRequest"
+      "payment_method_id"
+    }},
+  };
+}
+
+
+inline constexpr SetDefaultPaymentMethodRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        payment_method_id_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()) {}
+
+template <typename>
+constexpr SetDefaultPaymentMethodRequest::SetDefaultPaymentMethodRequest(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL SetDefaultPaymentMethodRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) SetDefaultPaymentMethodRequest(arena);
+}
+constexpr auto SetDefaultPaymentMethodRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(SetDefaultPaymentMethodRequest), alignof(SetDefaultPaymentMethodRequest));
+}
+constexpr auto SetDefaultPaymentMethodRequest::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &SetDefaultPaymentMethodRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<SetDefaultPaymentMethodRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &SetDefaultPaymentMethodRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<SetDefaultPaymentMethodRequest>(), &SetDefaultPaymentMethodRequest::ByteSizeLong,
+              &SetDefaultPaymentMethodRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodRequest, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[28],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct SetDefaultPaymentMethodRequestGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr SetDefaultPaymentMethodRequestGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 SetDefaultPaymentMethodRequest_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(SetDefaultPaymentMethodRequest::InternalGenerateClassData_(
+            _default, &SetDefaultPaymentMethodRequest_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<SetDefaultPaymentMethodRequest>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~SetDefaultPaymentMethodRequestGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) SetDefaultPaymentMethodRequest _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<SetDefaultPaymentMethodRequest>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(SetDefaultPaymentMethodRequestGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST SetDefaultPaymentMethodRequestGlobalsTypeInternal SetDefaultPaymentMethodRequest_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* SetDefaultPaymentMethodRequest_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return SetDefaultPaymentMethodRequest_globals_.GetClassData();
+#else
+  return SetDefaultPaymentMethodRequest_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
 class RequestWithdrawalRequest::_Internal {
  public:
   using HasBits = decltype(::std::declval<RequestWithdrawalRequest>()._impl_._has_bits_);
@@ -236,6 +524,465 @@ const ::_pbi::ClassData* RequestWithdrawalRequest_get_class_data() {
   return RequestWithdrawalRequest_globals_.GetClassData();
 #else
   return RequestWithdrawalRequest_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class RemovePaymentMethodResponse::_Internal {
+ public:
+};
+
+constexpr RemovePaymentMethodResponse::ParseTableT_ RemovePaymentMethodResponse::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(RemovePaymentMethodResponse,
+                            _impl_._cached_size_),  // no hasbits
+      0, // no _extensions_
+      0, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967295,  // skipmap
+      offsetof(ParseTableT_, field_names),  // no field_entries
+      0,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::RemovePaymentMethodResponse>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      {::_pbi::TcParser::MiniParse, {}},
+    }}, {{
+      65535, 65535
+    }}, // no field_entries, or aux_entries
+    {{
+    }},
+  };
+}
+
+template <typename>
+constexpr RemovePaymentMethodResponse::RemovePaymentMethodResponse(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::internal::ZeroFieldsBase(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      ) {
+}
+inline void* PROTOBUF_NONNULL RemovePaymentMethodResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) RemovePaymentMethodResponse(arena);
+}
+constexpr auto RemovePaymentMethodResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(RemovePaymentMethodResponse), alignof(RemovePaymentMethodResponse));
+}
+constexpr auto RemovePaymentMethodResponse::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &RemovePaymentMethodResponse::MergeImpl,
+          ::google::protobuf::internal::ZeroFieldsBase::GetNewImpl<RemovePaymentMethodResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &RemovePaymentMethodResponse::SharedDtor,
+          ::google::protobuf::internal::ZeroFieldsBase::GetClearImpl<RemovePaymentMethodResponse>(), &RemovePaymentMethodResponse::ByteSizeLong,
+              &RemovePaymentMethodResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(RemovePaymentMethodResponse, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[27],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct RemovePaymentMethodResponseGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr RemovePaymentMethodResponseGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 RemovePaymentMethodResponse_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(RemovePaymentMethodResponse::InternalGenerateClassData_(
+            _default, &RemovePaymentMethodResponse_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<RemovePaymentMethodResponse>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~RemovePaymentMethodResponseGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) RemovePaymentMethodResponse _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<RemovePaymentMethodResponse>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(RemovePaymentMethodResponseGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST RemovePaymentMethodResponseGlobalsTypeInternal RemovePaymentMethodResponse_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* RemovePaymentMethodResponse_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return RemovePaymentMethodResponse_globals_.GetClassData();
+#else
+  return RemovePaymentMethodResponse_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class RemovePaymentMethodRequest::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<RemovePaymentMethodRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(RemovePaymentMethodRequest, _impl_._has_bits_);
+};
+
+constexpr RemovePaymentMethodRequest::ParseTableT_ RemovePaymentMethodRequest::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(RemovePaymentMethodRequest, _impl_._has_bits_),
+      0, // no _extensions_
+      1, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967294,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      1,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::RemovePaymentMethodRequest>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      // string payment_method_id = 1 [json_name = "paymentMethodId"];
+      {::_pbi::TcParser::FastUS1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(RemovePaymentMethodRequest, _impl_.payment_method_id_)}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // string payment_method_id = 1 [json_name = "paymentMethodId"];
+      {PROTOBUF_FIELD_OFFSET(RemovePaymentMethodRequest, _impl_.payment_method_id_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    }},
+    // no aux_entries
+    {{
+      "\53\21\0\0\0\0\0\0"
+      "gridx.billing.v1.RemovePaymentMethodRequest"
+      "payment_method_id"
+    }},
+  };
+}
+
+
+inline constexpr RemovePaymentMethodRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        payment_method_id_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()) {}
+
+template <typename>
+constexpr RemovePaymentMethodRequest::RemovePaymentMethodRequest(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL RemovePaymentMethodRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) RemovePaymentMethodRequest(arena);
+}
+constexpr auto RemovePaymentMethodRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(RemovePaymentMethodRequest), alignof(RemovePaymentMethodRequest));
+}
+constexpr auto RemovePaymentMethodRequest::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &RemovePaymentMethodRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<RemovePaymentMethodRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &RemovePaymentMethodRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<RemovePaymentMethodRequest>(), &RemovePaymentMethodRequest::ByteSizeLong,
+              &RemovePaymentMethodRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(RemovePaymentMethodRequest, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[26],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct RemovePaymentMethodRequestGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr RemovePaymentMethodRequestGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 RemovePaymentMethodRequest_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(RemovePaymentMethodRequest::InternalGenerateClassData_(
+            _default, &RemovePaymentMethodRequest_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<RemovePaymentMethodRequest>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~RemovePaymentMethodRequestGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) RemovePaymentMethodRequest _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<RemovePaymentMethodRequest>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(RemovePaymentMethodRequestGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST RemovePaymentMethodRequestGlobalsTypeInternal RemovePaymentMethodRequest_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* RemovePaymentMethodRequest_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return RemovePaymentMethodRequest_globals_.GetClassData();
+#else
+  return RemovePaymentMethodRequest_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class PaymentMethod::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<PaymentMethod>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_._has_bits_);
+};
+
+constexpr PaymentMethod::ParseTableT_ PaymentMethod::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_._has_bits_),
+      0, // no _extensions_
+      6, 56,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967232,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      6,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::PaymentMethod>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      {::_pbi::TcParser::MiniParse, {}},
+      // string payment_method_id = 1 [json_name = "paymentMethodId"];
+      {::_pbi::TcParser::FastUS1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.payment_method_id_)}},
+      // string brand = 2 [json_name = "brand"];
+      {::_pbi::TcParser::FastUS1,
+       {18, 1, 0,
+        PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.brand_)}},
+      // string last4 = 3 [json_name = "last4"];
+      {::_pbi::TcParser::FastUS1,
+       {26, 2, 0,
+        PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.last4_)}},
+      // int32 exp_month = 4 [json_name = "expMonth"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(PaymentMethod, _impl_.exp_month_), 3>(),
+       {32, 3, 0,
+        PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.exp_month_)}},
+      // int32 exp_year = 5 [json_name = "expYear"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint32_t, offsetof(PaymentMethod, _impl_.exp_year_), 4>(),
+       {40, 4, 0,
+        PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.exp_year_)}},
+      // bool is_default = 6 [json_name = "isDefault"];
+      {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(PaymentMethod, _impl_.is_default_), 5>(),
+       {48, 5, 0,
+        PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.is_default_)}},
+      {::_pbi::TcParser::MiniParse, {}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // string payment_method_id = 1 [json_name = "paymentMethodId"];
+      {PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.payment_method_id_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+      // string brand = 2 [json_name = "brand"];
+      {PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.brand_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+      // string last4 = 3 [json_name = "last4"];
+      {PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.last4_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+      // int32 exp_month = 4 [json_name = "expMonth"];
+      {PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.exp_month_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+      // int32 exp_year = 5 [json_name = "expYear"];
+      {PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.exp_year_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt32)},
+      // bool is_default = 6 [json_name = "isDefault"];
+      {PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.is_default_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+    }},
+    // no aux_entries
+    {{
+      "\36\21\5\5\0\0\0\0"
+      "gridx.billing.v1.PaymentMethod"
+      "payment_method_id"
+      "brand"
+      "last4"
+    }},
+  };
+}
+
+
+inline constexpr PaymentMethod::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        payment_method_id_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        brand_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        last4_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        exp_month_{0},
+        exp_year_{0},
+        is_default_{false} {}
+
+template <typename>
+constexpr PaymentMethod::PaymentMethod(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL PaymentMethod::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) PaymentMethod(arena);
+}
+constexpr auto PaymentMethod::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(PaymentMethod), alignof(PaymentMethod));
+}
+constexpr auto PaymentMethod::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &PaymentMethod::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<PaymentMethod>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &PaymentMethod::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<PaymentMethod>(), &PaymentMethod::ByteSizeLong,
+              &PaymentMethod::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[21],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct PaymentMethodGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr PaymentMethodGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 PaymentMethod_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(PaymentMethod::InternalGenerateClassData_(
+            _default, &PaymentMethod_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<PaymentMethod>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~PaymentMethodGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) PaymentMethod _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<PaymentMethod>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(PaymentMethodGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST PaymentMethodGlobalsTypeInternal PaymentMethod_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* PaymentMethod_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return PaymentMethod_globals_.GetClassData();
+#else
+  return PaymentMethod_class_data_.base();
 #endif  // PROTOBUF_MESSAGE_GLOBALS
 }
 }  // namespace
@@ -557,6 +1304,130 @@ const ::_pbi::ClassData* ListTransactionsRequest_get_class_data() {
 }
 }  // namespace
 #endif  // PROTOBUF_CUSTOM_VTABLE
+class ListPaymentMethodsRequest::_Internal {
+ public:
+};
+
+constexpr ListPaymentMethodsRequest::ParseTableT_ ListPaymentMethodsRequest::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(ListPaymentMethodsRequest,
+                            _impl_._cached_size_),  // no hasbits
+      0, // no _extensions_
+      0, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967295,  // skipmap
+      offsetof(ParseTableT_, field_names),  // no field_entries
+      0,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::ListPaymentMethodsRequest>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      {::_pbi::TcParser::MiniParse, {}},
+    }}, {{
+      65535, 65535
+    }}, // no field_entries, or aux_entries
+    {{
+    }},
+  };
+}
+
+template <typename>
+constexpr ListPaymentMethodsRequest::ListPaymentMethodsRequest(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::internal::ZeroFieldsBase(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      ) {
+}
+inline void* PROTOBUF_NONNULL ListPaymentMethodsRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) ListPaymentMethodsRequest(arena);
+}
+constexpr auto ListPaymentMethodsRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(ListPaymentMethodsRequest), alignof(ListPaymentMethodsRequest));
+}
+constexpr auto ListPaymentMethodsRequest::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &ListPaymentMethodsRequest::MergeImpl,
+          ::google::protobuf::internal::ZeroFieldsBase::GetNewImpl<ListPaymentMethodsRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &ListPaymentMethodsRequest::SharedDtor,
+          ::google::protobuf::internal::ZeroFieldsBase::GetClearImpl<ListPaymentMethodsRequest>(), &ListPaymentMethodsRequest::ByteSizeLong,
+              &ListPaymentMethodsRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(ListPaymentMethodsRequest, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[22],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct ListPaymentMethodsRequestGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr ListPaymentMethodsRequestGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 ListPaymentMethodsRequest_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(ListPaymentMethodsRequest::InternalGenerateClassData_(
+            _default, &ListPaymentMethodsRequest_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<ListPaymentMethodsRequest>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~ListPaymentMethodsRequestGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) ListPaymentMethodsRequest _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<ListPaymentMethodsRequest>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(ListPaymentMethodsRequestGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST ListPaymentMethodsRequestGlobalsTypeInternal ListPaymentMethodsRequest_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* ListPaymentMethodsRequest_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return ListPaymentMethodsRequest_globals_.GetClassData();
+#else
+  return ListPaymentMethodsRequest_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
 class GetWalletRequest::_Internal {
  public:
 };
@@ -839,11 +1710,11 @@ constexpr CreateDepositIntentRequest::ParseTableT_ CreateDepositIntentRequest::I
     {
       PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_._has_bits_),
       0, // no _extensions_
-      4, 24,  // max_field_number, fast_idx_mask
+      5, 56,  // max_field_number, fast_idx_mask
       offsetof(ParseTableT_, field_lookup_table),
-      4294967280,  // skipmap
+      4294967264,  // skipmap
       offsetof(ParseTableT_, field_entries),
-      4,  // num_field_entries
+      5,  // num_field_entries
       0,  // num_aux_entries
       offsetof(ParseTableT_, field_names),  // no aux_entries
       class_data,
@@ -853,41 +1724,51 @@ constexpr CreateDepositIntentRequest::ParseTableT_ CreateDepositIntentRequest::I
       ::_pbi::TcParser::GetTable<::gridx::billing::v1::CreateDepositIntentRequest>(),  // to_prefetch
       #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
     }, {{
-      // string cancel_url = 4 [json_name = "cancelUrl"];
-      {::_pbi::TcParser::FastUS1,
-       {34, 2, 0,
-        PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.cancel_url_)}},
+      {::_pbi::TcParser::MiniParse, {}},
       // string idempotency_key = 1 [json_name = "idempotencyKey"];
       {::_pbi::TcParser::FastUS1,
        {10, 0, 0,
         PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.idempotency_key_)}},
       // int64 amount = 2 [json_name = "amount"];
-      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(CreateDepositIntentRequest, _impl_.amount_), 3>(),
-       {16, 3, 0,
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(CreateDepositIntentRequest, _impl_.amount_), 4>(),
+       {16, 4, 0,
         PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.amount_)}},
       // string success_url = 3 [json_name = "successUrl"];
       {::_pbi::TcParser::FastUS1,
        {26, 1, 0,
         PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.success_url_)}},
+      // string cancel_url = 4 [json_name = "cancelUrl"];
+      {::_pbi::TcParser::FastUS1,
+       {34, 2, 0,
+        PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.cancel_url_)}},
+      // string payment_method_id = 5 [json_name = "paymentMethodId"];
+      {::_pbi::TcParser::FastUS1,
+       {42, 3, 0,
+        PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.payment_method_id_)}},
+      {::_pbi::TcParser::MiniParse, {}},
+      {::_pbi::TcParser::MiniParse, {}},
     }}, {{
       65535, 65535
     }}, {{
       // string idempotency_key = 1 [json_name = "idempotencyKey"];
       {PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.idempotency_key_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
       // int64 amount = 2 [json_name = "amount"];
-      {PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.amount_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
+      {PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.amount_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // string success_url = 3 [json_name = "successUrl"];
       {PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.success_url_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
       // string cancel_url = 4 [json_name = "cancelUrl"];
       {PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.cancel_url_), _Internal::kHasBitsOffset + 2, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+      // string payment_method_id = 5 [json_name = "paymentMethodId"];
+      {PROTOBUF_FIELD_OFFSET(CreateDepositIntentRequest, _impl_.payment_method_id_), _Internal::kHasBitsOffset + 3, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
     }},
     // no aux_entries
     {{
-      "\53\17\0\13\12\0\0\0"
+      "\53\17\0\13\12\21\0\0"
       "gridx.billing.v1.CreateDepositIntentRequest"
       "idempotency_key"
       "success_url"
       "cancel_url"
+      "payment_method_id"
     }},
   };
 }
@@ -904,6 +1785,9 @@ inline constexpr CreateDepositIntentRequest::Impl_::Impl_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
         cancel_url_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        payment_method_id_(
             &::google::protobuf::internal::fixed_address_empty_string,
             ::_pbi::ConstantInitialized()),
         amount_{::int64_t{0}} {}
@@ -996,6 +1880,308 @@ const ::_pbi::ClassData* CreateDepositIntentRequest_get_class_data() {
   return CreateDepositIntentRequest_globals_.GetClassData();
 #else
   return CreateDepositIntentRequest_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class CreateCardSetupSessionResponse::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<CreateCardSetupSessionResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionResponse, _impl_._has_bits_);
+};
+
+constexpr CreateCardSetupSessionResponse::ParseTableT_ CreateCardSetupSessionResponse::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionResponse, _impl_._has_bits_),
+      0, // no _extensions_
+      1, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967294,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      1,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::CreateCardSetupSessionResponse>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      // string checkout_url = 1 [json_name = "checkoutUrl"];
+      {::_pbi::TcParser::FastUS1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionResponse, _impl_.checkout_url_)}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // string checkout_url = 1 [json_name = "checkoutUrl"];
+      {PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionResponse, _impl_.checkout_url_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    }},
+    // no aux_entries
+    {{
+      "\57\14\0\0\0\0\0\0"
+      "gridx.billing.v1.CreateCardSetupSessionResponse"
+      "checkout_url"
+    }},
+  };
+}
+
+
+inline constexpr CreateCardSetupSessionResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        checkout_url_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()) {}
+
+template <typename>
+constexpr CreateCardSetupSessionResponse::CreateCardSetupSessionResponse(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL CreateCardSetupSessionResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) CreateCardSetupSessionResponse(arena);
+}
+constexpr auto CreateCardSetupSessionResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(CreateCardSetupSessionResponse), alignof(CreateCardSetupSessionResponse));
+}
+constexpr auto CreateCardSetupSessionResponse::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &CreateCardSetupSessionResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<CreateCardSetupSessionResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &CreateCardSetupSessionResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<CreateCardSetupSessionResponse>(), &CreateCardSetupSessionResponse::ByteSizeLong,
+              &CreateCardSetupSessionResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionResponse, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[25],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct CreateCardSetupSessionResponseGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr CreateCardSetupSessionResponseGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 CreateCardSetupSessionResponse_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(CreateCardSetupSessionResponse::InternalGenerateClassData_(
+            _default, &CreateCardSetupSessionResponse_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<CreateCardSetupSessionResponse>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~CreateCardSetupSessionResponseGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) CreateCardSetupSessionResponse _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<CreateCardSetupSessionResponse>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionResponseGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST CreateCardSetupSessionResponseGlobalsTypeInternal CreateCardSetupSessionResponse_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* CreateCardSetupSessionResponse_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return CreateCardSetupSessionResponse_globals_.GetClassData();
+#else
+  return CreateCardSetupSessionResponse_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class CreateCardSetupSessionRequest::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<CreateCardSetupSessionRequest>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_._has_bits_);
+};
+
+constexpr CreateCardSetupSessionRequest::ParseTableT_ CreateCardSetupSessionRequest::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_._has_bits_),
+      0, // no _extensions_
+      2, 8,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967292,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      2,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::CreateCardSetupSessionRequest>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      // string cancel_url = 2 [json_name = "cancelUrl"];
+      {::_pbi::TcParser::FastUS1,
+       {18, 1, 0,
+        PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_.cancel_url_)}},
+      // string success_url = 1 [json_name = "successUrl"];
+      {::_pbi::TcParser::FastUS1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_.success_url_)}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // string success_url = 1 [json_name = "successUrl"];
+      {PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_.success_url_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+      // string cancel_url = 2 [json_name = "cancelUrl"];
+      {PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_.cancel_url_), _Internal::kHasBitsOffset + 1, 0, (0 | ::_fl::kFcOptional | ::_fl::kUtf8String | ::_fl::kRepAString)},
+    }},
+    // no aux_entries
+    {{
+      "\56\13\12\0\0\0\0\0"
+      "gridx.billing.v1.CreateCardSetupSessionRequest"
+      "success_url"
+      "cancel_url"
+    }},
+  };
+}
+
+
+inline constexpr CreateCardSetupSessionRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        success_url_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()),
+        cancel_url_(
+            &::google::protobuf::internal::fixed_address_empty_string,
+            ::_pbi::ConstantInitialized()) {}
+
+template <typename>
+constexpr CreateCardSetupSessionRequest::CreateCardSetupSessionRequest(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL CreateCardSetupSessionRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) CreateCardSetupSessionRequest(arena);
+}
+constexpr auto CreateCardSetupSessionRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(CreateCardSetupSessionRequest), alignof(CreateCardSetupSessionRequest));
+}
+constexpr auto CreateCardSetupSessionRequest::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &CreateCardSetupSessionRequest::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<CreateCardSetupSessionRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &CreateCardSetupSessionRequest::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<CreateCardSetupSessionRequest>(), &CreateCardSetupSessionRequest::ByteSizeLong,
+              &CreateCardSetupSessionRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequest, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[24],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct CreateCardSetupSessionRequestGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr CreateCardSetupSessionRequestGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 CreateCardSetupSessionRequest_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(CreateCardSetupSessionRequest::InternalGenerateClassData_(
+            _default, &CreateCardSetupSessionRequest_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<CreateCardSetupSessionRequest>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~CreateCardSetupSessionRequestGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) CreateCardSetupSessionRequest _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<CreateCardSetupSessionRequest>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(CreateCardSetupSessionRequestGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST CreateCardSetupSessionRequestGlobalsTypeInternal CreateCardSetupSessionRequest_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* CreateCardSetupSessionRequest_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return CreateCardSetupSessionRequest_globals_.GetClassData();
+#else
+  return CreateCardSetupSessionRequest_class_data_.base();
 #endif  // PROTOBUF_MESSAGE_GLOBALS
 }
 }  // namespace
@@ -2042,6 +3228,157 @@ const ::_pbi::ClassData* TransactionItem_get_class_data() {
   return TransactionItem_globals_.GetClassData();
 #else
   return TransactionItem_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class ListPaymentMethodsResponse::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<ListPaymentMethodsResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(ListPaymentMethodsResponse, _impl_._has_bits_);
+};
+
+constexpr ListPaymentMethodsResponse::ParseTableT_ ListPaymentMethodsResponse::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(ListPaymentMethodsResponse, _impl_._has_bits_),
+      0, // no _extensions_
+      1, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967294,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      1,  // num_field_entries
+      1,  // num_aux_entries
+      offsetof(ParseTableT_, aux_entries),
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::billing::v1::ListPaymentMethodsResponse>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      // repeated .gridx.billing.v1.PaymentMethod payment_methods = 1 [json_name = "paymentMethods"];
+      {::_pbi::TcParser::FastMtR1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(ListPaymentMethodsResponse, _impl_.payment_methods_)}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // repeated .gridx.billing.v1.PaymentMethod payment_methods = 1 [json_name = "paymentMethods"];
+      {PROTOBUF_FIELD_OFFSET(ListPaymentMethodsResponse, _impl_.payment_methods_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcRepeated | ::_fl::kMessage | ::_fl::kTvTable)},
+    }},
+    {{
+        #ifndef PROTOBUF_MESSAGE_GLOBALS
+        {::_pbi::TcParser::GetTable<::gridx::billing::v1::PaymentMethod>()},
+        #else
+        {::_pbi::FieldAuxMessageGlobals(), &::gridx::billing::v1::PaymentMethod_globals_},
+        #endif
+    }},
+    {{
+    }},
+  };
+}
+
+
+inline constexpr ListPaymentMethodsResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        payment_methods_ { visibility, ::_pbi::InternalMetadataOffset::Build<
+            ::gridx::billing::v1::ListPaymentMethodsResponse,
+            PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListPaymentMethodsResponse, _impl_.payment_methods_)>()
+         }
+     {}
+
+template <typename>
+constexpr ListPaymentMethodsResponse::ListPaymentMethodsResponse(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL ListPaymentMethodsResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) ListPaymentMethodsResponse(arena);
+}
+constexpr auto ListPaymentMethodsResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::CopyInit(sizeof(ListPaymentMethodsResponse), alignof(ListPaymentMethodsResponse));
+}
+constexpr auto ListPaymentMethodsResponse::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &ListPaymentMethodsResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<ListPaymentMethodsResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &ListPaymentMethodsResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<ListPaymentMethodsResponse>(), &ListPaymentMethodsResponse::ByteSizeLong,
+              &ListPaymentMethodsResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(ListPaymentMethodsResponse, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[23],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct ListPaymentMethodsResponseGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr ListPaymentMethodsResponseGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 ListPaymentMethodsResponse_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(ListPaymentMethodsResponse::InternalGenerateClassData_(
+            _default, &ListPaymentMethodsResponse_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<ListPaymentMethodsResponse>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~ListPaymentMethodsResponseGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) ListPaymentMethodsResponse _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<ListPaymentMethodsResponse>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(ListPaymentMethodsResponseGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST ListPaymentMethodsResponseGlobalsTypeInternal ListPaymentMethodsResponse_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* ListPaymentMethodsResponse_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return ListPaymentMethodsResponse_globals_.GetClassData();
+#else
+  return ListPaymentMethodsResponse_class_data_.base();
 #endif  // PROTOBUF_MESSAGE_GLOBALS
 }
 }  // namespace
@@ -3529,15 +4866,17 @@ const ::uint32_t
         4,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentRequest, _impl_._has_bits_),
-        7, // hasbit index offset
+        8, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentRequest, _impl_.idempotency_key_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentRequest, _impl_.amount_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentRequest, _impl_.success_url_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentRequest, _impl_.cancel_url_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentRequest, _impl_.payment_method_id_),
         0,
-        3,
+        4,
         1,
         2,
+        3,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateDepositIntentResponse, _impl_._has_bits_),
         4, // hasbit index offset
@@ -3664,6 +5003,51 @@ const ::uint32_t
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListTransactionsResponse, _impl_.next_page_token_),
         0,
         1,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_._has_bits_),
+        9, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_.payment_method_id_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_.brand_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_.last4_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_.exp_month_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_.exp_year_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::PaymentMethod, _impl_.is_default_),
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        0x000, // bitmap
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListPaymentMethodsResponse, _impl_._has_bits_),
+        4, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListPaymentMethodsResponse, _impl_.payment_methods_),
+        0,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateCardSetupSessionRequest, _impl_._has_bits_),
+        5, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateCardSetupSessionRequest, _impl_.success_url_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateCardSetupSessionRequest, _impl_.cancel_url_),
+        0,
+        1,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateCardSetupSessionResponse, _impl_._has_bits_),
+        4, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::CreateCardSetupSessionResponse, _impl_.checkout_url_),
+        0,
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::RemovePaymentMethodRequest, _impl_._has_bits_),
+        4, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::RemovePaymentMethodRequest, _impl_.payment_method_id_),
+        0,
+        0x000, // bitmap
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SetDefaultPaymentMethodRequest, _impl_._has_bits_),
+        4, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SetDefaultPaymentMethodRequest, _impl_.payment_method_id_),
+        0,
+        0x000, // bitmap
 };
 
 static const ::_pbi::MigrationSchema
@@ -3673,22 +5057,31 @@ static const ::_pbi::MigrationSchema
         {18, sizeof(::gridx::billing::v1::GetWalletResponse)},
         {23, sizeof(::gridx::billing::v1::DepositIntent)},
         {42, sizeof(::gridx::billing::v1::CreateDepositIntentRequest)},
-        {53, sizeof(::gridx::billing::v1::CreateDepositIntentResponse)},
-        {58, sizeof(::gridx::billing::v1::ConfirmDepositRequest_HeadersEntry_DoNotUse)},
-        {65, sizeof(::gridx::billing::v1::ConfirmDepositRequest)},
-        {72, sizeof(::gridx::billing::v1::ConfirmDepositResponse)},
-        {81, sizeof(::gridx::billing::v1::GetDepositRequest)},
-        {86, sizeof(::gridx::billing::v1::GetDepositResponse)},
-        {91, sizeof(::gridx::billing::v1::Withdrawal)},
-        {106, sizeof(::gridx::billing::v1::RequestWithdrawalRequest)},
-        {115, sizeof(::gridx::billing::v1::RequestWithdrawalResponse)},
-        {120, sizeof(::gridx::billing::v1::CancelWithdrawalRequest)},
-        {125, sizeof(::gridx::billing::v1::CancelWithdrawalResponse)},
-        {130, sizeof(::gridx::billing::v1::ListWithdrawalsRequest)},
-        {137, sizeof(::gridx::billing::v1::ListWithdrawalsResponse)},
-        {144, sizeof(::gridx::billing::v1::ListTransactionsRequest)},
-        {153, sizeof(::gridx::billing::v1::TransactionItem)},
-        {172, sizeof(::gridx::billing::v1::ListTransactionsResponse)},
+        {55, sizeof(::gridx::billing::v1::CreateDepositIntentResponse)},
+        {60, sizeof(::gridx::billing::v1::ConfirmDepositRequest_HeadersEntry_DoNotUse)},
+        {67, sizeof(::gridx::billing::v1::ConfirmDepositRequest)},
+        {74, sizeof(::gridx::billing::v1::ConfirmDepositResponse)},
+        {83, sizeof(::gridx::billing::v1::GetDepositRequest)},
+        {88, sizeof(::gridx::billing::v1::GetDepositResponse)},
+        {93, sizeof(::gridx::billing::v1::Withdrawal)},
+        {108, sizeof(::gridx::billing::v1::RequestWithdrawalRequest)},
+        {117, sizeof(::gridx::billing::v1::RequestWithdrawalResponse)},
+        {122, sizeof(::gridx::billing::v1::CancelWithdrawalRequest)},
+        {127, sizeof(::gridx::billing::v1::CancelWithdrawalResponse)},
+        {132, sizeof(::gridx::billing::v1::ListWithdrawalsRequest)},
+        {139, sizeof(::gridx::billing::v1::ListWithdrawalsResponse)},
+        {146, sizeof(::gridx::billing::v1::ListTransactionsRequest)},
+        {155, sizeof(::gridx::billing::v1::TransactionItem)},
+        {174, sizeof(::gridx::billing::v1::ListTransactionsResponse)},
+        {181, sizeof(::gridx::billing::v1::PaymentMethod)},
+        {196, sizeof(::gridx::billing::v1::ListPaymentMethodsRequest)},
+        {197, sizeof(::gridx::billing::v1::ListPaymentMethodsResponse)},
+        {202, sizeof(::gridx::billing::v1::CreateCardSetupSessionRequest)},
+        {209, sizeof(::gridx::billing::v1::CreateCardSetupSessionResponse)},
+        {214, sizeof(::gridx::billing::v1::RemovePaymentMethodRequest)},
+        {219, sizeof(::gridx::billing::v1::RemovePaymentMethodResponse)},
+        {220, sizeof(::gridx::billing::v1::SetDefaultPaymentMethodRequest)},
+        {225, sizeof(::gridx::billing::v1::SetDefaultPaymentMethodResponse)},
 };
 static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
     file_message_globals[] = {
@@ -3713,6 +5106,15 @@ static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
         &::gridx::billing::v1::ListTransactionsRequest_globals_,
         &::gridx::billing::v1::TransactionItem_globals_,
         &::gridx::billing::v1::ListTransactionsResponse_globals_,
+        &::gridx::billing::v1::PaymentMethod_globals_,
+        &::gridx::billing::v1::ListPaymentMethodsRequest_globals_,
+        &::gridx::billing::v1::ListPaymentMethodsResponse_globals_,
+        &::gridx::billing::v1::CreateCardSetupSessionRequest_globals_,
+        &::gridx::billing::v1::CreateCardSetupSessionResponse_globals_,
+        &::gridx::billing::v1::RemovePaymentMethodRequest_globals_,
+        &::gridx::billing::v1::RemovePaymentMethodResponse_globals_,
+        &::gridx::billing::v1::SetDefaultPaymentMethodRequest_globals_,
+        &::gridx::billing::v1::SetDefaultPaymentMethodResponse_globals_,
 };
 const char descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto[] ABSL_ATTRIBUTE_SECTION_VARIABLE(
     protodesc_cold) = {
@@ -3735,103 +5137,134 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto[] ABS
     "#\n\rcharge_amount\030\006 \001(\003R\014chargeAmount\0229\n\n"
     "expires_at\030\007 \001(\0132\032.google.protobuf.Times"
     "tampR\texpiresAt\0229\n\ncreated_at\030\010 \001(\0132\032.go"
-    "ogle.protobuf.TimestampR\tcreatedAt\"\235\001\n\032C"
+    "ogle.protobuf.TimestampR\tcreatedAt\"\311\001\n\032C"
     "reateDepositIntentRequest\022\'\n\017idempotency"
     "_key\030\001 \001(\tR\016idempotencyKey\022\026\n\006amount\030\002 \001"
     "(\003R\006amount\022\037\n\013success_url\030\003 \001(\tR\nsuccess"
-    "Url\022\035\n\ncancel_url\030\004 \001(\tR\tcancelUrl\"X\n\033Cr"
-    "eateDepositIntentResponse\0229\n\007deposit\030\001 \001"
-    "(\0132\037.gridx.billing.v1.DepositIntentR\007dep"
-    "osit\"\276\001\n\025ConfirmDepositRequest\022\031\n\010raw_bo"
-    "dy\030\001 \001(\014R\007rawBody\022N\n\007headers\030\002 \003(\01324.gri"
-    "dx.billing.v1.ConfirmDepositRequest.Head"
-    "ersEntryR\007headers\032:\n\014HeadersEntry\022\020\n\003key"
-    "\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028\001\"\241\001"
-    "\n\026ConfirmDepositResponse\022\034\n\tprocessed\030\001 "
-    "\001(\010R\tprocessed\0227\n\006status\030\003 \001(\0162\037.gridx.b"
-    "illing.v1.DepositStatusR\006status\022\035\n\ndepos"
-    "it_id\030\004 \001(\tR\tdepositIdJ\004\010\002\020\003R\013desposit_i"
-    "d\"2\n\021GetDepositRequest\022\035\n\ndeposit_id\030\001 \001"
-    "(\tR\tdepositId\"O\n\022GetDepositResponse\0229\n\007d"
-    "eposit\030\001 \001(\0132\037.gridx.billing.v1.DepositI"
-    "ntentR\007deposit\"\230\002\n\nWithdrawal\022#\n\rwithdra"
-    "wal_id\030\001 \001(\tR\014withdrawalId\022\033\n\twallet_id\030"
-    "\002 \001(\tR\010walletId\022\026\n\006amount\030\003 \001(\003R\006amount\022"
-    ":\n\006status\030\004 \001(\0162\".gridx.billing.v1.Withd"
-    "rawalStatusR\006status\0229\n\ncreated_at\030\005 \001(\0132"
-    "\032.google.protobuf.TimestampR\tcreatedAt\0229"
-    "\n\nupdated_at\030\006 \001(\0132\032.google.protobuf.Tim"
-    "estampR\tupdatedAt\"\206\001\n\030RequestWithdrawalR"
-    "equest\022\'\n\017idempotency_key\030\001 \001(\tR\016idempot"
-    "encyKey\022\026\n\006amount\030\002 \001(\003R\006amount\022)\n\020desti"
-    "nation_json\030\003 \001(\014R\017destinationJson\"Y\n\031Re"
-    "questWithdrawalResponse\022<\n\nwithdrawal\030\001 "
-    "\001(\0132\034.gridx.billing.v1.WithdrawalR\nwithd"
-    "rawal\">\n\027CancelWithdrawalRequest\022#\n\rwith"
-    "drawal_id\030\001 \001(\tR\014withdrawalId\"X\n\030CancelW"
-    "ithdrawalResponse\022<\n\nwithdrawal\030\001 \001(\0132\034."
-    "gridx.billing.v1.WithdrawalR\nwithdrawal\""
-    "T\n\026ListWithdrawalsRequest\022\033\n\tpage_size\030\001"
-    " \001(\005R\010pageSize\022\035\n\npage_token\030\002 \001(\tR\tpage"
-    "Token\"\201\001\n\027ListWithdrawalsResponse\022>\n\013wit"
-    "hdrawals\030\001 \003(\0132\034.gridx.billing.v1.Withdr"
-    "awalR\013withdrawals\022&\n\017next_page_token\030\002 \001"
-    "(\tR\rnextPageToken\"i\n\027ListTransactionsReq"
-    "uest\022\033\n\tpage_size\030\001 \001(\005R\010pageSize\022\035\n\npag"
-    "e_token\030\002 \001(\tR\tpageToken\022\022\n\004type\030\003 \001(\tR\004"
-    "type\"\267\002\n\017TransactionItem\022\031\n\010entry_id\030\001 \001"
-    "(\003R\007entryId\022\035\n\njournal_id\030\002 \001(\tR\tjournal"
-    "Id\022\022\n\004type\030\003 \001(\tR\004type\022\026\n\006amount\030\004 \001(\003R\006"
-    "amount\022#\n\rbalance_after\030\005 \001(\003R\014balanceAf"
-    "ter\0229\n\ncreated_at\030\006 \001(\0132\032.google.protobu"
-    "f.TimestampR\tcreatedAt\022;\n\006status\030\007 \001(\0162#"
-    ".gridx.billing.v1.TransactionStatusR\006sta"
-    "tus\022!\n\014reference_id\030\010 \001(\tR\013referenceId\"\211"
-    "\001\n\030ListTransactionsResponse\022E\n\014transacti"
-    "ons\030\001 \003(\0132!.gridx.billing.v1.Transaction"
-    "ItemR\014transactions\022&\n\017next_page_token\030\002 "
-    "\001(\tR\rnextPageToken*{\n\014WalletStatus\022\035\n\031WA"
-    "LLET_STATUS_UNSPECIFIED\020\000\022\030\n\024WALLET_STAT"
-    "US_ACTIVE\020\001\022\030\n\024WALLET_STATUS_FROZEN\020\002\022\030\n"
-    "\024WALLET_STATUS_CLOSED\020\003*\332\001\n\rDepositStatu"
-    "s\022\036\n\032DEPOSIT_STATUS_UNSPECIFIED\020\000\022\032\n\026DEP"
-    "OSIT_STATUS_PENDING\020\001\022\034\n\030DEPOSIT_STATUS_"
-    "COMPLETED\020\002\022\031\n\025DEPOSIT_STATUS_FAILED\020\003\022\032"
-    "\n\026DEPOSIT_STATUS_EXPIRED\020\004\022\033\n\027DEPOSIT_ST"
-    "ATUS_REFUNDED\020\005\022\033\n\027DEPOSIT_STATUS_DISPUT"
-    "ED\020\006*\357\001\n\020WithdrawalStatus\022!\n\035WITHDRAWAL_"
-    "STATUS_UNSPECIFIED\020\000\022\035\n\031WITHDRAWAL_STATU"
-    "S_PENDING\020\001\022\036\n\032WITHDRAWAL_STATUS_APPROVE"
-    "D\020\002\022\032\n\026WITHDRAWAL_STATUS_PAID\020\003\022\036\n\032WITHD"
-    "RAWAL_STATUS_REJECTED\020\004\022\037\n\033WITHDRAWAL_ST"
-    "ATUS_CANCELLED\020\005\022\034\n\030WITHDRAWAL_STATUS_FA"
-    "ILED\020\006*y\n\021TransactionStatus\022\"\n\036TRANSACTI"
-    "ON_STATUS_UNSPECIFIED\020\000\022\036\n\032TRANSACTION_S"
-    "TATUS_PENDING\020\001\022 \n\034TRANSACTION_STATUS_CO"
-    "MPLETED\020\0022\303\006\n\rWalletService\022T\n\tGetWallet"
-    "\022\".gridx.billing.v1.GetWalletRequest\032#.g"
-    "ridx.billing.v1.GetWalletResponse\022i\n\020Lis"
-    "tTransactions\022).gridx.billing.v1.ListTra"
-    "nsactionsRequest\032*.gridx.billing.v1.List"
-    "TransactionsResponse\022r\n\023CreateDepositInt"
-    "ent\022,.gridx.billing.v1.CreateDepositInte"
-    "ntRequest\032-.gridx.billing.v1.CreateDepos"
-    "itIntentResponse\022c\n\016ConfirmDeposit\022\'.gri"
-    "dx.billing.v1.ConfirmDepositRequest\032(.gr"
-    "idx.billing.v1.ConfirmDepositResponse\022W\n"
-    "\nGetDeposit\022#.gridx.billing.v1.GetDeposi"
-    "tRequest\032$.gridx.billing.v1.GetDepositRe"
-    "sponse\022l\n\021RequestWithdrawal\022*.gridx.bill"
-    "ing.v1.RequestWithdrawalRequest\032+.gridx."
-    "billing.v1.RequestWithdrawalResponse\022i\n\020"
-    "CancelWithdrawal\022).gridx.billing.v1.Canc"
-    "elWithdrawalRequest\032*.gridx.billing.v1.C"
-    "ancelWithdrawalResponse\022f\n\017ListWithdrawa"
-    "ls\022(.gridx.billing.v1.ListWithdrawalsReq"
-    "uest\032).gridx.billing.v1.ListWithdrawalsR"
-    "esponseBQZOgithub.com/p2p-energy-trading"
-    "-platform/go-sdk/v2/gen/gridx/billing/v1"
-    ";billingv1b\006proto3"
+    "Url\022\035\n\ncancel_url\030\004 \001(\tR\tcancelUrl\022*\n\021pa"
+    "yment_method_id\030\005 \001(\tR\017paymentMethodId\"X"
+    "\n\033CreateDepositIntentResponse\0229\n\007deposit"
+    "\030\001 \001(\0132\037.gridx.billing.v1.DepositIntentR"
+    "\007deposit\"\276\001\n\025ConfirmDepositRequest\022\031\n\010ra"
+    "w_body\030\001 \001(\014R\007rawBody\022N\n\007headers\030\002 \003(\01324"
+    ".gridx.billing.v1.ConfirmDepositRequest."
+    "HeadersEntryR\007headers\032:\n\014HeadersEntry\022\020\n"
+    "\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(\tR\005value:\0028"
+    "\001\"\241\001\n\026ConfirmDepositResponse\022\034\n\tprocesse"
+    "d\030\001 \001(\010R\tprocessed\0227\n\006status\030\003 \001(\0162\037.gri"
+    "dx.billing.v1.DepositStatusR\006status\022\035\n\nd"
+    "eposit_id\030\004 \001(\tR\tdepositIdJ\004\010\002\020\003R\013despos"
+    "it_id\"2\n\021GetDepositRequest\022\035\n\ndeposit_id"
+    "\030\001 \001(\tR\tdepositId\"O\n\022GetDepositResponse\022"
+    "9\n\007deposit\030\001 \001(\0132\037.gridx.billing.v1.Depo"
+    "sitIntentR\007deposit\"\230\002\n\nWithdrawal\022#\n\rwit"
+    "hdrawal_id\030\001 \001(\tR\014withdrawalId\022\033\n\twallet"
+    "_id\030\002 \001(\tR\010walletId\022\026\n\006amount\030\003 \001(\003R\006amo"
+    "unt\022:\n\006status\030\004 \001(\0162\".gridx.billing.v1.W"
+    "ithdrawalStatusR\006status\0229\n\ncreated_at\030\005 "
+    "\001(\0132\032.google.protobuf.TimestampR\tcreated"
+    "At\0229\n\nupdated_at\030\006 \001(\0132\032.google.protobuf"
+    ".TimestampR\tupdatedAt\"\206\001\n\030RequestWithdra"
+    "walRequest\022\'\n\017idempotency_key\030\001 \001(\tR\016ide"
+    "mpotencyKey\022\026\n\006amount\030\002 \001(\003R\006amount\022)\n\020d"
+    "estination_json\030\003 \001(\014R\017destinationJson\"Y"
+    "\n\031RequestWithdrawalResponse\022<\n\nwithdrawa"
+    "l\030\001 \001(\0132\034.gridx.billing.v1.WithdrawalR\nw"
+    "ithdrawal\">\n\027CancelWithdrawalRequest\022#\n\r"
+    "withdrawal_id\030\001 \001(\tR\014withdrawalId\"X\n\030Can"
+    "celWithdrawalResponse\022<\n\nwithdrawal\030\001 \001("
+    "\0132\034.gridx.billing.v1.WithdrawalR\nwithdra"
+    "wal\"T\n\026ListWithdrawalsRequest\022\033\n\tpage_si"
+    "ze\030\001 \001(\005R\010pageSize\022\035\n\npage_token\030\002 \001(\tR\t"
+    "pageToken\"\201\001\n\027ListWithdrawalsResponse\022>\n"
+    "\013withdrawals\030\001 \003(\0132\034.gridx.billing.v1.Wi"
+    "thdrawalR\013withdrawals\022&\n\017next_page_token"
+    "\030\002 \001(\tR\rnextPageToken\"i\n\027ListTransaction"
+    "sRequest\022\033\n\tpage_size\030\001 \001(\005R\010pageSize\022\035\n"
+    "\npage_token\030\002 \001(\tR\tpageToken\022\022\n\004type\030\003 \001"
+    "(\tR\004type\"\267\002\n\017TransactionItem\022\031\n\010entry_id"
+    "\030\001 \001(\003R\007entryId\022\035\n\njournal_id\030\002 \001(\tR\tjou"
+    "rnalId\022\022\n\004type\030\003 \001(\tR\004type\022\026\n\006amount\030\004 \001"
+    "(\003R\006amount\022#\n\rbalance_after\030\005 \001(\003R\014balan"
+    "ceAfter\0229\n\ncreated_at\030\006 \001(\0132\032.google.pro"
+    "tobuf.TimestampR\tcreatedAt\022;\n\006status\030\007 \001"
+    "(\0162#.gridx.billing.v1.TransactionStatusR"
+    "\006status\022!\n\014reference_id\030\010 \001(\tR\013reference"
+    "Id\"\211\001\n\030ListTransactionsResponse\022E\n\014trans"
+    "actions\030\001 \003(\0132!.gridx.billing.v1.Transac"
+    "tionItemR\014transactions\022&\n\017next_page_toke"
+    "n\030\002 \001(\tR\rnextPageToken\"\276\001\n\rPaymentMethod"
+    "\022*\n\021payment_method_id\030\001 \001(\tR\017paymentMeth"
+    "odId\022\024\n\005brand\030\002 \001(\tR\005brand\022\024\n\005last4\030\003 \001("
+    "\tR\005last4\022\033\n\texp_month\030\004 \001(\005R\010expMonth\022\031\n"
+    "\010exp_year\030\005 \001(\005R\007expYear\022\035\n\nis_default\030\006"
+    " \001(\010R\tisDefault\"\033\n\031ListPaymentMethodsReq"
+    "uest\"f\n\032ListPaymentMethodsResponse\022H\n\017pa"
+    "yment_methods\030\001 \003(\0132\037.gridx.billing.v1.P"
+    "aymentMethodR\016paymentMethods\"_\n\035CreateCa"
+    "rdSetupSessionRequest\022\037\n\013success_url\030\001 \001"
+    "(\tR\nsuccessUrl\022\035\n\ncancel_url\030\002 \001(\tR\tcanc"
+    "elUrl\"C\n\036CreateCardSetupSessionResponse\022"
+    "!\n\014checkout_url\030\001 \001(\tR\013checkoutUrl\"H\n\032Re"
+    "movePaymentMethodRequest\022*\n\021payment_meth"
+    "od_id\030\001 \001(\tR\017paymentMethodId\"\035\n\033RemovePa"
+    "ymentMethodResponse\"L\n\036SetDefaultPayment"
+    "MethodRequest\022*\n\021payment_method_id\030\001 \001(\t"
+    "R\017paymentMethodId\"!\n\037SetDefaultPaymentMe"
+    "thodResponse*{\n\014WalletStatus\022\035\n\031WALLET_S"
+    "TATUS_UNSPECIFIED\020\000\022\030\n\024WALLET_STATUS_ACT"
+    "IVE\020\001\022\030\n\024WALLET_STATUS_FROZEN\020\002\022\030\n\024WALLE"
+    "T_STATUS_CLOSED\020\003*\332\001\n\rDepositStatus\022\036\n\032D"
+    "EPOSIT_STATUS_UNSPECIFIED\020\000\022\032\n\026DEPOSIT_S"
+    "TATUS_PENDING\020\001\022\034\n\030DEPOSIT_STATUS_COMPLE"
+    "TED\020\002\022\031\n\025DEPOSIT_STATUS_FAILED\020\003\022\032\n\026DEPO"
+    "SIT_STATUS_EXPIRED\020\004\022\033\n\027DEPOSIT_STATUS_R"
+    "EFUNDED\020\005\022\033\n\027DEPOSIT_STATUS_DISPUTED\020\006*\357"
+    "\001\n\020WithdrawalStatus\022!\n\035WITHDRAWAL_STATUS"
+    "_UNSPECIFIED\020\000\022\035\n\031WITHDRAWAL_STATUS_PEND"
+    "ING\020\001\022\036\n\032WITHDRAWAL_STATUS_APPROVED\020\002\022\032\n"
+    "\026WITHDRAWAL_STATUS_PAID\020\003\022\036\n\032WITHDRAWAL_"
+    "STATUS_REJECTED\020\004\022\037\n\033WITHDRAWAL_STATUS_C"
+    "ANCELLED\020\005\022\034\n\030WITHDRAWAL_STATUS_FAILED\020\006"
+    "*y\n\021TransactionStatus\022\"\n\036TRANSACTION_STA"
+    "TUS_UNSPECIFIED\020\000\022\036\n\032TRANSACTION_STATUS_"
+    "PENDING\020\001\022 \n\034TRANSACTION_STATUS_COMPLETE"
+    "D\020\0022\245\n\n\rWalletService\022T\n\tGetWallet\022\".gri"
+    "dx.billing.v1.GetWalletRequest\032#.gridx.b"
+    "illing.v1.GetWalletResponse\022i\n\020ListTrans"
+    "actions\022).gridx.billing.v1.ListTransacti"
+    "onsRequest\032*.gridx.billing.v1.ListTransa"
+    "ctionsResponse\022r\n\023CreateDepositIntent\022,."
+    "gridx.billing.v1.CreateDepositIntentRequ"
+    "est\032-.gridx.billing.v1.CreateDepositInte"
+    "ntResponse\022c\n\016ConfirmDeposit\022\'.gridx.bil"
+    "ling.v1.ConfirmDepositRequest\032(.gridx.bi"
+    "lling.v1.ConfirmDepositResponse\022W\n\nGetDe"
+    "posit\022#.gridx.billing.v1.GetDepositReque"
+    "st\032$.gridx.billing.v1.GetDepositResponse"
+    "\022l\n\021RequestWithdrawal\022*.gridx.billing.v1"
+    ".RequestWithdrawalRequest\032+.gridx.billin"
+    "g.v1.RequestWithdrawalResponse\022i\n\020Cancel"
+    "Withdrawal\022).gridx.billing.v1.CancelWith"
+    "drawalRequest\032*.gridx.billing.v1.CancelW"
+    "ithdrawalResponse\022f\n\017ListWithdrawals\022(.g"
+    "ridx.billing.v1.ListWithdrawalsRequest\032)"
+    ".gridx.billing.v1.ListWithdrawalsRespons"
+    "e\022o\n\022ListPaymentMethods\022+.gridx.billing."
+    "v1.ListPaymentMethodsRequest\032,.gridx.bil"
+    "ling.v1.ListPaymentMethodsResponse\022{\n\026Cr"
+    "eateCardSetupSession\022/.gridx.billing.v1."
+    "CreateCardSetupSessionRequest\0320.gridx.bi"
+    "lling.v1.CreateCardSetupSessionResponse\022"
+    "r\n\023RemovePaymentMethod\022,.gridx.billing.v"
+    "1.RemovePaymentMethodRequest\032-.gridx.bil"
+    "ling.v1.RemovePaymentMethodResponse\022~\n\027S"
+    "etDefaultPaymentMethod\0220.gridx.billing.v"
+    "1.SetDefaultPaymentMethodRequest\0321.gridx"
+    ".billing.v1.SetDefaultPaymentMethodRespo"
+    "nseBQZOgithub.com/p2p-energy-trading-pla"
+    "tform/go-sdk/v2/gen/gridx/billing/v1;bil"
+    "lingv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_deps[1] = {
@@ -3841,13 +5274,13 @@ static ::absl::once_flag descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto = {
     false,
     false,
-    4618,
+    5854,
     descriptor_table_protodef_gridx_2fbilling_2fv1_2fwallet_2eproto,
     "gridx/billing/v1/wallet.proto",
     &descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_once,
     descriptor_table_gridx_2fbilling_2fv1_2fwallet_2eproto_deps,
     1,
-    21,
+    30,
     schemas,
     file_message_globals,
     TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto::offsets,
@@ -5013,7 +6446,8 @@ PROTOBUF_NDEBUG_INLINE CreateDepositIntentRequest::Impl_::Impl_(
         _cached_size_{0},
         idempotency_key_(arena, from.idempotency_key_),
         success_url_(arena, from.success_url_),
-        cancel_url_(arena, from.cancel_url_) {}
+        cancel_url_(arena, from.cancel_url_),
+        payment_method_id_(arena, from.payment_method_id_) {}
 
 CreateDepositIntentRequest::CreateDepositIntentRequest(
     ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
@@ -5039,7 +6473,8 @@ PROTOBUF_NDEBUG_INLINE CreateDepositIntentRequest::Impl_::Impl_(
       : _cached_size_{0},
         idempotency_key_(arena),
         success_url_(arena),
-        cancel_url_(arena) {}
+        cancel_url_(arena),
+        payment_method_id_(arena) {}
 
 inline void CreateDepositIntentRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
   new (&_impl_) Impl_(internal_visibility(), arena);
@@ -5059,6 +6494,7 @@ inline void CreateDepositIntentRequest::SharedDtor(MessageLite& self) {
   this_._impl_.idempotency_key_.Destroy();
   this_._impl_.success_url_.Destroy();
   this_._impl_.cancel_url_.Destroy();
+  this_._impl_.payment_method_id_.Destroy();
   this_._impl_.~Impl_();
 }
 
@@ -5096,7 +6532,7 @@ PROTOBUF_NOINLINE void CreateDepositIntentRequest::Clear() {
   (void) cached_has_bits;
 
   cached_has_bits = _impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x00000007U)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000000fU)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       _impl_.idempotency_key_.ClearNonDefaultToEmpty();
     }
@@ -5105,6 +6541,9 @@ PROTOBUF_NOINLINE void CreateDepositIntentRequest::Clear() {
     }
     if (CheckHasBit(cached_has_bits, 0x00000004U)) {
       _impl_.cancel_url_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+      _impl_.payment_method_id_.ClearNonDefaultToEmpty();
     }
   }
   _impl_.amount_ = ::int64_t{0};
@@ -5142,7 +6581,7 @@ PROTOBUF_NOINLINE void CreateDepositIntentRequest::Clear() {
   }
 
   // int64 amount = 2 [json_name = "amount"];
-  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000010U)) {
     if (this_._internal_amount() != 0) {
       target =
           ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<2>(
@@ -5167,6 +6606,16 @@ PROTOBUF_NOINLINE void CreateDepositIntentRequest::Clear() {
       ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
           _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.CreateDepositIntentRequest.cancel_url");
       target = stream->WriteStringMaybeAliased(4, _s, target);
+    }
+  }
+
+  // string payment_method_id = 5 [json_name = "paymentMethodId"];
+  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+    if (!this_._internal_payment_method_id().empty()) {
+      const ::std::string& _s = this_._internal_payment_method_id();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.CreateDepositIntentRequest.payment_method_id");
+      target = stream->WriteStringMaybeAliased(5, _s, target);
     }
   }
 
@@ -5195,7 +6644,7 @@ PROTOBUF_NOINLINE void CreateDepositIntentRequest::Clear() {
 
   ::_pbi::Prefetch5LinesFrom7Lines(&this_);
   cached_has_bits = this_._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x0000000fU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000001fU)) {
     // string idempotency_key = 1 [json_name = "idempotencyKey"];
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!this_._internal_idempotency_key().empty()) {
@@ -5217,8 +6666,15 @@ PROTOBUF_NOINLINE void CreateDepositIntentRequest::Clear() {
                                         this_._internal_cancel_url());
       }
     }
-    // int64 amount = 2 [json_name = "amount"];
+    // string payment_method_id = 5 [json_name = "paymentMethodId"];
     if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+      if (!this_._internal_payment_method_id().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_payment_method_id());
+      }
+    }
+    // int64 amount = 2 [json_name = "amount"];
+    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
       if (this_._internal_amount() != 0) {
         total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
             this_._internal_amount());
@@ -5242,7 +6698,7 @@ void CreateDepositIntentRequest::MergeImpl(::google::protobuf::MessageLite& to_m
   (void)cached_has_bits;
 
   cached_has_bits = from._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x0000000fU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000001fU)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!from._internal_idempotency_key().empty()) {
         _this->_internal_set_idempotency_key(from._internal_idempotency_key());
@@ -5271,6 +6727,15 @@ void CreateDepositIntentRequest::MergeImpl(::google::protobuf::MessageLite& to_m
       }
     }
     if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+      if (!from._internal_payment_method_id().empty()) {
+        _this->_internal_set_payment_method_id(from._internal_payment_method_id());
+      } else {
+        if (_this->_impl_.payment_method_id_.IsDefault()) {
+          _this->_internal_set_payment_method_id("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
       if (from._internal_amount() != 0) {
         _this->_impl_.amount_ = from._impl_.amount_;
       }
@@ -5298,6 +6763,7 @@ void CreateDepositIntentRequest::InternalSwap(CreateDepositIntentRequest* PROTOB
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.idempotency_key_, &other->_impl_.idempotency_key_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.success_url_, &other->_impl_.success_url_, arena);
   ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.cancel_url_, &other->_impl_.cancel_url_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.payment_method_id_, &other->_impl_.payment_method_id_, arena);
   swap(_impl_.amount_, other->_impl_.amount_);
 }
 
@@ -9306,6 +10772,1682 @@ void ListTransactionsResponse::InternalSwap(ListTransactionsResponse* PROTOBUF_R
 
 ::google::protobuf::Metadata ListTransactionsResponse::GetMetadata() const {
   return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+PaymentMethod::PaymentMethod(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, PaymentMethod_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.PaymentMethod)
+}
+PROTOBUF_NDEBUG_INLINE PaymentMethod::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::billing::v1::PaymentMethod& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        payment_method_id_(arena, from.payment_method_id_),
+        brand_(arena, from.brand_),
+        last4_(arena, from.last4_) {}
+
+PaymentMethod::PaymentMethod(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const PaymentMethod& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, PaymentMethod_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  PaymentMethod* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  ::memcpy(reinterpret_cast<char*>(&_impl_) +
+               offsetof(Impl_, exp_month_),
+           reinterpret_cast<const char*>(&from._impl_) +
+               offsetof(Impl_, exp_month_),
+           offsetof(Impl_, is_default_) -
+               offsetof(Impl_, exp_month_) +
+               sizeof(Impl_::is_default_));
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.PaymentMethod)
+}
+PROTOBUF_NDEBUG_INLINE PaymentMethod::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        payment_method_id_(arena),
+        brand_(arena),
+        last4_(arena) {}
+
+inline void PaymentMethod::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  ::memset(reinterpret_cast<char*>(&_impl_) +
+               offsetof(Impl_, exp_month_),
+           0,
+           offsetof(Impl_, is_default_) -
+               offsetof(Impl_, exp_month_) +
+               sizeof(Impl_::is_default_));
+}
+PaymentMethod::~PaymentMethod() {
+  // @@protoc_insertion_point(destructor:gridx.billing.v1.PaymentMethod)
+  SharedDtor(*this);
+}
+inline void PaymentMethod::SharedDtor(MessageLite& self) {
+  PaymentMethod& this_ = static_cast<PaymentMethod&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.payment_method_id_.Destroy();
+  this_._impl_.brand_.Destroy();
+  this_._impl_.last4_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull PaymentMethod_class_data_ =
+        PaymentMethod::InternalGenerateClassData_(PaymentMethod_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+PaymentMethod::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&PaymentMethod_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(PaymentMethod_class_data_.tc_table);
+  return PaymentMethod_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+PaymentMethod::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&PaymentMethod_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&PaymentMethod_globals_));
+  return PaymentMethod_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const PaymentMethod::ParseTableT_
+    PaymentMethod::_table_ =
+        PaymentMethod::InternalGenerateParseTable_(PaymentMethod_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void PaymentMethod::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.billing.v1.PaymentMethod)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (BatchCheckHasBit(cached_has_bits, 0x00000007U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      _impl_.payment_method_id_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      _impl_.brand_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      _impl_.last4_.ClearNonDefaultToEmpty();
+    }
+  }
+  if (BatchCheckHasBit(cached_has_bits, 0x00000038U)) {
+    ::memset(&_impl_.exp_month_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.is_default_) -
+        reinterpret_cast<char*>(&_impl_.exp_month_)) + sizeof(_impl_.is_default_));
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL PaymentMethod::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const PaymentMethod& this_ = static_cast<const PaymentMethod&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL PaymentMethod::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const PaymentMethod& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.billing.v1.PaymentMethod)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // string payment_method_id = 1 [json_name = "paymentMethodId"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!this_._internal_payment_method_id().empty()) {
+      const ::std::string& _s = this_._internal_payment_method_id();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.PaymentMethod.payment_method_id");
+      target = stream->WriteStringMaybeAliased(1, _s, target);
+    }
+  }
+
+  // string brand = 2 [json_name = "brand"];
+  if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+    if (!this_._internal_brand().empty()) {
+      const ::std::string& _s = this_._internal_brand();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.PaymentMethod.brand");
+      target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  // string last4 = 3 [json_name = "last4"];
+  if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+    if (!this_._internal_last4().empty()) {
+      const ::std::string& _s = this_._internal_last4();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.PaymentMethod.last4");
+      target = stream->WriteStringMaybeAliased(3, _s, target);
+    }
+  }
+
+  // int32 exp_month = 4 [json_name = "expMonth"];
+  if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+    if (this_._internal_exp_month() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<4>(
+              stream, this_._internal_exp_month(), target);
+    }
+  }
+
+  // int32 exp_year = 5 [json_name = "expYear"];
+  if (CheckHasBit(cached_has_bits, 0x00000010U)) {
+    if (this_._internal_exp_year() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt32ToArrayWithField<5>(
+              stream, this_._internal_exp_year(), target);
+    }
+  }
+
+  // bool is_default = 6 [json_name = "isDefault"];
+  if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+    if (this_._internal_is_default() != 0) {
+      target = stream->EnsureSpace(target);
+      target = ::_pbi::WireFormatLite::WriteBoolToArray(
+          6, this_._internal_is_default(), target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.billing.v1.PaymentMethod)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t PaymentMethod::ByteSizeLong(const MessageLite& base) {
+  const PaymentMethod& this_ = static_cast<const PaymentMethod&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t PaymentMethod::ByteSizeLong() const {
+  const PaymentMethod& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.billing.v1.PaymentMethod)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if (BatchCheckHasBit(cached_has_bits, 0x0000003fU)) {
+    // string payment_method_id = 1 [json_name = "paymentMethodId"];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!this_._internal_payment_method_id().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_payment_method_id());
+      }
+    }
+    // string brand = 2 [json_name = "brand"];
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      if (!this_._internal_brand().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_brand());
+      }
+    }
+    // string last4 = 3 [json_name = "last4"];
+    if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      if (!this_._internal_last4().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_last4());
+      }
+    }
+    // int32 exp_month = 4 [json_name = "expMonth"];
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+      if (this_._internal_exp_month() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
+            this_._internal_exp_month());
+      }
+    }
+    // int32 exp_year = 5 [json_name = "expYear"];
+    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
+      if (this_._internal_exp_year() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int32SizePlusOne(
+            this_._internal_exp_year());
+      }
+    }
+    // bool is_default = 6 [json_name = "isDefault"];
+    if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+      if (this_._internal_is_default() != 0) {
+        total_size += 2;
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void PaymentMethod::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<PaymentMethod*>(&to_msg);
+  auto& from = static_cast<const PaymentMethod&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.billing.v1.PaymentMethod)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (BatchCheckHasBit(cached_has_bits, 0x0000003fU)) {
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!from._internal_payment_method_id().empty()) {
+        _this->_internal_set_payment_method_id(from._internal_payment_method_id());
+      } else {
+        if (_this->_impl_.payment_method_id_.IsDefault()) {
+          _this->_internal_set_payment_method_id("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      if (!from._internal_brand().empty()) {
+        _this->_internal_set_brand(from._internal_brand());
+      } else {
+        if (_this->_impl_.brand_.IsDefault()) {
+          _this->_internal_set_brand("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000004U)) {
+      if (!from._internal_last4().empty()) {
+        _this->_internal_set_last4(from._internal_last4());
+      } else {
+        if (_this->_impl_.last4_.IsDefault()) {
+          _this->_internal_set_last4("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000008U)) {
+      if (from._internal_exp_month() != 0) {
+        _this->_impl_.exp_month_ = from._impl_.exp_month_;
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000010U)) {
+      if (from._internal_exp_year() != 0) {
+        _this->_impl_.exp_year_ = from._impl_.exp_year_;
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+      if (from._internal_is_default() != 0) {
+        _this->_impl_.is_default_ = from._impl_.is_default_;
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void PaymentMethod::CopyFrom(const PaymentMethod& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.billing.v1.PaymentMethod)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void PaymentMethod::InternalSwap(PaymentMethod* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.payment_method_id_, &other->_impl_.payment_method_id_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.brand_, &other->_impl_.brand_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.last4_, &other->_impl_.last4_, arena);
+  ::google::protobuf::internal::memswap<
+      PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.is_default_)
+      + sizeof(PaymentMethod::_impl_.is_default_)
+      - PROTOBUF_FIELD_OFFSET(PaymentMethod, _impl_.exp_month_)>(
+          reinterpret_cast<char*>(&_impl_.exp_month_),
+          reinterpret_cast<char*>(&other->_impl_.exp_month_));
+}
+
+::google::protobuf::Metadata PaymentMethod::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+ListPaymentMethodsRequest::ListPaymentMethodsRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, ListPaymentMethodsRequest_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.ListPaymentMethodsRequest)
+}
+ListPaymentMethodsRequest::ListPaymentMethodsRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const ListPaymentMethodsRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, ListPaymentMethodsRequest_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  ListPaymentMethodsRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.ListPaymentMethodsRequest)
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull ListPaymentMethodsRequest_class_data_ =
+        ListPaymentMethodsRequest::InternalGenerateClassData_(ListPaymentMethodsRequest_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+ListPaymentMethodsRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&ListPaymentMethodsRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(ListPaymentMethodsRequest_class_data_.tc_table);
+  return ListPaymentMethodsRequest_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+ListPaymentMethodsRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&ListPaymentMethodsRequest_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&ListPaymentMethodsRequest_globals_));
+  return ListPaymentMethodsRequest_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const ListPaymentMethodsRequest::ParseTableT_
+    ListPaymentMethodsRequest::_table_ =
+        ListPaymentMethodsRequest::InternalGenerateParseTable_(ListPaymentMethodsRequest_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+
+
+
+
+
+
+
+::google::protobuf::Metadata ListPaymentMethodsRequest::GetMetadata() const {
+  return ::google::protobuf::internal::ZeroFieldsBase::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+ListPaymentMethodsResponse::ListPaymentMethodsResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, ListPaymentMethodsResponse_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.ListPaymentMethodsResponse)
+}
+PROTOBUF_NDEBUG_INLINE ListPaymentMethodsResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::billing::v1::ListPaymentMethodsResponse& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        payment_methods_ {
+          visibility, ::_pbi::InternalMetadataOffset::Build<
+              ::gridx::billing::v1::ListPaymentMethodsResponse,
+              PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListPaymentMethodsResponse, _impl_.payment_methods_)>()
+          , from.payment_methods_
+        }
+     {}
+
+ListPaymentMethodsResponse::ListPaymentMethodsResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const ListPaymentMethodsResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, ListPaymentMethodsResponse_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  ListPaymentMethodsResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.ListPaymentMethodsResponse)
+}
+PROTOBUF_NDEBUG_INLINE ListPaymentMethodsResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        payment_methods_ { visibility, ::_pbi::InternalMetadataOffset::Build<
+            ::gridx::billing::v1::ListPaymentMethodsResponse,
+            PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::ListPaymentMethodsResponse, _impl_.payment_methods_)>()
+         }
+     {}
+
+inline void ListPaymentMethodsResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+}
+ListPaymentMethodsResponse::~ListPaymentMethodsResponse() {
+  // @@protoc_insertion_point(destructor:gridx.billing.v1.ListPaymentMethodsResponse)
+  SharedDtor(*this);
+}
+inline void ListPaymentMethodsResponse::SharedDtor(MessageLite& self) {
+  ListPaymentMethodsResponse& this_ = static_cast<ListPaymentMethodsResponse&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull ListPaymentMethodsResponse_class_data_ =
+        ListPaymentMethodsResponse::InternalGenerateClassData_(ListPaymentMethodsResponse_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+ListPaymentMethodsResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&ListPaymentMethodsResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(ListPaymentMethodsResponse_class_data_.tc_table);
+  return ListPaymentMethodsResponse_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+ListPaymentMethodsResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&ListPaymentMethodsResponse_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&ListPaymentMethodsResponse_globals_));
+  return ListPaymentMethodsResponse_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const ListPaymentMethodsResponse::ParseTableT_
+    ListPaymentMethodsResponse::_table_ =
+        ListPaymentMethodsResponse::InternalGenerateParseTable_(ListPaymentMethodsResponse_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void ListPaymentMethodsResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.billing.v1.ListPaymentMethodsResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    _impl_.payment_methods_.Clear();
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL ListPaymentMethodsResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const ListPaymentMethodsResponse& this_ = static_cast<const ListPaymentMethodsResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL ListPaymentMethodsResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const ListPaymentMethodsResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.billing.v1.ListPaymentMethodsResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // repeated .gridx.billing.v1.PaymentMethod payment_methods = 1 [json_name = "paymentMethods"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    for (unsigned i = 0, n = static_cast<unsigned>(
+                             this_._internal_payment_methods_size());
+         i < n; i++) {
+      const auto& repfield = this_._internal_payment_methods().Get(i);
+      target =
+          ::google::protobuf::internal::WireFormatLite::InternalWriteMessage(
+              1, repfield, repfield.GetCachedSize(),
+              target, stream);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.billing.v1.ListPaymentMethodsResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t ListPaymentMethodsResponse::ByteSizeLong(const MessageLite& base) {
+  const ListPaymentMethodsResponse& this_ = static_cast<const ListPaymentMethodsResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t ListPaymentMethodsResponse::ByteSizeLong() const {
+  const ListPaymentMethodsResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.billing.v1.ListPaymentMethodsResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+   {
+    // repeated .gridx.billing.v1.PaymentMethod payment_methods = 1 [json_name = "paymentMethods"];
+    cached_has_bits = this_._impl_._has_bits_[0];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      total_size += 1UL * this_._internal_payment_methods_size();
+      for (const auto& msg : this_._internal_payment_methods()) {
+        total_size += ::google::protobuf::internal::WireFormatLite::MessageSize(msg);
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void ListPaymentMethodsResponse::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<ListPaymentMethodsResponse*>(&to_msg);
+  auto& from = static_cast<const ListPaymentMethodsResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  ::google::protobuf::Arena* arena = _this->GetArena();
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.billing.v1.ListPaymentMethodsResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    _this->_internal_mutable_payment_methods()->InternalMergeFromWithArena(
+        ::google::protobuf::MessageLite::internal_visibility(), arena,
+        from._internal_payment_methods());
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void ListPaymentMethodsResponse::CopyFrom(const ListPaymentMethodsResponse& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.billing.v1.ListPaymentMethodsResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void ListPaymentMethodsResponse::InternalSwap(ListPaymentMethodsResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  _impl_.payment_methods_.InternalSwap(&other->_impl_.payment_methods_);
+}
+
+::google::protobuf::Metadata ListPaymentMethodsResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+CreateCardSetupSessionRequest::CreateCardSetupSessionRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, CreateCardSetupSessionRequest_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.CreateCardSetupSessionRequest)
+}
+PROTOBUF_NDEBUG_INLINE CreateCardSetupSessionRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::billing::v1::CreateCardSetupSessionRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        success_url_(arena, from.success_url_),
+        cancel_url_(arena, from.cancel_url_) {}
+
+CreateCardSetupSessionRequest::CreateCardSetupSessionRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const CreateCardSetupSessionRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, CreateCardSetupSessionRequest_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  CreateCardSetupSessionRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.CreateCardSetupSessionRequest)
+}
+PROTOBUF_NDEBUG_INLINE CreateCardSetupSessionRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        success_url_(arena),
+        cancel_url_(arena) {}
+
+inline void CreateCardSetupSessionRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+}
+CreateCardSetupSessionRequest::~CreateCardSetupSessionRequest() {
+  // @@protoc_insertion_point(destructor:gridx.billing.v1.CreateCardSetupSessionRequest)
+  SharedDtor(*this);
+}
+inline void CreateCardSetupSessionRequest::SharedDtor(MessageLite& self) {
+  CreateCardSetupSessionRequest& this_ = static_cast<CreateCardSetupSessionRequest&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.success_url_.Destroy();
+  this_._impl_.cancel_url_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull CreateCardSetupSessionRequest_class_data_ =
+        CreateCardSetupSessionRequest::InternalGenerateClassData_(CreateCardSetupSessionRequest_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+CreateCardSetupSessionRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&CreateCardSetupSessionRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(CreateCardSetupSessionRequest_class_data_.tc_table);
+  return CreateCardSetupSessionRequest_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+CreateCardSetupSessionRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&CreateCardSetupSessionRequest_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&CreateCardSetupSessionRequest_globals_));
+  return CreateCardSetupSessionRequest_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const CreateCardSetupSessionRequest::ParseTableT_
+    CreateCardSetupSessionRequest::_table_ =
+        CreateCardSetupSessionRequest::InternalGenerateParseTable_(CreateCardSetupSessionRequest_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void CreateCardSetupSessionRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.billing.v1.CreateCardSetupSessionRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      _impl_.success_url_.ClearNonDefaultToEmpty();
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      _impl_.cancel_url_.ClearNonDefaultToEmpty();
+    }
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL CreateCardSetupSessionRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const CreateCardSetupSessionRequest& this_ = static_cast<const CreateCardSetupSessionRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL CreateCardSetupSessionRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const CreateCardSetupSessionRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.billing.v1.CreateCardSetupSessionRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // string success_url = 1 [json_name = "successUrl"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!this_._internal_success_url().empty()) {
+      const ::std::string& _s = this_._internal_success_url();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.CreateCardSetupSessionRequest.success_url");
+      target = stream->WriteStringMaybeAliased(1, _s, target);
+    }
+  }
+
+  // string cancel_url = 2 [json_name = "cancelUrl"];
+  if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+    if (!this_._internal_cancel_url().empty()) {
+      const ::std::string& _s = this_._internal_cancel_url();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.CreateCardSetupSessionRequest.cancel_url");
+      target = stream->WriteStringMaybeAliased(2, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.billing.v1.CreateCardSetupSessionRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t CreateCardSetupSessionRequest::ByteSizeLong(const MessageLite& base) {
+  const CreateCardSetupSessionRequest& this_ = static_cast<const CreateCardSetupSessionRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t CreateCardSetupSessionRequest::ByteSizeLong() const {
+  const CreateCardSetupSessionRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.billing.v1.CreateCardSetupSessionRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+  ::_pbi::Prefetch5LinesFrom7Lines(&this_);
+  cached_has_bits = this_._impl_._has_bits_[0];
+  if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
+    // string success_url = 1 [json_name = "successUrl"];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!this_._internal_success_url().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_success_url());
+      }
+    }
+    // string cancel_url = 2 [json_name = "cancelUrl"];
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      if (!this_._internal_cancel_url().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_cancel_url());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void CreateCardSetupSessionRequest::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<CreateCardSetupSessionRequest*>(&to_msg);
+  auto& from = static_cast<const CreateCardSetupSessionRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.billing.v1.CreateCardSetupSessionRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (BatchCheckHasBit(cached_has_bits, 0x00000003U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!from._internal_success_url().empty()) {
+        _this->_internal_set_success_url(from._internal_success_url());
+      } else {
+        if (_this->_impl_.success_url_.IsDefault()) {
+          _this->_internal_set_success_url("");
+        }
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000002U)) {
+      if (!from._internal_cancel_url().empty()) {
+        _this->_internal_set_cancel_url(from._internal_cancel_url());
+      } else {
+        if (_this->_impl_.cancel_url_.IsDefault()) {
+          _this->_internal_set_cancel_url("");
+        }
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void CreateCardSetupSessionRequest::CopyFrom(const CreateCardSetupSessionRequest& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.billing.v1.CreateCardSetupSessionRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void CreateCardSetupSessionRequest::InternalSwap(CreateCardSetupSessionRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.success_url_, &other->_impl_.success_url_, arena);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.cancel_url_, &other->_impl_.cancel_url_, arena);
+}
+
+::google::protobuf::Metadata CreateCardSetupSessionRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+CreateCardSetupSessionResponse::CreateCardSetupSessionResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, CreateCardSetupSessionResponse_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.CreateCardSetupSessionResponse)
+}
+PROTOBUF_NDEBUG_INLINE CreateCardSetupSessionResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::billing::v1::CreateCardSetupSessionResponse& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        checkout_url_(arena, from.checkout_url_) {}
+
+CreateCardSetupSessionResponse::CreateCardSetupSessionResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const CreateCardSetupSessionResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, CreateCardSetupSessionResponse_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  CreateCardSetupSessionResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.CreateCardSetupSessionResponse)
+}
+PROTOBUF_NDEBUG_INLINE CreateCardSetupSessionResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        checkout_url_(arena) {}
+
+inline void CreateCardSetupSessionResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+}
+CreateCardSetupSessionResponse::~CreateCardSetupSessionResponse() {
+  // @@protoc_insertion_point(destructor:gridx.billing.v1.CreateCardSetupSessionResponse)
+  SharedDtor(*this);
+}
+inline void CreateCardSetupSessionResponse::SharedDtor(MessageLite& self) {
+  CreateCardSetupSessionResponse& this_ = static_cast<CreateCardSetupSessionResponse&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.checkout_url_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull CreateCardSetupSessionResponse_class_data_ =
+        CreateCardSetupSessionResponse::InternalGenerateClassData_(CreateCardSetupSessionResponse_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+CreateCardSetupSessionResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&CreateCardSetupSessionResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(CreateCardSetupSessionResponse_class_data_.tc_table);
+  return CreateCardSetupSessionResponse_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+CreateCardSetupSessionResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&CreateCardSetupSessionResponse_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&CreateCardSetupSessionResponse_globals_));
+  return CreateCardSetupSessionResponse_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const CreateCardSetupSessionResponse::ParseTableT_
+    CreateCardSetupSessionResponse::_table_ =
+        CreateCardSetupSessionResponse::InternalGenerateParseTable_(CreateCardSetupSessionResponse_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void CreateCardSetupSessionResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.billing.v1.CreateCardSetupSessionResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    _impl_.checkout_url_.ClearNonDefaultToEmpty();
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL CreateCardSetupSessionResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const CreateCardSetupSessionResponse& this_ = static_cast<const CreateCardSetupSessionResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL CreateCardSetupSessionResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const CreateCardSetupSessionResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.billing.v1.CreateCardSetupSessionResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // string checkout_url = 1 [json_name = "checkoutUrl"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!this_._internal_checkout_url().empty()) {
+      const ::std::string& _s = this_._internal_checkout_url();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.CreateCardSetupSessionResponse.checkout_url");
+      target = stream->WriteStringMaybeAliased(1, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.billing.v1.CreateCardSetupSessionResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t CreateCardSetupSessionResponse::ByteSizeLong(const MessageLite& base) {
+  const CreateCardSetupSessionResponse& this_ = static_cast<const CreateCardSetupSessionResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t CreateCardSetupSessionResponse::ByteSizeLong() const {
+  const CreateCardSetupSessionResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.billing.v1.CreateCardSetupSessionResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+   {
+    // string checkout_url = 1 [json_name = "checkoutUrl"];
+    cached_has_bits = this_._impl_._has_bits_[0];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!this_._internal_checkout_url().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_checkout_url());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void CreateCardSetupSessionResponse::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<CreateCardSetupSessionResponse*>(&to_msg);
+  auto& from = static_cast<const CreateCardSetupSessionResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.billing.v1.CreateCardSetupSessionResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!from._internal_checkout_url().empty()) {
+      _this->_internal_set_checkout_url(from._internal_checkout_url());
+    } else {
+      if (_this->_impl_.checkout_url_.IsDefault()) {
+        _this->_internal_set_checkout_url("");
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void CreateCardSetupSessionResponse::CopyFrom(const CreateCardSetupSessionResponse& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.billing.v1.CreateCardSetupSessionResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void CreateCardSetupSessionResponse::InternalSwap(CreateCardSetupSessionResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.checkout_url_, &other->_impl_.checkout_url_, arena);
+}
+
+::google::protobuf::Metadata CreateCardSetupSessionResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+RemovePaymentMethodRequest::RemovePaymentMethodRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, RemovePaymentMethodRequest_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.RemovePaymentMethodRequest)
+}
+PROTOBUF_NDEBUG_INLINE RemovePaymentMethodRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::billing::v1::RemovePaymentMethodRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        payment_method_id_(arena, from.payment_method_id_) {}
+
+RemovePaymentMethodRequest::RemovePaymentMethodRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const RemovePaymentMethodRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, RemovePaymentMethodRequest_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  RemovePaymentMethodRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.RemovePaymentMethodRequest)
+}
+PROTOBUF_NDEBUG_INLINE RemovePaymentMethodRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        payment_method_id_(arena) {}
+
+inline void RemovePaymentMethodRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+}
+RemovePaymentMethodRequest::~RemovePaymentMethodRequest() {
+  // @@protoc_insertion_point(destructor:gridx.billing.v1.RemovePaymentMethodRequest)
+  SharedDtor(*this);
+}
+inline void RemovePaymentMethodRequest::SharedDtor(MessageLite& self) {
+  RemovePaymentMethodRequest& this_ = static_cast<RemovePaymentMethodRequest&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.payment_method_id_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull RemovePaymentMethodRequest_class_data_ =
+        RemovePaymentMethodRequest::InternalGenerateClassData_(RemovePaymentMethodRequest_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+RemovePaymentMethodRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&RemovePaymentMethodRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(RemovePaymentMethodRequest_class_data_.tc_table);
+  return RemovePaymentMethodRequest_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+RemovePaymentMethodRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&RemovePaymentMethodRequest_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&RemovePaymentMethodRequest_globals_));
+  return RemovePaymentMethodRequest_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const RemovePaymentMethodRequest::ParseTableT_
+    RemovePaymentMethodRequest::_table_ =
+        RemovePaymentMethodRequest::InternalGenerateParseTable_(RemovePaymentMethodRequest_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void RemovePaymentMethodRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.billing.v1.RemovePaymentMethodRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    _impl_.payment_method_id_.ClearNonDefaultToEmpty();
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL RemovePaymentMethodRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const RemovePaymentMethodRequest& this_ = static_cast<const RemovePaymentMethodRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL RemovePaymentMethodRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const RemovePaymentMethodRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.billing.v1.RemovePaymentMethodRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // string payment_method_id = 1 [json_name = "paymentMethodId"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!this_._internal_payment_method_id().empty()) {
+      const ::std::string& _s = this_._internal_payment_method_id();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.RemovePaymentMethodRequest.payment_method_id");
+      target = stream->WriteStringMaybeAliased(1, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.billing.v1.RemovePaymentMethodRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t RemovePaymentMethodRequest::ByteSizeLong(const MessageLite& base) {
+  const RemovePaymentMethodRequest& this_ = static_cast<const RemovePaymentMethodRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t RemovePaymentMethodRequest::ByteSizeLong() const {
+  const RemovePaymentMethodRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.billing.v1.RemovePaymentMethodRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+   {
+    // string payment_method_id = 1 [json_name = "paymentMethodId"];
+    cached_has_bits = this_._impl_._has_bits_[0];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!this_._internal_payment_method_id().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_payment_method_id());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void RemovePaymentMethodRequest::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<RemovePaymentMethodRequest*>(&to_msg);
+  auto& from = static_cast<const RemovePaymentMethodRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.billing.v1.RemovePaymentMethodRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!from._internal_payment_method_id().empty()) {
+      _this->_internal_set_payment_method_id(from._internal_payment_method_id());
+    } else {
+      if (_this->_impl_.payment_method_id_.IsDefault()) {
+        _this->_internal_set_payment_method_id("");
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void RemovePaymentMethodRequest::CopyFrom(const RemovePaymentMethodRequest& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.billing.v1.RemovePaymentMethodRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void RemovePaymentMethodRequest::InternalSwap(RemovePaymentMethodRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.payment_method_id_, &other->_impl_.payment_method_id_, arena);
+}
+
+::google::protobuf::Metadata RemovePaymentMethodRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+RemovePaymentMethodResponse::RemovePaymentMethodResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, RemovePaymentMethodResponse_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.RemovePaymentMethodResponse)
+}
+RemovePaymentMethodResponse::RemovePaymentMethodResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const RemovePaymentMethodResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, RemovePaymentMethodResponse_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  RemovePaymentMethodResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.RemovePaymentMethodResponse)
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull RemovePaymentMethodResponse_class_data_ =
+        RemovePaymentMethodResponse::InternalGenerateClassData_(RemovePaymentMethodResponse_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+RemovePaymentMethodResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&RemovePaymentMethodResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(RemovePaymentMethodResponse_class_data_.tc_table);
+  return RemovePaymentMethodResponse_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+RemovePaymentMethodResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&RemovePaymentMethodResponse_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&RemovePaymentMethodResponse_globals_));
+  return RemovePaymentMethodResponse_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const RemovePaymentMethodResponse::ParseTableT_
+    RemovePaymentMethodResponse::_table_ =
+        RemovePaymentMethodResponse::InternalGenerateParseTable_(RemovePaymentMethodResponse_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+
+
+
+
+
+
+
+::google::protobuf::Metadata RemovePaymentMethodResponse::GetMetadata() const {
+  return ::google::protobuf::internal::ZeroFieldsBase::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+SetDefaultPaymentMethodRequest::SetDefaultPaymentMethodRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, SetDefaultPaymentMethodRequest_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+}
+PROTOBUF_NDEBUG_INLINE SetDefaultPaymentMethodRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::billing::v1::SetDefaultPaymentMethodRequest& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0},
+        payment_method_id_(arena, from.payment_method_id_) {}
+
+SetDefaultPaymentMethodRequest::SetDefaultPaymentMethodRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const SetDefaultPaymentMethodRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, SetDefaultPaymentMethodRequest_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SetDefaultPaymentMethodRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+}
+PROTOBUF_NDEBUG_INLINE SetDefaultPaymentMethodRequest::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0},
+        payment_method_id_(arena) {}
+
+inline void SetDefaultPaymentMethodRequest::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+}
+SetDefaultPaymentMethodRequest::~SetDefaultPaymentMethodRequest() {
+  // @@protoc_insertion_point(destructor:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  SharedDtor(*this);
+}
+inline void SetDefaultPaymentMethodRequest::SharedDtor(MessageLite& self) {
+  SetDefaultPaymentMethodRequest& this_ = static_cast<SetDefaultPaymentMethodRequest&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  this_._impl_.payment_method_id_.Destroy();
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull SetDefaultPaymentMethodRequest_class_data_ =
+        SetDefaultPaymentMethodRequest::InternalGenerateClassData_(SetDefaultPaymentMethodRequest_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+SetDefaultPaymentMethodRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&SetDefaultPaymentMethodRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(SetDefaultPaymentMethodRequest_class_data_.tc_table);
+  return SetDefaultPaymentMethodRequest_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+SetDefaultPaymentMethodRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&SetDefaultPaymentMethodRequest_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&SetDefaultPaymentMethodRequest_globals_));
+  return SetDefaultPaymentMethodRequest_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const SetDefaultPaymentMethodRequest::ParseTableT_
+    SetDefaultPaymentMethodRequest::_table_ =
+        SetDefaultPaymentMethodRequest::InternalGenerateParseTable_(SetDefaultPaymentMethodRequest_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void SetDefaultPaymentMethodRequest::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    _impl_.payment_method_id_.ClearNonDefaultToEmpty();
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL SetDefaultPaymentMethodRequest::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const SetDefaultPaymentMethodRequest& this_ = static_cast<const SetDefaultPaymentMethodRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL SetDefaultPaymentMethodRequest::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const SetDefaultPaymentMethodRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // string payment_method_id = 1 [json_name = "paymentMethodId"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!this_._internal_payment_method_id().empty()) {
+      const ::std::string& _s = this_._internal_payment_method_id();
+      ::google::protobuf::internal::WireFormatLite::VerifyUtf8String(
+          _s.data(), static_cast<int>(_s.length()), ::google::protobuf::internal::WireFormatLite::SERIALIZE, "gridx.billing.v1.SetDefaultPaymentMethodRequest.payment_method_id");
+      target = stream->WriteStringMaybeAliased(1, _s, target);
+    }
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t SetDefaultPaymentMethodRequest::ByteSizeLong(const MessageLite& base) {
+  const SetDefaultPaymentMethodRequest& this_ = static_cast<const SetDefaultPaymentMethodRequest&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t SetDefaultPaymentMethodRequest::ByteSizeLong() const {
+  const SetDefaultPaymentMethodRequest& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+   {
+    // string payment_method_id = 1 [json_name = "paymentMethodId"];
+    cached_has_bits = this_._impl_._has_bits_[0];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      if (!this_._internal_payment_method_id().empty()) {
+        total_size += 1 + ::google::protobuf::internal::WireFormatLite::StringSize(
+                                        this_._internal_payment_method_id());
+      }
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void SetDefaultPaymentMethodRequest::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<SetDefaultPaymentMethodRequest*>(&to_msg);
+  auto& from = static_cast<const SetDefaultPaymentMethodRequest&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    if (!from._internal_payment_method_id().empty()) {
+      _this->_internal_set_payment_method_id(from._internal_payment_method_id());
+    } else {
+      if (_this->_impl_.payment_method_id_.IsDefault()) {
+        _this->_internal_set_payment_method_id("");
+      }
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void SetDefaultPaymentMethodRequest::CopyFrom(const SetDefaultPaymentMethodRequest& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void SetDefaultPaymentMethodRequest::InternalSwap(SetDefaultPaymentMethodRequest* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  auto* arena = GetArena();
+  ABSL_DCHECK_EQ(arena, other->GetArena());
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  ::_pbi::ArenaStringPtr::InternalSwap(&_impl_.payment_method_id_, &other->_impl_.payment_method_id_, arena);
+}
+
+::google::protobuf::Metadata SetDefaultPaymentMethodRequest::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+SetDefaultPaymentMethodResponse::SetDefaultPaymentMethodResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, SetDefaultPaymentMethodResponse_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(arena_constructor:gridx.billing.v1.SetDefaultPaymentMethodResponse)
+}
+SetDefaultPaymentMethodResponse::SetDefaultPaymentMethodResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const SetDefaultPaymentMethodResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, SetDefaultPaymentMethodResponse_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SetDefaultPaymentMethodResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.billing.v1.SetDefaultPaymentMethodResponse)
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull SetDefaultPaymentMethodResponse_class_data_ =
+        SetDefaultPaymentMethodResponse::InternalGenerateClassData_(SetDefaultPaymentMethodResponse_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+SetDefaultPaymentMethodResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&SetDefaultPaymentMethodResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(SetDefaultPaymentMethodResponse_class_data_.tc_table);
+  return SetDefaultPaymentMethodResponse_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+SetDefaultPaymentMethodResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&SetDefaultPaymentMethodResponse_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&SetDefaultPaymentMethodResponse_globals_));
+  return SetDefaultPaymentMethodResponse_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const SetDefaultPaymentMethodResponse::ParseTableT_
+    SetDefaultPaymentMethodResponse::_table_ =
+        SetDefaultPaymentMethodResponse::InternalGenerateParseTable_(SetDefaultPaymentMethodResponse_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+
+
+
+
+
+
+
+::google::protobuf::Metadata SetDefaultPaymentMethodResponse::GetMetadata() const {
+  return ::google::protobuf::internal::ZeroFieldsBase::GetMetadataImpl(GetClassData()->full());
 }
 // @@protoc_insertion_point(namespace_scope)
 }  // namespace v1

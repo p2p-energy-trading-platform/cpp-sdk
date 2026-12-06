@@ -111,6 +111,22 @@ extern const ::google::protobuf::internal::ClassDataFull ConfirmDepositResponse_
 #else
 extern const ConfirmDepositResponseGlobalsTypeInternal ConfirmDepositResponse_globals_;
 #endif  // PROTOBUF_MESSAGE_GLOBALS
+class CreateCardSetupSessionRequest;
+struct CreateCardSetupSessionRequestGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern CreateCardSetupSessionRequestGlobalsTypeInternal CreateCardSetupSessionRequest_globals_;
+extern const ::google::protobuf::internal::ClassDataFull CreateCardSetupSessionRequest_class_data_;
+#else
+extern const CreateCardSetupSessionRequestGlobalsTypeInternal CreateCardSetupSessionRequest_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+class CreateCardSetupSessionResponse;
+struct CreateCardSetupSessionResponseGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern CreateCardSetupSessionResponseGlobalsTypeInternal CreateCardSetupSessionResponse_globals_;
+extern const ::google::protobuf::internal::ClassDataFull CreateCardSetupSessionResponse_class_data_;
+#else
+extern const CreateCardSetupSessionResponseGlobalsTypeInternal CreateCardSetupSessionResponse_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
 class CreateDepositIntentRequest;
 struct CreateDepositIntentRequestGlobalsTypeInternal;
 #ifndef PROTOBUF_MESSAGE_GLOBALS
@@ -167,6 +183,22 @@ extern const ::google::protobuf::internal::ClassDataFull GetWalletResponse_class
 #else
 extern const GetWalletResponseGlobalsTypeInternal GetWalletResponse_globals_;
 #endif  // PROTOBUF_MESSAGE_GLOBALS
+class ListPaymentMethodsRequest;
+struct ListPaymentMethodsRequestGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern ListPaymentMethodsRequestGlobalsTypeInternal ListPaymentMethodsRequest_globals_;
+extern const ::google::protobuf::internal::ClassDataFull ListPaymentMethodsRequest_class_data_;
+#else
+extern const ListPaymentMethodsRequestGlobalsTypeInternal ListPaymentMethodsRequest_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+class ListPaymentMethodsResponse;
+struct ListPaymentMethodsResponseGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern ListPaymentMethodsResponseGlobalsTypeInternal ListPaymentMethodsResponse_globals_;
+extern const ::google::protobuf::internal::ClassDataFull ListPaymentMethodsResponse_class_data_;
+#else
+extern const ListPaymentMethodsResponseGlobalsTypeInternal ListPaymentMethodsResponse_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
 class ListTransactionsRequest;
 struct ListTransactionsRequestGlobalsTypeInternal;
 #ifndef PROTOBUF_MESSAGE_GLOBALS
@@ -199,6 +231,30 @@ extern const ::google::protobuf::internal::ClassDataFull ListWithdrawalsResponse
 #else
 extern const ListWithdrawalsResponseGlobalsTypeInternal ListWithdrawalsResponse_globals_;
 #endif  // PROTOBUF_MESSAGE_GLOBALS
+class PaymentMethod;
+struct PaymentMethodGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern PaymentMethodGlobalsTypeInternal PaymentMethod_globals_;
+extern const ::google::protobuf::internal::ClassDataFull PaymentMethod_class_data_;
+#else
+extern const PaymentMethodGlobalsTypeInternal PaymentMethod_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+class RemovePaymentMethodRequest;
+struct RemovePaymentMethodRequestGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern RemovePaymentMethodRequestGlobalsTypeInternal RemovePaymentMethodRequest_globals_;
+extern const ::google::protobuf::internal::ClassDataFull RemovePaymentMethodRequest_class_data_;
+#else
+extern const RemovePaymentMethodRequestGlobalsTypeInternal RemovePaymentMethodRequest_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+class RemovePaymentMethodResponse;
+struct RemovePaymentMethodResponseGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern RemovePaymentMethodResponseGlobalsTypeInternal RemovePaymentMethodResponse_globals_;
+extern const ::google::protobuf::internal::ClassDataFull RemovePaymentMethodResponse_class_data_;
+#else
+extern const RemovePaymentMethodResponseGlobalsTypeInternal RemovePaymentMethodResponse_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
 class RequestWithdrawalRequest;
 struct RequestWithdrawalRequestGlobalsTypeInternal;
 #ifndef PROTOBUF_MESSAGE_GLOBALS
@@ -214,6 +270,22 @@ extern RequestWithdrawalResponseGlobalsTypeInternal RequestWithdrawalResponse_gl
 extern const ::google::protobuf::internal::ClassDataFull RequestWithdrawalResponse_class_data_;
 #else
 extern const RequestWithdrawalResponseGlobalsTypeInternal RequestWithdrawalResponse_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+class SetDefaultPaymentMethodRequest;
+struct SetDefaultPaymentMethodRequestGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern SetDefaultPaymentMethodRequestGlobalsTypeInternal SetDefaultPaymentMethodRequest_globals_;
+extern const ::google::protobuf::internal::ClassDataFull SetDefaultPaymentMethodRequest_class_data_;
+#else
+extern const SetDefaultPaymentMethodRequestGlobalsTypeInternal SetDefaultPaymentMethodRequest_globals_;
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+class SetDefaultPaymentMethodResponse;
+struct SetDefaultPaymentMethodResponseGlobalsTypeInternal;
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+extern SetDefaultPaymentMethodResponseGlobalsTypeInternal SetDefaultPaymentMethodResponse_globals_;
+extern const ::google::protobuf::internal::ClassDataFull SetDefaultPaymentMethodResponse_class_data_;
+#else
+extern const SetDefaultPaymentMethodResponseGlobalsTypeInternal SetDefaultPaymentMethodResponse_globals_;
 #endif  // PROTOBUF_MESSAGE_GLOBALS
 class TransactionItem;
 struct TransactionItemGlobalsTypeInternal;
@@ -441,6 +513,350 @@ using ::google::protobuf::internal::generated_enum::AbslUnparseFlag;
 // ===================================================================
 
 
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SetDefaultPaymentMethodResponse final : public ::google::protobuf::internal::ZeroFieldsBase
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.SetDefaultPaymentMethodResponse) */ {
+ public:
+  inline SetDefaultPaymentMethodResponse() : SetDefaultPaymentMethodResponse(nullptr) {}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(SetDefaultPaymentMethodResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(SetDefaultPaymentMethodResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr SetDefaultPaymentMethodResponse(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline SetDefaultPaymentMethodResponse(const SetDefaultPaymentMethodResponse& from) : SetDefaultPaymentMethodResponse(nullptr, from) {}
+  inline SetDefaultPaymentMethodResponse(SetDefaultPaymentMethodResponse&& from) noexcept : SetDefaultPaymentMethodResponse(nullptr, ::std::move(from)) {}
+  inline SetDefaultPaymentMethodResponse& operator=(const SetDefaultPaymentMethodResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline SetDefaultPaymentMethodResponse& operator=(SetDefaultPaymentMethodResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const SetDefaultPaymentMethodResponse& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<SetDefaultPaymentMethodResponse>(&SetDefaultPaymentMethodResponse_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 29;
+  friend void swap(SetDefaultPaymentMethodResponse& a, SetDefaultPaymentMethodResponse& b) { a.Swap(&b); }
+  inline void Swap(SetDefaultPaymentMethodResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(SetDefaultPaymentMethodResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] SetDefaultPaymentMethodResponse* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::internal::ZeroFieldsBase::DefaultConstruct<SetDefaultPaymentMethodResponse>(arena);
+  }
+  using ::google::protobuf::internal::ZeroFieldsBase::CopyFrom;
+  inline void CopyFrom(const SetDefaultPaymentMethodResponse& from) { ::google::protobuf::internal::ZeroFieldsBase::CopyImpl(*this, from); }
+  using ::google::protobuf::internal::ZeroFieldsBase::MergeFrom;
+  void MergeFrom(const SetDefaultPaymentMethodResponse& from) { ::google::protobuf::internal::ZeroFieldsBase::MergeImpl(*this, from); }
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.SetDefaultPaymentMethodResponse"; }
+
+  explicit SetDefaultPaymentMethodResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  SetDefaultPaymentMethodResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const SetDefaultPaymentMethodResponse& from);
+  SetDefaultPaymentMethodResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, SetDefaultPaymentMethodResponse&& from) noexcept
+      : SetDefaultPaymentMethodResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.SetDefaultPaymentMethodResponse)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 0,
+                          0, 0,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SetDefaultPaymentMethodRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.SetDefaultPaymentMethodRequest) */ {
+ public:
+  inline SetDefaultPaymentMethodRequest() : SetDefaultPaymentMethodRequest(nullptr) {}
+  ~SetDefaultPaymentMethodRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(SetDefaultPaymentMethodRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(SetDefaultPaymentMethodRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr SetDefaultPaymentMethodRequest(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline SetDefaultPaymentMethodRequest(const SetDefaultPaymentMethodRequest& from) : SetDefaultPaymentMethodRequest(nullptr, from) {}
+  inline SetDefaultPaymentMethodRequest(SetDefaultPaymentMethodRequest&& from) noexcept : SetDefaultPaymentMethodRequest(nullptr, ::std::move(from)) {}
+  inline SetDefaultPaymentMethodRequest& operator=(const SetDefaultPaymentMethodRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline SetDefaultPaymentMethodRequest& operator=(SetDefaultPaymentMethodRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const SetDefaultPaymentMethodRequest& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<SetDefaultPaymentMethodRequest>(&SetDefaultPaymentMethodRequest_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 28;
+  friend void swap(SetDefaultPaymentMethodRequest& a, SetDefaultPaymentMethodRequest& b) { a.Swap(&b); }
+  inline void Swap(SetDefaultPaymentMethodRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(SetDefaultPaymentMethodRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] SetDefaultPaymentMethodRequest* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<SetDefaultPaymentMethodRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const SetDefaultPaymentMethodRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const SetDefaultPaymentMethodRequest& from) { SetDefaultPaymentMethodRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(SetDefaultPaymentMethodRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.SetDefaultPaymentMethodRequest"; }
+
+  explicit SetDefaultPaymentMethodRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  SetDefaultPaymentMethodRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const SetDefaultPaymentMethodRequest& from);
+  SetDefaultPaymentMethodRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, SetDefaultPaymentMethodRequest&& from) noexcept
+      : SetDefaultPaymentMethodRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kPaymentMethodIdFieldNumber = 1,
+  };
+  // string payment_method_id = 1 [json_name = "paymentMethodId"];
+  void clear_payment_method_id() ;
+  [[nodiscard]] const ::std::string& payment_method_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_payment_method_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_payment_method_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_payment_method_id();
+  void set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_payment_method_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_payment_method_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_payment_method_id();
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.SetDefaultPaymentMethodRequest)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 1,
+                          0, 73,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const SetDefaultPaymentMethodRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr payment_method_id_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
 // -------------------------------------------------------------------
 
 class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED RequestWithdrawalRequest final : public ::google::protobuf::Message
@@ -671,6 +1087,626 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED RequestWithdrawalRequest final : pu
     ::google::protobuf::internal::ArenaStringPtr idempotency_key_;
     ::google::protobuf::internal::ArenaStringPtr destination_json_;
     ::int64_t amount_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED RemovePaymentMethodResponse final : public ::google::protobuf::internal::ZeroFieldsBase
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.RemovePaymentMethodResponse) */ {
+ public:
+  inline RemovePaymentMethodResponse() : RemovePaymentMethodResponse(nullptr) {}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(RemovePaymentMethodResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(RemovePaymentMethodResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr RemovePaymentMethodResponse(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline RemovePaymentMethodResponse(const RemovePaymentMethodResponse& from) : RemovePaymentMethodResponse(nullptr, from) {}
+  inline RemovePaymentMethodResponse(RemovePaymentMethodResponse&& from) noexcept : RemovePaymentMethodResponse(nullptr, ::std::move(from)) {}
+  inline RemovePaymentMethodResponse& operator=(const RemovePaymentMethodResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline RemovePaymentMethodResponse& operator=(RemovePaymentMethodResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const RemovePaymentMethodResponse& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<RemovePaymentMethodResponse>(&RemovePaymentMethodResponse_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 27;
+  friend void swap(RemovePaymentMethodResponse& a, RemovePaymentMethodResponse& b) { a.Swap(&b); }
+  inline void Swap(RemovePaymentMethodResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(RemovePaymentMethodResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] RemovePaymentMethodResponse* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::internal::ZeroFieldsBase::DefaultConstruct<RemovePaymentMethodResponse>(arena);
+  }
+  using ::google::protobuf::internal::ZeroFieldsBase::CopyFrom;
+  inline void CopyFrom(const RemovePaymentMethodResponse& from) { ::google::protobuf::internal::ZeroFieldsBase::CopyImpl(*this, from); }
+  using ::google::protobuf::internal::ZeroFieldsBase::MergeFrom;
+  void MergeFrom(const RemovePaymentMethodResponse& from) { ::google::protobuf::internal::ZeroFieldsBase::MergeImpl(*this, from); }
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.RemovePaymentMethodResponse"; }
+
+  explicit RemovePaymentMethodResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  RemovePaymentMethodResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const RemovePaymentMethodResponse& from);
+  RemovePaymentMethodResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, RemovePaymentMethodResponse&& from) noexcept
+      : RemovePaymentMethodResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.RemovePaymentMethodResponse)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 0,
+                          0, 0,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED RemovePaymentMethodRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.RemovePaymentMethodRequest) */ {
+ public:
+  inline RemovePaymentMethodRequest() : RemovePaymentMethodRequest(nullptr) {}
+  ~RemovePaymentMethodRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(RemovePaymentMethodRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(RemovePaymentMethodRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr RemovePaymentMethodRequest(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline RemovePaymentMethodRequest(const RemovePaymentMethodRequest& from) : RemovePaymentMethodRequest(nullptr, from) {}
+  inline RemovePaymentMethodRequest(RemovePaymentMethodRequest&& from) noexcept : RemovePaymentMethodRequest(nullptr, ::std::move(from)) {}
+  inline RemovePaymentMethodRequest& operator=(const RemovePaymentMethodRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline RemovePaymentMethodRequest& operator=(RemovePaymentMethodRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const RemovePaymentMethodRequest& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<RemovePaymentMethodRequest>(&RemovePaymentMethodRequest_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 26;
+  friend void swap(RemovePaymentMethodRequest& a, RemovePaymentMethodRequest& b) { a.Swap(&b); }
+  inline void Swap(RemovePaymentMethodRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(RemovePaymentMethodRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] RemovePaymentMethodRequest* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<RemovePaymentMethodRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const RemovePaymentMethodRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const RemovePaymentMethodRequest& from) { RemovePaymentMethodRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(RemovePaymentMethodRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.RemovePaymentMethodRequest"; }
+
+  explicit RemovePaymentMethodRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  RemovePaymentMethodRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const RemovePaymentMethodRequest& from);
+  RemovePaymentMethodRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, RemovePaymentMethodRequest&& from) noexcept
+      : RemovePaymentMethodRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kPaymentMethodIdFieldNumber = 1,
+  };
+  // string payment_method_id = 1 [json_name = "paymentMethodId"];
+  void clear_payment_method_id() ;
+  [[nodiscard]] const ::std::string& payment_method_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_payment_method_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_payment_method_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_payment_method_id();
+  void set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_payment_method_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_payment_method_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_payment_method_id();
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.RemovePaymentMethodRequest)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 1,
+                          0, 69,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const RemovePaymentMethodRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr payment_method_id_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED PaymentMethod final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.PaymentMethod) */ {
+ public:
+  inline PaymentMethod() : PaymentMethod(nullptr) {}
+  ~PaymentMethod() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(PaymentMethod* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(PaymentMethod));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr PaymentMethod(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline PaymentMethod(const PaymentMethod& from) : PaymentMethod(nullptr, from) {}
+  inline PaymentMethod(PaymentMethod&& from) noexcept : PaymentMethod(nullptr, ::std::move(from)) {}
+  inline PaymentMethod& operator=(const PaymentMethod& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline PaymentMethod& operator=(PaymentMethod&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const PaymentMethod& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<PaymentMethod>(&PaymentMethod_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 21;
+  friend void swap(PaymentMethod& a, PaymentMethod& b) { a.Swap(&b); }
+  inline void Swap(PaymentMethod* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(PaymentMethod* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] PaymentMethod* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<PaymentMethod>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const PaymentMethod& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const PaymentMethod& from) { PaymentMethod::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(PaymentMethod* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.PaymentMethod"; }
+
+  explicit PaymentMethod(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  PaymentMethod(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const PaymentMethod& from);
+  PaymentMethod(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, PaymentMethod&& from) noexcept
+      : PaymentMethod(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kPaymentMethodIdFieldNumber = 1,
+    kBrandFieldNumber = 2,
+    kLast4FieldNumber = 3,
+    kExpMonthFieldNumber = 4,
+    kExpYearFieldNumber = 5,
+    kIsDefaultFieldNumber = 6,
+  };
+  // string payment_method_id = 1 [json_name = "paymentMethodId"];
+  void clear_payment_method_id() ;
+  [[nodiscard]] const ::std::string& payment_method_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_payment_method_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_payment_method_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_payment_method_id();
+  void set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_payment_method_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_payment_method_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_payment_method_id();
+
+  public:
+  // string brand = 2 [json_name = "brand"];
+  void clear_brand() ;
+  [[nodiscard]] const ::std::string& brand() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_brand(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_brand();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_brand();
+  void set_allocated_brand(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_brand() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_brand(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_brand();
+
+  public:
+  // string last4 = 3 [json_name = "last4"];
+  void clear_last4() ;
+  [[nodiscard]] const ::std::string& last4() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_last4(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_last4();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_last4();
+  void set_allocated_last4(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_last4() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_last4(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_last4();
+
+  public:
+  // int32 exp_month = 4 [json_name = "expMonth"];
+  void clear_exp_month() ;
+  [[nodiscard]] ::int32_t exp_month() const;
+  void set_exp_month(::int32_t value);
+
+  private:
+  ::int32_t _internal_exp_month() const;
+  void _internal_set_exp_month(::int32_t value);
+
+  public:
+  // int32 exp_year = 5 [json_name = "expYear"];
+  void clear_exp_year() ;
+  [[nodiscard]] ::int32_t exp_year() const;
+  void set_exp_year(::int32_t value);
+
+  private:
+  ::int32_t _internal_exp_year() const;
+  void _internal_set_exp_year(::int32_t value);
+
+  public:
+  // bool is_default = 6 [json_name = "isDefault"];
+  void clear_is_default() ;
+  [[nodiscard]] bool is_default() const;
+  void set_is_default(bool value);
+
+  private:
+  bool _internal_is_default() const;
+  void _internal_set_is_default(bool value);
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.PaymentMethod)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<3, 6,
+                          0, 66,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const PaymentMethod& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr payment_method_id_;
+    ::google::protobuf::internal::ArenaStringPtr brand_;
+    ::google::protobuf::internal::ArenaStringPtr last4_;
+    ::int32_t exp_month_;
+    ::int32_t exp_year_;
+    bool is_default_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
@@ -1127,6 +2163,144 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListTransactionsRequest final : pub
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListPaymentMethodsRequest final : public ::google::protobuf::internal::ZeroFieldsBase
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.ListPaymentMethodsRequest) */ {
+ public:
+  inline ListPaymentMethodsRequest() : ListPaymentMethodsRequest(nullptr) {}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(ListPaymentMethodsRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(ListPaymentMethodsRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr ListPaymentMethodsRequest(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline ListPaymentMethodsRequest(const ListPaymentMethodsRequest& from) : ListPaymentMethodsRequest(nullptr, from) {}
+  inline ListPaymentMethodsRequest(ListPaymentMethodsRequest&& from) noexcept : ListPaymentMethodsRequest(nullptr, ::std::move(from)) {}
+  inline ListPaymentMethodsRequest& operator=(const ListPaymentMethodsRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline ListPaymentMethodsRequest& operator=(ListPaymentMethodsRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const ListPaymentMethodsRequest& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<ListPaymentMethodsRequest>(&ListPaymentMethodsRequest_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 22;
+  friend void swap(ListPaymentMethodsRequest& a, ListPaymentMethodsRequest& b) { a.Swap(&b); }
+  inline void Swap(ListPaymentMethodsRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(ListPaymentMethodsRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] ListPaymentMethodsRequest* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::internal::ZeroFieldsBase::DefaultConstruct<ListPaymentMethodsRequest>(arena);
+  }
+  using ::google::protobuf::internal::ZeroFieldsBase::CopyFrom;
+  inline void CopyFrom(const ListPaymentMethodsRequest& from) { ::google::protobuf::internal::ZeroFieldsBase::CopyImpl(*this, from); }
+  using ::google::protobuf::internal::ZeroFieldsBase::MergeFrom;
+  void MergeFrom(const ListPaymentMethodsRequest& from) { ::google::protobuf::internal::ZeroFieldsBase::MergeImpl(*this, from); }
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.ListPaymentMethodsRequest"; }
+
+  explicit ListPaymentMethodsRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  ListPaymentMethodsRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const ListPaymentMethodsRequest& from);
+  ListPaymentMethodsRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, ListPaymentMethodsRequest&& from) noexcept
+      : ListPaymentMethodsRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.ListPaymentMethodsRequest)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 0,
+                          0, 0,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
   friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
 };
 // -------------------------------------------------------------------
@@ -1626,6 +2800,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED CreateDepositIntentRequest final : 
     kIdempotencyKeyFieldNumber = 1,
     kSuccessUrlFieldNumber = 3,
     kCancelUrlFieldNumber = 4,
+    kPaymentMethodIdFieldNumber = 5,
     kAmountFieldNumber = 2,
   };
   // string idempotency_key = 1 [json_name = "idempotencyKey"];
@@ -1673,6 +2848,21 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED CreateDepositIntentRequest final : 
   ::std::string* PROTOBUF_NONNULL _internal_mutable_cancel_url();
 
   public:
+  // string payment_method_id = 5 [json_name = "paymentMethodId"];
+  void clear_payment_method_id() ;
+  [[nodiscard]] const ::std::string& payment_method_id() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_payment_method_id(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_payment_method_id();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_payment_method_id();
+  void set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_payment_method_id() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_payment_method_id(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_payment_method_id();
+
+  public:
   // int64 amount = 2 [json_name = "amount"];
   void clear_amount() ;
   [[nodiscard]] ::int64_t amount() const;
@@ -1687,8 +2877,8 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED CreateDepositIntentRequest final : 
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<2, 4,
-                          0, 88,
+      ::google::protobuf::internal::TcParseTable<3, 5,
+                          0, 105,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -1719,7 +2909,437 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED CreateDepositIntentRequest final : 
     ::google::protobuf::internal::ArenaStringPtr idempotency_key_;
     ::google::protobuf::internal::ArenaStringPtr success_url_;
     ::google::protobuf::internal::ArenaStringPtr cancel_url_;
+    ::google::protobuf::internal::ArenaStringPtr payment_method_id_;
     ::int64_t amount_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED CreateCardSetupSessionResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.CreateCardSetupSessionResponse) */ {
+ public:
+  inline CreateCardSetupSessionResponse() : CreateCardSetupSessionResponse(nullptr) {}
+  ~CreateCardSetupSessionResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(CreateCardSetupSessionResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(CreateCardSetupSessionResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr CreateCardSetupSessionResponse(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline CreateCardSetupSessionResponse(const CreateCardSetupSessionResponse& from) : CreateCardSetupSessionResponse(nullptr, from) {}
+  inline CreateCardSetupSessionResponse(CreateCardSetupSessionResponse&& from) noexcept : CreateCardSetupSessionResponse(nullptr, ::std::move(from)) {}
+  inline CreateCardSetupSessionResponse& operator=(const CreateCardSetupSessionResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline CreateCardSetupSessionResponse& operator=(CreateCardSetupSessionResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const CreateCardSetupSessionResponse& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<CreateCardSetupSessionResponse>(&CreateCardSetupSessionResponse_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 25;
+  friend void swap(CreateCardSetupSessionResponse& a, CreateCardSetupSessionResponse& b) { a.Swap(&b); }
+  inline void Swap(CreateCardSetupSessionResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(CreateCardSetupSessionResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] CreateCardSetupSessionResponse* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<CreateCardSetupSessionResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const CreateCardSetupSessionResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const CreateCardSetupSessionResponse& from) { CreateCardSetupSessionResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(CreateCardSetupSessionResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.CreateCardSetupSessionResponse"; }
+
+  explicit CreateCardSetupSessionResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  CreateCardSetupSessionResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const CreateCardSetupSessionResponse& from);
+  CreateCardSetupSessionResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, CreateCardSetupSessionResponse&& from) noexcept
+      : CreateCardSetupSessionResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kCheckoutUrlFieldNumber = 1,
+  };
+  // string checkout_url = 1 [json_name = "checkoutUrl"];
+  void clear_checkout_url() ;
+  [[nodiscard]] const ::std::string& checkout_url() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_checkout_url(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_checkout_url();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_checkout_url();
+  void set_allocated_checkout_url(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_checkout_url() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_checkout_url(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_checkout_url();
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.CreateCardSetupSessionResponse)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 1,
+                          0, 68,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const CreateCardSetupSessionResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr checkout_url_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED CreateCardSetupSessionRequest final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.CreateCardSetupSessionRequest) */ {
+ public:
+  inline CreateCardSetupSessionRequest() : CreateCardSetupSessionRequest(nullptr) {}
+  ~CreateCardSetupSessionRequest() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(CreateCardSetupSessionRequest* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(CreateCardSetupSessionRequest));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr CreateCardSetupSessionRequest(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline CreateCardSetupSessionRequest(const CreateCardSetupSessionRequest& from) : CreateCardSetupSessionRequest(nullptr, from) {}
+  inline CreateCardSetupSessionRequest(CreateCardSetupSessionRequest&& from) noexcept : CreateCardSetupSessionRequest(nullptr, ::std::move(from)) {}
+  inline CreateCardSetupSessionRequest& operator=(const CreateCardSetupSessionRequest& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline CreateCardSetupSessionRequest& operator=(CreateCardSetupSessionRequest&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const CreateCardSetupSessionRequest& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<CreateCardSetupSessionRequest>(&CreateCardSetupSessionRequest_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 24;
+  friend void swap(CreateCardSetupSessionRequest& a, CreateCardSetupSessionRequest& b) { a.Swap(&b); }
+  inline void Swap(CreateCardSetupSessionRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(CreateCardSetupSessionRequest* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] CreateCardSetupSessionRequest* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<CreateCardSetupSessionRequest>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const CreateCardSetupSessionRequest& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const CreateCardSetupSessionRequest& from) { CreateCardSetupSessionRequest::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(CreateCardSetupSessionRequest* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.CreateCardSetupSessionRequest"; }
+
+  explicit CreateCardSetupSessionRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  CreateCardSetupSessionRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const CreateCardSetupSessionRequest& from);
+  CreateCardSetupSessionRequest(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, CreateCardSetupSessionRequest&& from) noexcept
+      : CreateCardSetupSessionRequest(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kSuccessUrlFieldNumber = 1,
+    kCancelUrlFieldNumber = 2,
+  };
+  // string success_url = 1 [json_name = "successUrl"];
+  void clear_success_url() ;
+  [[nodiscard]] const ::std::string& success_url() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_success_url(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_success_url();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_success_url();
+  void set_allocated_success_url(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_success_url() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_success_url(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_success_url();
+
+  public:
+  // string cancel_url = 2 [json_name = "cancelUrl"];
+  void clear_cancel_url() ;
+  [[nodiscard]] const ::std::string& cancel_url() const;
+  template <typename Arg_ = const ::std::string&, typename... Args_>
+  void set_cancel_url(Arg_&& arg, Args_... args);
+  ::std::string* PROTOBUF_NONNULL mutable_cancel_url();
+  [[nodiscard]] ::std::string* PROTOBUF_NULLABLE release_cancel_url();
+  void set_allocated_cancel_url(::std::string* PROTOBUF_NULLABLE value);
+
+  private:
+  const ::std::string& _internal_cancel_url() const;
+  PROTOBUF_ALWAYS_INLINE void _internal_set_cancel_url(const ::std::string& value);
+  ::std::string* PROTOBUF_NONNULL _internal_mutable_cancel_url();
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.CreateCardSetupSessionRequest)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<1, 2,
+                          0, 76,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const CreateCardSetupSessionRequest& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::internal::ArenaStringPtr success_url_;
+    ::google::protobuf::internal::ArenaStringPtr cancel_url_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
@@ -3083,6 +4703,218 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TransactionItem final : public ::go
     ::int64_t amount_;
     ::int64_t balance_after_;
     int status_;
+    PROTOBUF_TSAN_DECLARE_MEMBER
+  };
+  union { Impl_ _impl_; };
+  friend struct ::TableStruct_gridx_2fbilling_2fv1_2fwallet_2eproto;
+};
+// -------------------------------------------------------------------
+
+class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED ListPaymentMethodsResponse final : public ::google::protobuf::Message
+/* @@protoc_insertion_point(class_definition:gridx.billing.v1.ListPaymentMethodsResponse) */ {
+ public:
+  inline ListPaymentMethodsResponse() : ListPaymentMethodsResponse(nullptr) {}
+  ~ListPaymentMethodsResponse() PROTOBUF_FINAL;
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+  void operator delete(ListPaymentMethodsResponse* PROTOBUF_NONNULL msg, ::std::destroying_delete_t) {
+    SharedDtor(*msg);
+    ::google::protobuf::internal::SizedDelete(msg, sizeof(ListPaymentMethodsResponse));
+  }
+#endif
+
+  template <typename = void>
+  explicit constexpr ListPaymentMethodsResponse(::google::protobuf::internal::ConstantInitialized,
+                           const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+                               class_data);
+
+  inline ListPaymentMethodsResponse(const ListPaymentMethodsResponse& from) : ListPaymentMethodsResponse(nullptr, from) {}
+  inline ListPaymentMethodsResponse(ListPaymentMethodsResponse&& from) noexcept : ListPaymentMethodsResponse(nullptr, ::std::move(from)) {}
+  inline ListPaymentMethodsResponse& operator=(const ListPaymentMethodsResponse& from) {
+    CopyFrom(from);
+    return *this;
+  }
+  inline ListPaymentMethodsResponse& operator=(ListPaymentMethodsResponse&& from) noexcept {
+    if (this == &from) return *this;
+    if (::google::protobuf::internal::CanMoveWithInternalSwap(GetArena(), from.GetArena())) {
+      InternalSwap(&from);
+    } else {
+      CopyFrom(from);
+    }
+    return *this;
+  }
+
+  [[nodiscard]] inline const ::google::protobuf::UnknownFieldSet& unknown_fields() const
+      ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance);
+  }
+  [[nodiscard]] inline ::google::protobuf::UnknownFieldSet* PROTOBUF_NONNULL
+  mutable_unknown_fields() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+    return _internal_metadata_.mutable_unknown_fields<::google::protobuf::UnknownFieldSet>();
+  }
+
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL descriptor() {
+    return GetDescriptor();
+  }
+  [[nodiscard]] static const ::google::protobuf::Descriptor* PROTOBUF_NONNULL
+  GetDescriptor() {
+    return default_instance().GetMetadata().descriptor;
+  }
+  [[nodiscard]] static const ::google::protobuf::Reflection* PROTOBUF_NONNULL GetReflection() {
+    return default_instance().GetMetadata().reflection;
+  }
+  [[nodiscard]] static const ListPaymentMethodsResponse& default_instance() {
+    return *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<ListPaymentMethodsResponse>(&ListPaymentMethodsResponse_globals_);
+  }
+  static constexpr int kIndexInFileMessages = 23;
+  friend void swap(ListPaymentMethodsResponse& a, ListPaymentMethodsResponse& b) { a.Swap(&b); }
+  inline void Swap(ListPaymentMethodsResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    if (::google::protobuf::internal::CanUseInternalSwap(GetArena(), other->GetArena())) {
+      InternalSwap(other);
+    } else {
+      ::google::protobuf::internal::GenericSwap(this, other);
+    }
+  }
+  void UnsafeArenaSwap(ListPaymentMethodsResponse* PROTOBUF_NONNULL other) {
+    if (other == this) return;
+    ABSL_DCHECK(GetArena() == other->GetArena());
+    InternalSwap(other);
+  }
+
+  // implements Message ----------------------------------------------
+
+  [[nodiscard]] ListPaymentMethodsResponse* PROTOBUF_NONNULL
+  New(::google::protobuf::Arena* PROTOBUF_NULLABLE arena = nullptr) const {
+    return ::google::protobuf::Message::DefaultConstruct<ListPaymentMethodsResponse>(arena);
+  }
+  using ::google::protobuf::Message::CopyFrom;
+  void CopyFrom(const ListPaymentMethodsResponse& from);
+  using ::google::protobuf::Message::MergeFrom;
+  void MergeFrom(const ListPaymentMethodsResponse& from) { ListPaymentMethodsResponse::MergeImpl(*this, from); }
+
+  private:
+  static void MergeImpl(::google::protobuf::MessageLite& to_msg,
+                        const ::google::protobuf::MessageLite& from_msg);
+
+  public:
+  [[nodiscard]] bool IsInitialized() const {
+    return true;
+  }
+  ABSL_ATTRIBUTE_REINITIALIZES void Clear() PROTOBUF_FINAL;
+  #if defined(PROTOBUF_CUSTOM_VTABLE)
+  private:
+  [[nodiscard]] static ::size_t ByteSizeLong(const ::google::protobuf::MessageLite& msg);
+  [[nodiscard]] static ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      const ::google::protobuf::MessageLite& msg, ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream);
+
+  public:
+  [[nodiscard]] ::size_t ByteSizeLong() const { return ByteSizeLong(*this); }
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+    return _InternalSerialize(*this, target, stream);
+  }
+  #else   // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] ::size_t ByteSizeLong() const final;
+  [[nodiscard]] ::uint8_t* PROTOBUF_NONNULL _InternalSerialize(
+      ::uint8_t* PROTOBUF_NONNULL target,
+      ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const final;
+  #endif  // PROTOBUF_CUSTOM_VTABLE
+  [[nodiscard]] int GetCachedSize() const {
+    return _impl_._cached_size_.Get();
+  }
+
+  private:
+  void SharedCtor(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static void SharedDtor(MessageLite& self);
+  void InternalSwap(ListPaymentMethodsResponse* PROTOBUF_NONNULL other);
+ private:
+  template <typename T>
+  friend ::absl::string_view(::google::protobuf::internal::GetAnyMessageName)();
+  static ::absl::string_view FullMessageName() { return "gridx.billing.v1.ListPaymentMethodsResponse"; }
+
+  explicit ListPaymentMethodsResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  ListPaymentMethodsResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const ListPaymentMethodsResponse& from);
+  ListPaymentMethodsResponse(
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, ListPaymentMethodsResponse&& from) noexcept
+      : ListPaymentMethodsResponse(arena) {
+    *this = ::std::move(from);
+  }
+  const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL GetClassData() const PROTOBUF_FINAL;
+  static void* PROTOBUF_NONNULL PlacementNew_(
+      const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+      ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+  static constexpr auto InternalNewImpl_();
+
+ public:
+  static constexpr auto InternalGenerateClassData_(
+      const MessageLite& prototype,
+      const ::google::protobuf::internal::TcParseTableBase* PROTOBUF_NULLABLE tc_table = nullptr);
+
+  [[nodiscard]] ::google::protobuf::Metadata GetMetadata() const;
+  // nested types ----------------------------------------------------
+
+  // accessors -------------------------------------------------------
+  enum : int {
+    kPaymentMethodsFieldNumber = 1,
+  };
+  // repeated .gridx.billing.v1.PaymentMethod payment_methods = 1 [json_name = "paymentMethods"];
+  [[nodiscard]] int payment_methods_size()
+      const;
+  private:
+  int _internal_payment_methods_size() const;
+
+  public:
+  void clear_payment_methods() ;
+  [[nodiscard]] const ::gridx::billing::v1::PaymentMethod& payment_methods(int index) const;
+  [[nodiscard]] ::gridx::billing::v1::PaymentMethod* PROTOBUF_NONNULL mutable_payment_methods(int index);
+  ::gridx::billing::v1::PaymentMethod* PROTOBUF_NONNULL add_payment_methods();
+  [[nodiscard]] const ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>&
+  payment_methods() const;
+  [[nodiscard]] ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>* PROTOBUF_NONNULL
+  mutable_payment_methods();
+
+  private:
+  const ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>& _internal_payment_methods() const;
+  ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>* PROTOBUF_NONNULL _internal_mutable_payment_methods();
+
+  public:
+  // @@protoc_insertion_point(class_scope:gridx.billing.v1.ListPaymentMethodsResponse)
+ private:
+  class _Internal;
+  using ParseTableT_ =
+      ::google::protobuf::internal::TcParseTable<0, 1,
+                          1, 0,
+                          2>;
+  static constexpr ParseTableT_ InternalGenerateParseTable_(
+      const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
+  friend class ::google::protobuf::internal::TcParser;
+  #ifndef PROTOBUF_MESSAGE_GLOBALS
+  static const ParseTableT_ _table_;
+  #endif
+
+  friend class ::google::protobuf::MessageLite;
+  friend class ::google::protobuf::Arena;
+  friend ::google::protobuf::internal::PrivateAccess;
+  template <typename T>
+  friend class ::google::protobuf::Arena::InternalHelper;
+  using InternalArenaConstructable_ = void;
+  using DestructorSkippable_ = void;
+  struct Impl_ {
+    inline explicit constexpr Impl_(::google::protobuf::internal::InternalVisibility visibility,
+                                    ::google::protobuf::internal::ConstantInitialized) noexcept;
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena);
+    inline explicit Impl_(
+        ::google::protobuf::internal::InternalVisibility visibility,
+        ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+        const ListPaymentMethodsResponse& from_msg);
+    ::google::protobuf::internal::HasBits<1> _has_bits_;
+    ::google::protobuf::internal::CachedSize _cached_size_;
+    ::google::protobuf::RepeatedPtrField< ::gridx::billing::v1::PaymentMethod > payment_methods_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
   union { Impl_ _impl_; };
@@ -6083,7 +7915,7 @@ inline void CreateDepositIntentRequest::set_allocated_idempotency_key(::std::str
 inline void CreateDepositIntentRequest::clear_amount() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.amount_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
 }
 inline ::int64_t CreateDepositIntentRequest::amount() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.CreateDepositIntentRequest.amount)
@@ -6091,7 +7923,7 @@ inline ::int64_t CreateDepositIntentRequest::amount() const {
 }
 inline void CreateDepositIntentRequest::set_amount(::int64_t value) {
   _internal_set_amount(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.CreateDepositIntentRequest.amount)
 }
 inline ::int64_t CreateDepositIntentRequest::_internal_amount() const {
@@ -6229,6 +8061,70 @@ inline void CreateDepositIntentRequest::set_allocated_cancel_url(::std::string* 
     _impl_.cancel_url_.Set("", GetArena());
   }
   // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.CreateDepositIntentRequest.cancel_url)
+}
+
+// string payment_method_id = 5 [json_name = "paymentMethodId"];
+inline void CreateDepositIntentRequest::clear_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+}
+inline const ::std::string& CreateDepositIntentRequest::payment_method_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.CreateDepositIntentRequest.payment_method_id)
+  return _internal_payment_method_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void CreateDepositIntentRequest::set_payment_method_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  _impl_.payment_method_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.CreateDepositIntentRequest.payment_method_id)
+}
+inline ::std::string* PROTOBUF_NONNULL CreateDepositIntentRequest::mutable_payment_method_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  ::std::string* _s = _internal_mutable_payment_method_id();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.CreateDepositIntentRequest.payment_method_id)
+  return _s;
+}
+inline const ::std::string& CreateDepositIntentRequest::_internal_payment_method_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.payment_method_id_.Get();
+}
+inline void CreateDepositIntentRequest::_internal_set_payment_method_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL CreateDepositIntentRequest::_internal_mutable_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.payment_method_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE CreateDepositIntentRequest::release_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.CreateDepositIntentRequest.payment_method_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000008U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  auto* released = _impl_.payment_method_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void CreateDepositIntentRequest::set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+  }
+  _impl_.payment_method_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.payment_method_id_.IsDefault()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.CreateDepositIntentRequest.payment_method_id)
 }
 
 // -------------------------------------------------------------------
@@ -8392,6 +10288,681 @@ inline void ListTransactionsResponse::set_allocated_next_page_token(::std::strin
   }
   // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.ListTransactionsResponse.next_page_token)
 }
+
+// -------------------------------------------------------------------
+
+// PaymentMethod
+
+// string payment_method_id = 1 [json_name = "paymentMethodId"];
+inline void PaymentMethod::clear_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::std::string& PaymentMethod::payment_method_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.PaymentMethod.payment_method_id)
+  return _internal_payment_method_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void PaymentMethod::set_payment_method_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  _impl_.payment_method_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.PaymentMethod.payment_method_id)
+}
+inline ::std::string* PROTOBUF_NONNULL PaymentMethod::mutable_payment_method_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  ::std::string* _s = _internal_mutable_payment_method_id();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.PaymentMethod.payment_method_id)
+  return _s;
+}
+inline const ::std::string& PaymentMethod::_internal_payment_method_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.payment_method_id_.Get();
+}
+inline void PaymentMethod::_internal_set_payment_method_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL PaymentMethod::_internal_mutable_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.payment_method_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE PaymentMethod::release_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.PaymentMethod.payment_method_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  auto* released = _impl_.payment_method_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void PaymentMethod::set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  }
+  _impl_.payment_method_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.payment_method_id_.IsDefault()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.PaymentMethod.payment_method_id)
+}
+
+// string brand = 2 [json_name = "brand"];
+inline void PaymentMethod::clear_brand() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.brand_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+}
+inline const ::std::string& PaymentMethod::brand() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.PaymentMethod.brand)
+  return _internal_brand();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void PaymentMethod::set_brand(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  _impl_.brand_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.PaymentMethod.brand)
+}
+inline ::std::string* PROTOBUF_NONNULL PaymentMethod::mutable_brand()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  ::std::string* _s = _internal_mutable_brand();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.PaymentMethod.brand)
+  return _s;
+}
+inline const ::std::string& PaymentMethod::_internal_brand() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.brand_.Get();
+}
+inline void PaymentMethod::_internal_set_brand(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.brand_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL PaymentMethod::_internal_mutable_brand() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.brand_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE PaymentMethod::release_brand() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.PaymentMethod.brand)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000002U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  auto* released = _impl_.brand_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.brand_.Set("", GetArena());
+  }
+  return released;
+}
+inline void PaymentMethod::set_allocated_brand(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  }
+  _impl_.brand_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.brand_.IsDefault()) {
+    _impl_.brand_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.PaymentMethod.brand)
+}
+
+// string last4 = 3 [json_name = "last4"];
+inline void PaymentMethod::clear_last4() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.last4_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+}
+inline const ::std::string& PaymentMethod::last4() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.PaymentMethod.last4)
+  return _internal_last4();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void PaymentMethod::set_last4(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  _impl_.last4_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.PaymentMethod.last4)
+}
+inline ::std::string* PROTOBUF_NONNULL PaymentMethod::mutable_last4()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  ::std::string* _s = _internal_mutable_last4();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.PaymentMethod.last4)
+  return _s;
+}
+inline const ::std::string& PaymentMethod::_internal_last4() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.last4_.Get();
+}
+inline void PaymentMethod::_internal_set_last4(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.last4_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL PaymentMethod::_internal_mutable_last4() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.last4_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE PaymentMethod::release_last4() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.PaymentMethod.last4)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000004U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  auto* released = _impl_.last4_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.last4_.Set("", GetArena());
+  }
+  return released;
+}
+inline void PaymentMethod::set_allocated_last4(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000004U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000004U);
+  }
+  _impl_.last4_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.last4_.IsDefault()) {
+    _impl_.last4_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.PaymentMethod.last4)
+}
+
+// int32 exp_month = 4 [json_name = "expMonth"];
+inline void PaymentMethod::clear_exp_month() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.exp_month_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000008U);
+}
+inline ::int32_t PaymentMethod::exp_month() const {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.PaymentMethod.exp_month)
+  return _internal_exp_month();
+}
+inline void PaymentMethod::set_exp_month(::int32_t value) {
+  _internal_set_exp_month(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000008U);
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.PaymentMethod.exp_month)
+}
+inline ::int32_t PaymentMethod::_internal_exp_month() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.exp_month_;
+}
+inline void PaymentMethod::_internal_set_exp_month(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.exp_month_ = value;
+}
+
+// int32 exp_year = 5 [json_name = "expYear"];
+inline void PaymentMethod::clear_exp_year() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.exp_year_ = 0;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000010U);
+}
+inline ::int32_t PaymentMethod::exp_year() const {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.PaymentMethod.exp_year)
+  return _internal_exp_year();
+}
+inline void PaymentMethod::set_exp_year(::int32_t value) {
+  _internal_set_exp_year(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000010U);
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.PaymentMethod.exp_year)
+}
+inline ::int32_t PaymentMethod::_internal_exp_year() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.exp_year_;
+}
+inline void PaymentMethod::_internal_set_exp_year(::int32_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.exp_year_ = value;
+}
+
+// bool is_default = 6 [json_name = "isDefault"];
+inline void PaymentMethod::clear_is_default() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.is_default_ = false;
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+}
+inline bool PaymentMethod::is_default() const {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.PaymentMethod.is_default)
+  return _internal_is_default();
+}
+inline void PaymentMethod::set_is_default(bool value) {
+  _internal_set_is_default(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.PaymentMethod.is_default)
+}
+inline bool PaymentMethod::_internal_is_default() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.is_default_;
+}
+inline void PaymentMethod::_internal_set_is_default(bool value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.is_default_ = value;
+}
+
+// -------------------------------------------------------------------
+
+// ListPaymentMethodsRequest
+
+// -------------------------------------------------------------------
+
+// ListPaymentMethodsResponse
+
+// repeated .gridx.billing.v1.PaymentMethod payment_methods = 1 [json_name = "paymentMethods"];
+inline int ListPaymentMethodsResponse::_internal_payment_methods_size() const {
+  return _internal_payment_methods().size();
+}
+inline int ListPaymentMethodsResponse::payment_methods_size() const {
+  return _internal_payment_methods_size();
+}
+inline void ListPaymentMethodsResponse::clear_payment_methods() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_methods_.Clear();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::gridx::billing::v1::PaymentMethod& ListPaymentMethodsResponse::payment_methods(int index) const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.ListPaymentMethodsResponse.payment_methods)
+  return _internal_payment_methods().Get(index);
+}
+inline ::gridx::billing::v1::PaymentMethod* PROTOBUF_NONNULL ListPaymentMethodsResponse::mutable_payment_methods(int index)
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.ListPaymentMethodsResponse.payment_methods)
+  return _internal_mutable_payment_methods()->Mutable(index);
+}
+inline ::gridx::billing::v1::PaymentMethod* PROTOBUF_NONNULL ListPaymentMethodsResponse::add_payment_methods()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::gridx::billing::v1::PaymentMethod* _add =
+      _internal_mutable_payment_methods()->InternalAddWithArena(
+          ::google::protobuf::MessageLite::internal_visibility(), GetArena());
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  // @@protoc_insertion_point(field_add:gridx.billing.v1.ListPaymentMethodsResponse.payment_methods)
+  return _add;
+}
+inline const ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>& ListPaymentMethodsResponse::payment_methods() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_list:gridx.billing.v1.ListPaymentMethodsResponse.payment_methods)
+  return _internal_payment_methods();
+}
+inline ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>* PROTOBUF_NONNULL
+ListPaymentMethodsResponse::mutable_payment_methods() ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  // @@protoc_insertion_point(field_mutable_list:gridx.billing.v1.ListPaymentMethodsResponse.payment_methods)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _internal_mutable_payment_methods();
+}
+inline const ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>&
+ListPaymentMethodsResponse::_internal_payment_methods() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.payment_methods_;
+}
+inline ::google::protobuf::RepeatedPtrField<::gridx::billing::v1::PaymentMethod>* PROTOBUF_NONNULL
+ListPaymentMethodsResponse::_internal_mutable_payment_methods() {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return &_impl_.payment_methods_;
+}
+
+// -------------------------------------------------------------------
+
+// CreateCardSetupSessionRequest
+
+// string success_url = 1 [json_name = "successUrl"];
+inline void CreateCardSetupSessionRequest::clear_success_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.success_url_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::std::string& CreateCardSetupSessionRequest::success_url() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.CreateCardSetupSessionRequest.success_url)
+  return _internal_success_url();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void CreateCardSetupSessionRequest::set_success_url(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  _impl_.success_url_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.CreateCardSetupSessionRequest.success_url)
+}
+inline ::std::string* PROTOBUF_NONNULL CreateCardSetupSessionRequest::mutable_success_url()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  ::std::string* _s = _internal_mutable_success_url();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.CreateCardSetupSessionRequest.success_url)
+  return _s;
+}
+inline const ::std::string& CreateCardSetupSessionRequest::_internal_success_url() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.success_url_.Get();
+}
+inline void CreateCardSetupSessionRequest::_internal_set_success_url(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.success_url_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL CreateCardSetupSessionRequest::_internal_mutable_success_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.success_url_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE CreateCardSetupSessionRequest::release_success_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.CreateCardSetupSessionRequest.success_url)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  auto* released = _impl_.success_url_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.success_url_.Set("", GetArena());
+  }
+  return released;
+}
+inline void CreateCardSetupSessionRequest::set_allocated_success_url(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  }
+  _impl_.success_url_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.success_url_.IsDefault()) {
+    _impl_.success_url_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.CreateCardSetupSessionRequest.success_url)
+}
+
+// string cancel_url = 2 [json_name = "cancelUrl"];
+inline void CreateCardSetupSessionRequest::clear_cancel_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.cancel_url_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+}
+inline const ::std::string& CreateCardSetupSessionRequest::cancel_url() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.CreateCardSetupSessionRequest.cancel_url)
+  return _internal_cancel_url();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void CreateCardSetupSessionRequest::set_cancel_url(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  _impl_.cancel_url_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.CreateCardSetupSessionRequest.cancel_url)
+}
+inline ::std::string* PROTOBUF_NONNULL CreateCardSetupSessionRequest::mutable_cancel_url()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  ::std::string* _s = _internal_mutable_cancel_url();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.CreateCardSetupSessionRequest.cancel_url)
+  return _s;
+}
+inline const ::std::string& CreateCardSetupSessionRequest::_internal_cancel_url() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.cancel_url_.Get();
+}
+inline void CreateCardSetupSessionRequest::_internal_set_cancel_url(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.cancel_url_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL CreateCardSetupSessionRequest::_internal_mutable_cancel_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.cancel_url_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE CreateCardSetupSessionRequest::release_cancel_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.CreateCardSetupSessionRequest.cancel_url)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000002U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  auto* released = _impl_.cancel_url_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.cancel_url_.Set("", GetArena());
+  }
+  return released;
+}
+inline void CreateCardSetupSessionRequest::set_allocated_cancel_url(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000002U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000002U);
+  }
+  _impl_.cancel_url_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.cancel_url_.IsDefault()) {
+    _impl_.cancel_url_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.CreateCardSetupSessionRequest.cancel_url)
+}
+
+// -------------------------------------------------------------------
+
+// CreateCardSetupSessionResponse
+
+// string checkout_url = 1 [json_name = "checkoutUrl"];
+inline void CreateCardSetupSessionResponse::clear_checkout_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.checkout_url_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::std::string& CreateCardSetupSessionResponse::checkout_url() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.CreateCardSetupSessionResponse.checkout_url)
+  return _internal_checkout_url();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void CreateCardSetupSessionResponse::set_checkout_url(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  _impl_.checkout_url_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.CreateCardSetupSessionResponse.checkout_url)
+}
+inline ::std::string* PROTOBUF_NONNULL CreateCardSetupSessionResponse::mutable_checkout_url()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  ::std::string* _s = _internal_mutable_checkout_url();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.CreateCardSetupSessionResponse.checkout_url)
+  return _s;
+}
+inline const ::std::string& CreateCardSetupSessionResponse::_internal_checkout_url() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.checkout_url_.Get();
+}
+inline void CreateCardSetupSessionResponse::_internal_set_checkout_url(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.checkout_url_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL CreateCardSetupSessionResponse::_internal_mutable_checkout_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.checkout_url_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE CreateCardSetupSessionResponse::release_checkout_url() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.CreateCardSetupSessionResponse.checkout_url)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  auto* released = _impl_.checkout_url_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.checkout_url_.Set("", GetArena());
+  }
+  return released;
+}
+inline void CreateCardSetupSessionResponse::set_allocated_checkout_url(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  }
+  _impl_.checkout_url_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.checkout_url_.IsDefault()) {
+    _impl_.checkout_url_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.CreateCardSetupSessionResponse.checkout_url)
+}
+
+// -------------------------------------------------------------------
+
+// RemovePaymentMethodRequest
+
+// string payment_method_id = 1 [json_name = "paymentMethodId"];
+inline void RemovePaymentMethodRequest::clear_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::std::string& RemovePaymentMethodRequest::payment_method_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.RemovePaymentMethodRequest.payment_method_id)
+  return _internal_payment_method_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void RemovePaymentMethodRequest::set_payment_method_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  _impl_.payment_method_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.RemovePaymentMethodRequest.payment_method_id)
+}
+inline ::std::string* PROTOBUF_NONNULL RemovePaymentMethodRequest::mutable_payment_method_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  ::std::string* _s = _internal_mutable_payment_method_id();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.RemovePaymentMethodRequest.payment_method_id)
+  return _s;
+}
+inline const ::std::string& RemovePaymentMethodRequest::_internal_payment_method_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.payment_method_id_.Get();
+}
+inline void RemovePaymentMethodRequest::_internal_set_payment_method_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL RemovePaymentMethodRequest::_internal_mutable_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.payment_method_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE RemovePaymentMethodRequest::release_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.RemovePaymentMethodRequest.payment_method_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  auto* released = _impl_.payment_method_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void RemovePaymentMethodRequest::set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  }
+  _impl_.payment_method_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.payment_method_id_.IsDefault()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.RemovePaymentMethodRequest.payment_method_id)
+}
+
+// -------------------------------------------------------------------
+
+// RemovePaymentMethodResponse
+
+// -------------------------------------------------------------------
+
+// SetDefaultPaymentMethodRequest
+
+// string payment_method_id = 1 [json_name = "paymentMethodId"];
+inline void SetDefaultPaymentMethodRequest::clear_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.ClearToEmpty();
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+}
+inline const ::std::string& SetDefaultPaymentMethodRequest::payment_method_id() const
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.SetDefaultPaymentMethodRequest.payment_method_id)
+  return _internal_payment_method_id();
+}
+template <typename Arg_, typename... Args_>
+PROTOBUF_ALWAYS_INLINE void SetDefaultPaymentMethodRequest::set_payment_method_id(Arg_&& arg, Args_... args) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  _impl_.payment_method_id_.Set(static_cast<Arg_&&>(arg), args..., GetArena());
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.SetDefaultPaymentMethodRequest.payment_method_id)
+}
+inline ::std::string* PROTOBUF_NONNULL SetDefaultPaymentMethodRequest::mutable_payment_method_id()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  ::std::string* _s = _internal_mutable_payment_method_id();
+  // @@protoc_insertion_point(field_mutable:gridx.billing.v1.SetDefaultPaymentMethodRequest.payment_method_id)
+  return _s;
+}
+inline const ::std::string& SetDefaultPaymentMethodRequest::_internal_payment_method_id() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.payment_method_id_.Get();
+}
+inline void SetDefaultPaymentMethodRequest::_internal_set_payment_method_id(const ::std::string& value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.payment_method_id_.Set(value, GetArena());
+}
+inline ::std::string* PROTOBUF_NONNULL SetDefaultPaymentMethodRequest::_internal_mutable_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  return _impl_.payment_method_id_.Mutable( GetArena());
+}
+inline ::std::string* PROTOBUF_NULLABLE SetDefaultPaymentMethodRequest::release_payment_method_id() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.billing.v1.SetDefaultPaymentMethodRequest.payment_method_id)
+  if (!CheckHasBit(_impl_._has_bits_[0], 0x00000001U)) {
+    return nullptr;
+  }
+  ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  auto* released = _impl_.payment_method_id_.Release();
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  return released;
+}
+inline void SetDefaultPaymentMethodRequest::set_allocated_payment_method_id(::std::string* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000001U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000001U);
+  }
+  _impl_.payment_method_id_.SetAllocated(value, GetArena());
+  if (::google::protobuf::internal::DebugHardenForceCopyDefaultString() && _impl_.payment_method_id_.IsDefault()) {
+    _impl_.payment_method_id_.Set("", GetArena());
+  }
+  // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.SetDefaultPaymentMethodRequest.payment_method_id)
+}
+
+// -------------------------------------------------------------------
+
+// SetDefaultPaymentMethodResponse
 
 #ifdef __GNUC__
 #pragma GCC diagnostic pop
