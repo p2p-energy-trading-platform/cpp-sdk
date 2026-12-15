@@ -109,6 +109,10 @@ PROTOBUF_CONSTINIT ::google::protobuf::internal::ReflectionData
         {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto, /* tracker*/ nullptr,},
         // ::gridx::auth::v1::ExtractKycNicOcrResponse
         {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::auth::v1::GetKycSubmissionRequest
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto, /* tracker*/ nullptr,},
+        // ::gridx::auth::v1::GetKycSubmissionResponse
+        {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto, /* tracker*/ nullptr,},
         // ::gridx::auth::v1::LoginWithGoogleRequest
         {&::_pbi::kDescriptorMethods, &::descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto, /* tracker*/ nullptr,},
         // ::gridx::auth::v1::LoginWithGoogleResponse
@@ -3048,7 +3052,7 @@ constexpr auto LoginWithGoogleResponse::InternalGenerateClassData_(
           false,
       },
 #ifdef PROTOBUF_MESSAGE_GLOBALS
-      &file_reflection_data[41],
+      &file_reflection_data[43],
 #else   // !PROTOBUF_MESSAGE_GLOBALS
       &::_pbi::kDescriptorMethods,
       &descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto,
@@ -3224,7 +3228,7 @@ constexpr auto LoginWithGoogleRequest::InternalGenerateClassData_(
           false,
       },
 #ifdef PROTOBUF_MESSAGE_GLOBALS
-      &file_reflection_data[40],
+      &file_reflection_data[42],
 #else   // !PROTOBUF_MESSAGE_GLOBALS
       &::_pbi::kDescriptorMethods,
       &descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto,
@@ -4078,6 +4082,130 @@ const ::_pbi::ClassData* GetProfileRequest_get_class_data() {
   return GetProfileRequest_globals_.GetClassData();
 #else
   return GetProfileRequest_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
+class GetKycSubmissionRequest::_Internal {
+ public:
+};
+
+constexpr GetKycSubmissionRequest::ParseTableT_ GetKycSubmissionRequest::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(GetKycSubmissionRequest,
+                            _impl_._cached_size_),  // no hasbits
+      0, // no _extensions_
+      0, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967295,  // skipmap
+      offsetof(ParseTableT_, field_names),  // no field_entries
+      0,  // num_field_entries
+      0,  // num_aux_entries
+      offsetof(ParseTableT_, field_names),  // no aux_entries
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::auth::v1::GetKycSubmissionRequest>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      {::_pbi::TcParser::MiniParse, {}},
+    }}, {{
+      65535, 65535
+    }}, // no field_entries, or aux_entries
+    {{
+    }},
+  };
+}
+
+template <typename>
+constexpr GetKycSubmissionRequest::GetKycSubmissionRequest(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::internal::ZeroFieldsBase(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+      ) {
+}
+inline void* PROTOBUF_NONNULL GetKycSubmissionRequest::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) GetKycSubmissionRequest(arena);
+}
+constexpr auto GetKycSubmissionRequest::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(GetKycSubmissionRequest), alignof(GetKycSubmissionRequest));
+}
+constexpr auto GetKycSubmissionRequest::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &GetKycSubmissionRequest::MergeImpl,
+          ::google::protobuf::internal::ZeroFieldsBase::GetNewImpl<GetKycSubmissionRequest>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &GetKycSubmissionRequest::SharedDtor,
+          ::google::protobuf::internal::ZeroFieldsBase::GetClearImpl<GetKycSubmissionRequest>(), &GetKycSubmissionRequest::ByteSizeLong,
+              &GetKycSubmissionRequest::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(GetKycSubmissionRequest, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[40],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct GetKycSubmissionRequestGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr GetKycSubmissionRequestGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 GetKycSubmissionRequest_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(GetKycSubmissionRequest::InternalGenerateClassData_(
+            _default, &GetKycSubmissionRequest_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<GetKycSubmissionRequest>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~GetKycSubmissionRequestGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) GetKycSubmissionRequest _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<GetKycSubmissionRequest>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(GetKycSubmissionRequestGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST GetKycSubmissionRequestGlobalsTypeInternal GetKycSubmissionRequest_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* GetKycSubmissionRequest_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return GetKycSubmissionRequest_globals_.GetClassData();
+#else
+  return GetKycSubmissionRequest_class_data_.base();
 #endif  // PROTOBUF_MESSAGE_GLOBALS
 }
 }  // namespace
@@ -6771,6 +6899,153 @@ const ::_pbi::ClassData* GetProfileResponse_get_class_data() {
 }
 }  // namespace
 #endif  // PROTOBUF_CUSTOM_VTABLE
+class GetKycSubmissionResponse::_Internal {
+ public:
+  using HasBits = decltype(::std::declval<GetKycSubmissionResponse>()._impl_._has_bits_);
+  static constexpr ::int32_t kHasBitsOffset =
+      8 * PROTOBUF_FIELD_OFFSET(GetKycSubmissionResponse, _impl_._has_bits_);
+};
+
+constexpr GetKycSubmissionResponse::ParseTableT_ GetKycSubmissionResponse::InternalGenerateParseTable_(const ::_pbi::ClassData* class_data) {
+  return ParseTableT_{
+    {
+      PROTOBUF_FIELD_OFFSET(GetKycSubmissionResponse, _impl_._has_bits_),
+      0, // no _extensions_
+      1, 0,  // max_field_number, fast_idx_mask
+      offsetof(ParseTableT_, field_lookup_table),
+      4294967294,  // skipmap
+      offsetof(ParseTableT_, field_entries),
+      1,  // num_field_entries
+      1,  // num_aux_entries
+      offsetof(ParseTableT_, aux_entries),
+      class_data,
+      nullptr,  // post_loop_handler
+      ::_pbi::TcParser::GenericFallback,  // fallback
+      #ifdef PROTOBUF_PREFETCH_PARSE_TABLE
+      ::_pbi::TcParser::GetTable<::gridx::auth::v1::GetKycSubmissionResponse>(),  // to_prefetch
+      #endif  // PROTOBUF_PREFETCH_PARSE_TABLE
+    }, {{
+      // .gridx.auth.v1.KycSubmission submission = 1 [json_name = "submission"];
+      {::_pbi::TcParser::FastMtS1,
+       {10, 0, 0,
+        PROTOBUF_FIELD_OFFSET(GetKycSubmissionResponse, _impl_.submission_)}},
+    }}, {{
+      65535, 65535
+    }}, {{
+      // .gridx.auth.v1.KycSubmission submission = 1 [json_name = "submission"];
+      {PROTOBUF_FIELD_OFFSET(GetKycSubmissionResponse, _impl_.submission_), _Internal::kHasBitsOffset + 0, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
+    }},
+    {{
+        #ifndef PROTOBUF_MESSAGE_GLOBALS
+        {::_pbi::TcParser::GetTable<::gridx::auth::v1::KycSubmission>()},
+        #else
+        {::_pbi::FieldAuxMessageGlobals(), &::gridx::auth::v1::KycSubmission_globals_},
+        #endif
+    }},
+    {{
+    }},
+  };
+}
+
+
+inline constexpr GetKycSubmissionResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    ::_pbi::ConstantInitialized) noexcept
+      : _cached_size_{0},
+        submission_{nullptr} {}
+
+template <typename>
+constexpr GetKycSubmissionResponse::GetKycSubmissionResponse(::_pbi::ConstantInitialized,
+                       const ::_pbi::ClassData* PROTOBUF_NONNULL class_data)
+    : ::google::protobuf::Message(
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          class_data
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          ),
+      _impl_(internal_visibility(), ::_pbi::ConstantInitialized()) {
+}
+inline void* PROTOBUF_NONNULL GetKycSubmissionResponse::PlacementNew_(
+    const void* PROTOBUF_NONNULL, void* PROTOBUF_NONNULL mem,
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena) {
+  return ::new (mem) GetKycSubmissionResponse(arena);
+}
+constexpr auto GetKycSubmissionResponse::InternalNewImpl_() {
+  return ::google::protobuf::internal::MessageCreator::ZeroInit(sizeof(GetKycSubmissionResponse), alignof(GetKycSubmissionResponse));
+}
+constexpr auto GetKycSubmissionResponse::InternalGenerateClassData_(
+    const MessageLite& prototype,
+    const ::google::protobuf::internal::TcParseTableBase* tc_table) {
+  return ::google::protobuf::internal::ClassDataFull{
+      ::google::protobuf::internal::ClassData{
+          &prototype,
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+          &_table_.header,
+#else
+          tc_table,
+#endif
+          nullptr,  // IsInitialized
+          &GetKycSubmissionResponse::MergeImpl,
+          ::google::protobuf::Message::GetNewImpl<GetKycSubmissionResponse>(),
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+          &GetKycSubmissionResponse::SharedDtor,
+          ::google::protobuf::Message::GetClearImpl<GetKycSubmissionResponse>(), &GetKycSubmissionResponse::ByteSizeLong,
+              &GetKycSubmissionResponse::_InternalSerialize,
+#endif  // PROTOBUF_CUSTOM_VTABLE
+          PROTOBUF_FIELD_OFFSET(GetKycSubmissionResponse, _impl_._cached_size_),
+          false,
+      },
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+      &file_reflection_data[41],
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+      &::_pbi::kDescriptorMethods,
+      &descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto,
+      nullptr,  // tracker
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  };
+}
+struct GetKycSubmissionResponseGlobalsTypeInternal : ::_pbi::MessageGlobalsBase {
+  constexpr GetKycSubmissionResponseGlobalsTypeInternal()
+      :
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+        _default(::_pbi::ConstantInitialized{},
+                 GetKycSubmissionResponse_class_data_.base())
+#else   // !PROTOBUF_MESSAGE_GLOBALS
+        MessageGlobalsBase(GetKycSubmissionResponse::InternalGenerateClassData_(
+            _default, &GetKycSubmissionResponse_globals_._table.header)),
+        _default(::_pbi::ConstantInitialized{}, GetClassData()),
+        _table(::_pbi::PrivateAccess::GenerateParseTable<GetKycSubmissionResponse>(
+            GetClassData()))
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+  {
+  }
+  ~GetKycSubmissionResponseGlobalsTypeInternal() {}
+  union {
+    alignas(::_pbi::kMaxMessageAlignment) GetKycSubmissionResponse _default;
+  };
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  decltype(::_pbi::PrivateAccess::GenerateParseTable<GetKycSubmissionResponse>(
+      ::std::declval<const ::_pbi::ClassData*>())) _table;
+#endif
+};
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+static_assert(PROTOBUF_FIELD_OFFSET(GetKycSubmissionResponseGlobalsTypeInternal, _default) ==
+              ::_pbi::MessageGlobalsBase::OffsetToDefault());
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+
+PROTOBUF_ATTRIBUTE_NO_DESTROY PROTOBUF_CONSTINIT
+    PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 PROTOBUF_MESSAGE_GLOBALS_CONST GetKycSubmissionResponseGlobalsTypeInternal GetKycSubmissionResponse_globals_
+        PROTOBUF_MESSAGE_GLOBALS_SECTION(.data.rel.ro);
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+namespace {
+const ::_pbi::ClassData* GetKycSubmissionResponse_get_class_data() {
+#ifdef PROTOBUF_MESSAGE_GLOBALS
+  return GetKycSubmissionResponse_globals_.GetClassData();
+#else
+  return GetKycSubmissionResponse_class_data_.base();
+#endif  // PROTOBUF_MESSAGE_GLOBALS
+}
+}  // namespace
+#endif  // PROTOBUF_CUSTOM_VTABLE
 }  // namespace v1
 }  // namespace auth
 }  // namespace gridx
@@ -7073,6 +7348,12 @@ const ::uint32_t
         0,
         2,
         1,
+        0x000, // bitmap
+        0x081, // bitmap
+        PROTOBUF_FIELD_OFFSET(::gridx::auth::v1::GetKycSubmissionResponse, _impl_._has_bits_),
+        4, // hasbit index offset
+        PROTOBUF_FIELD_OFFSET(::gridx::auth::v1::GetKycSubmissionResponse, _impl_.submission_),
+        0,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::auth::v1::LoginWithGoogleRequest, _impl_._has_bits_),
         7, // hasbit index offset
@@ -7143,8 +7424,10 @@ static const ::_pbi::MigrationSchema
         {253, sizeof(::gridx::auth::v1::KycSubmission)},
         {278, sizeof(::gridx::auth::v1::ExtractKycNicOcrRequest)},
         {283, sizeof(::gridx::auth::v1::ExtractKycNicOcrResponse)},
-        {292, sizeof(::gridx::auth::v1::LoginWithGoogleRequest)},
-        {303, sizeof(::gridx::auth::v1::LoginWithGoogleResponse)},
+        {292, sizeof(::gridx::auth::v1::GetKycSubmissionRequest)},
+        {293, sizeof(::gridx::auth::v1::GetKycSubmissionResponse)},
+        {298, sizeof(::gridx::auth::v1::LoginWithGoogleRequest)},
+        {309, sizeof(::gridx::auth::v1::LoginWithGoogleResponse)},
 };
 static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
     file_message_globals[] = {
@@ -7188,6 +7471,8 @@ static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
         &::gridx::auth::v1::KycSubmission_globals_,
         &::gridx::auth::v1::ExtractKycNicOcrRequest_globals_,
         &::gridx::auth::v1::ExtractKycNicOcrResponse_globals_,
+        &::gridx::auth::v1::GetKycSubmissionRequest_globals_,
+        &::gridx::auth::v1::GetKycSubmissionResponse_globals_,
         &::gridx::auth::v1::LoginWithGoogleRequest_globals_,
         &::gridx::auth::v1::LoginWithGoogleResponse_globals_,
 };
@@ -7293,66 +7578,71 @@ const char descriptor_table_protodef_gridx_2fauth_2fv1_2fauth_2eproto[] ABSL_ATT
     "\215\001\n\030ExtractKycNicOcrResponse\022\033\n\tfull_nam"
     "e\030\001 \001(\tR\010fullName\0225\n\rdate_of_birth\030\002 \001(\013"
     "2\021.google.type.DateR\013dateOfBirth\022\035\n\nnic_"
-    "number\030\003 \001(\tR\tnicNumber\"\212\001\n\026LoginWithGoo"
-    "gleRequest\022\022\n\004code\030\001 \001(\tR\004code\022#\n\rcode_v"
-    "erifier\030\002 \001(\tR\014codeVerifier\022!\n\014redirect_"
-    "uri\030\003 \001(\tR\013redirectUri\022\024\n\005nonce\030\004 \001(\tR\005n"
-    "once\"\317\001\n\027LoginWithGoogleResponse\022\027\n\007user"
-    "_id\030\001 \001(\tR\006userId\022\024\n\005email\030\002 \001(\tR\005email\022"
-    "!\n\014access_token\030\003 \001(\tR\013accessToken\022#\n\rre"
-    "fresh_token\030\004 \001(\tR\014refreshToken\022\035\n\nexpir"
-    "es_in\030\005 \001(\003R\texpiresIn\022\036\n\013is_new_user\030\006 "
-    "\001(\010R\tisNewUser*l\n\010KycState\022\031\n\025KYC_STATE_"
-    "UNSPECIFIED\020\000\022\025\n\021KYC_STATE_PENDING\020\001\022\026\n\022"
-    "KYC_STATE_VERIFIED\020\002\022\026\n\022KYC_STATE_REJECT"
-    "ED\020\0032\220\016\n\013AuthService\022K\n\010Register\022\036.gridx"
-    ".auth.v1.RegisterRequest\032\037.gridx.auth.v1"
-    ".RegisterResponse\022B\n\005Login\022\033.gridx.auth."
-    "v1.LoginRequest\032\034.gridx.auth.v1.LoginRes"
-    "ponse\022E\n\006Logout\022\034.gridx.auth.v1.LogoutRe"
-    "quest\032\035.gridx.auth.v1.LogoutResponse\022N\n\t"
-    "LogoutAll\022\037.gridx.auth.v1.LogoutAllReque"
-    "st\032 .gridx.auth.v1.LogoutAllResponse\022i\n\022"
-    "CreateKycUploadUrl\022(.gridx.auth.v1.Creat"
-    "eKycUploadUrlRequest\032).gridx.auth.v1.Cre"
-    "ateKycUploadUrlResponse\022Q\n\nGetProfile\022 ."
-    "gridx.auth.v1.GetProfileRequest\032!.gridx."
-    "auth.v1.GetProfileResponse\022Z\n\rUpdateProf"
-    "ile\022#.gridx.auth.v1.UpdateProfileRequest"
-    "\032$.gridx.auth.v1.UpdateProfileResponse\022]"
-    "\n\016ChangePassword\022$.gridx.auth.v1.ChangeP"
-    "asswordRequest\032%.gridx.auth.v1.ChangePas"
-    "swordResponse\022o\n\024RequestPasswordReset\022*."
-    "gridx.auth.v1.RequestPasswordResetReques"
-    "t\032+.gridx.auth.v1.RequestPasswordResetRe"
-    "sponse\022Z\n\rResetPassword\022#.gridx.auth.v1."
-    "ResetPasswordRequest\032$.gridx.auth.v1.Res"
-    "etPasswordResponse\022i\n\022RequestEmailChange"
-    "\022(.gridx.auth.v1.RequestEmailChangeReque"
-    "st\032).gridx.auth.v1.RequestEmailChangeRes"
-    "ponse\022f\n\021VerifyEmailChange\022\'.gridx.auth."
-    "v1.VerifyEmailChangeRequest\032(.gridx.auth"
-    ".v1.VerifyEmailChangeResponse\022H\n\007GetUser"
-    "\022\035.gridx.auth.v1.GetUserRequest\032\036.gridx."
-    "auth.v1.GetUserResponse\022`\n\017CheckPermissi"
-    "on\022%.gridx.auth.v1.CheckPermissionReques"
-    "t\032&.gridx.auth.v1.CheckPermissionRespons"
-    "e\022T\n\013VerifyEmail\022!.gridx.auth.v1.VerifyE"
-    "mailRequest\032\".gridx.auth.v1.VerifyEmailR"
-    "esponse\022N\n\tResendOtp\022\037.gridx.auth.v1.Res"
-    "endOtpRequest\032 .gridx.auth.v1.ResendOtpR"
-    "esponse\022N\n\tSubmitKyc\022\037.gridx.auth.v1.Sub"
-    "mitKycRequest\032 .gridx.auth.v1.SubmitKycR"
-    "esponse\022c\n\020ExtractKycNicOcr\022&.gridx.auth"
-    ".v1.ExtractKycNicOcrRequest\032\'.gridx.auth"
-    ".v1.ExtractKycNicOcrResponse\022W\n\014RefreshT"
-    "oken\022\".gridx.auth.v1.RefreshTokenRequest"
-    "\032#.gridx.auth.v1.RefreshTokenResponse\022`\n"
-    "\017LoginWithGoogle\022%.gridx.auth.v1.LoginWi"
-    "thGoogleRequest\032&.gridx.auth.v1.LoginWit"
-    "hGoogleResponseBKZIgithub.com/p2p-energy"
-    "-trading-platform/go-sdk/v2/gen/gridx/au"
-    "th/v1;authv1b\006proto3"
+    "number\030\003 \001(\tR\tnicNumber\"\031\n\027GetKycSubmiss"
+    "ionRequest\"X\n\030GetKycSubmissionResponse\022<"
+    "\n\nsubmission\030\001 \001(\0132\034.gridx.auth.v1.KycSu"
+    "bmissionR\nsubmission\"\212\001\n\026LoginWithGoogle"
+    "Request\022\022\n\004code\030\001 \001(\tR\004code\022#\n\rcode_veri"
+    "fier\030\002 \001(\tR\014codeVerifier\022!\n\014redirect_uri"
+    "\030\003 \001(\tR\013redirectUri\022\024\n\005nonce\030\004 \001(\tR\005nonc"
+    "e\"\317\001\n\027LoginWithGoogleResponse\022\027\n\007user_id"
+    "\030\001 \001(\tR\006userId\022\024\n\005email\030\002 \001(\tR\005email\022!\n\014"
+    "access_token\030\003 \001(\tR\013accessToken\022#\n\rrefre"
+    "sh_token\030\004 \001(\tR\014refreshToken\022\035\n\nexpires_"
+    "in\030\005 \001(\003R\texpiresIn\022\036\n\013is_new_user\030\006 \001(\010"
+    "R\tisNewUser*l\n\010KycState\022\031\n\025KYC_STATE_UNS"
+    "PECIFIED\020\000\022\025\n\021KYC_STATE_PENDING\020\001\022\026\n\022KYC"
+    "_STATE_VERIFIED\020\002\022\026\n\022KYC_STATE_REJECTED\020"
+    "\0032\365\016\n\013AuthService\022K\n\010Register\022\036.gridx.au"
+    "th.v1.RegisterRequest\032\037.gridx.auth.v1.Re"
+    "gisterResponse\022B\n\005Login\022\033.gridx.auth.v1."
+    "LoginRequest\032\034.gridx.auth.v1.LoginRespon"
+    "se\022E\n\006Logout\022\034.gridx.auth.v1.LogoutReque"
+    "st\032\035.gridx.auth.v1.LogoutResponse\022N\n\tLog"
+    "outAll\022\037.gridx.auth.v1.LogoutAllRequest\032"
+    " .gridx.auth.v1.LogoutAllResponse\022i\n\022Cre"
+    "ateKycUploadUrl\022(.gridx.auth.v1.CreateKy"
+    "cUploadUrlRequest\032).gridx.auth.v1.Create"
+    "KycUploadUrlResponse\022Q\n\nGetProfile\022 .gri"
+    "dx.auth.v1.GetProfileRequest\032!.gridx.aut"
+    "h.v1.GetProfileResponse\022Z\n\rUpdateProfile"
+    "\022#.gridx.auth.v1.UpdateProfileRequest\032$."
+    "gridx.auth.v1.UpdateProfileResponse\022]\n\016C"
+    "hangePassword\022$.gridx.auth.v1.ChangePass"
+    "wordRequest\032%.gridx.auth.v1.ChangePasswo"
+    "rdResponse\022o\n\024RequestPasswordReset\022*.gri"
+    "dx.auth.v1.RequestPasswordResetRequest\032+"
+    ".gridx.auth.v1.RequestPasswordResetRespo"
+    "nse\022Z\n\rResetPassword\022#.gridx.auth.v1.Res"
+    "etPasswordRequest\032$.gridx.auth.v1.ResetP"
+    "asswordResponse\022i\n\022RequestEmailChange\022(."
+    "gridx.auth.v1.RequestEmailChangeRequest\032"
+    ").gridx.auth.v1.RequestEmailChangeRespon"
+    "se\022f\n\021VerifyEmailChange\022\'.gridx.auth.v1."
+    "VerifyEmailChangeRequest\032(.gridx.auth.v1"
+    ".VerifyEmailChangeResponse\022H\n\007GetUser\022\035."
+    "gridx.auth.v1.GetUserRequest\032\036.gridx.aut"
+    "h.v1.GetUserResponse\022`\n\017CheckPermission\022"
+    "%.gridx.auth.v1.CheckPermissionRequest\032&"
+    ".gridx.auth.v1.CheckPermissionResponse\022T"
+    "\n\013VerifyEmail\022!.gridx.auth.v1.VerifyEmai"
+    "lRequest\032\".gridx.auth.v1.VerifyEmailResp"
+    "onse\022N\n\tResendOtp\022\037.gridx.auth.v1.Resend"
+    "OtpRequest\032 .gridx.auth.v1.ResendOtpResp"
+    "onse\022N\n\tSubmitKyc\022\037.gridx.auth.v1.Submit"
+    "KycRequest\032 .gridx.auth.v1.SubmitKycResp"
+    "onse\022c\n\020ExtractKycNicOcr\022&.gridx.auth.v1"
+    ".ExtractKycNicOcrRequest\032\'.gridx.auth.v1"
+    ".ExtractKycNicOcrResponse\022c\n\020GetKycSubmi"
+    "ssion\022&.gridx.auth.v1.GetKycSubmissionRe"
+    "quest\032\'.gridx.auth.v1.GetKycSubmissionRe"
+    "sponse\022W\n\014RefreshToken\022\".gridx.auth.v1.R"
+    "efreshTokenRequest\032#.gridx.auth.v1.Refre"
+    "shTokenResponse\022`\n\017LoginWithGoogle\022%.gri"
+    "dx.auth.v1.LoginWithGoogleRequest\032&.grid"
+    "x.auth.v1.LoginWithGoogleResponseBKZIgit"
+    "hub.com/p2p-energy-trading-platform/go-s"
+    "dk/v2/gen/gridx/auth/v1;authv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_deps[2] = {
@@ -7363,13 +7653,13 @@ static ::absl::once_flag descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_once;
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto = {
     false,
     false,
-    6380,
+    6598,
     descriptor_table_protodef_gridx_2fauth_2fv1_2fauth_2eproto,
     "gridx/auth/v1/auth.proto",
     &descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_once,
     descriptor_table_gridx_2fauth_2fv1_2fauth_2eproto_deps,
     2,
-    42,
+    44,
     schemas,
     file_message_globals,
     TableStruct_gridx_2fauth_2fv1_2fauth_2eproto::offsets,
@@ -17132,6 +17422,280 @@ void ExtractKycNicOcrResponse::InternalSwap(ExtractKycNicOcrResponse* PROTOBUF_R
 }
 
 ::google::protobuf::Metadata ExtractKycNicOcrResponse::GetMetadata() const {
+  return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+GetKycSubmissionRequest::GetKycSubmissionRequest(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, GetKycSubmissionRequest_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(arena_constructor:gridx.auth.v1.GetKycSubmissionRequest)
+}
+GetKycSubmissionRequest::GetKycSubmissionRequest(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const GetKycSubmissionRequest& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::internal::ZeroFieldsBase(arena, GetKycSubmissionRequest_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::internal::ZeroFieldsBase(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  GetKycSubmissionRequest* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+
+  // @@protoc_insertion_point(copy_constructor:gridx.auth.v1.GetKycSubmissionRequest)
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull GetKycSubmissionRequest_class_data_ =
+        GetKycSubmissionRequest::InternalGenerateClassData_(GetKycSubmissionRequest_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+GetKycSubmissionRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&GetKycSubmissionRequest_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(GetKycSubmissionRequest_class_data_.tc_table);
+  return GetKycSubmissionRequest_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+GetKycSubmissionRequest::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&GetKycSubmissionRequest_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&GetKycSubmissionRequest_globals_));
+  return GetKycSubmissionRequest_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const GetKycSubmissionRequest::ParseTableT_
+    GetKycSubmissionRequest::_table_ =
+        GetKycSubmissionRequest::InternalGenerateParseTable_(GetKycSubmissionRequest_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+
+
+
+
+
+
+
+::google::protobuf::Metadata GetKycSubmissionRequest::GetMetadata() const {
+  return ::google::protobuf::internal::ZeroFieldsBase::GetMetadataImpl(GetClassData()->full());
+}
+// ===================================================================
+
+GetKycSubmissionResponse::GetKycSubmissionResponse(::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, GetKycSubmissionResponse_get_class_data()) {
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  SharedCtor(arena);
+  // @@protoc_insertion_point(arena_constructor:gridx.auth.v1.GetKycSubmissionResponse)
+}
+PROTOBUF_NDEBUG_INLINE GetKycSubmissionResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena, const Impl_& from,
+    [[maybe_unused]] const ::gridx::auth::v1::GetKycSubmissionResponse& from_msg)
+      : _has_bits_{from._has_bits_},
+        _cached_size_{0} {}
+
+GetKycSubmissionResponse::GetKycSubmissionResponse(
+    ::google::protobuf::Arena* PROTOBUF_NULLABLE arena,
+    const GetKycSubmissionResponse& from)
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+    : ::google::protobuf::Message(arena, GetKycSubmissionResponse_get_class_data()) {
+
+#else   // PROTOBUF_CUSTOM_VTABLE
+    : ::google::protobuf::Message(arena) {
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  GetKycSubmissionResponse* const _this = this;
+  (void)_this;
+  _internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+  new (&_impl_) Impl_(internal_visibility(), arena, from._impl_, from);
+  ::uint32_t cached_has_bits = _impl_._has_bits_[0];
+  _impl_.submission_ = (CheckHasBit(cached_has_bits, 0x00000001U))
+                ? ::google::protobuf::Message::CopyConstruct(arena, *from._impl_.submission_)
+                : nullptr;
+
+  // @@protoc_insertion_point(copy_constructor:gridx.auth.v1.GetKycSubmissionResponse)
+}
+PROTOBUF_NDEBUG_INLINE GetKycSubmissionResponse::Impl_::Impl_(
+    [[maybe_unused]] ::google::protobuf::internal::InternalVisibility visibility,
+    [[maybe_unused]] ::google::protobuf::Arena* PROTOBUF_NULLABLE arena)
+      : _cached_size_{0} {}
+
+inline void GetKycSubmissionResponse::SharedCtor(::_pb::Arena* PROTOBUF_NULLABLE arena) {
+  new (&_impl_) Impl_(internal_visibility(), arena);
+  _impl_.submission_ = {};
+}
+GetKycSubmissionResponse::~GetKycSubmissionResponse() {
+  // @@protoc_insertion_point(destructor:gridx.auth.v1.GetKycSubmissionResponse)
+  SharedDtor(*this);
+}
+inline void GetKycSubmissionResponse::SharedDtor(MessageLite& self) {
+  GetKycSubmissionResponse& this_ = static_cast<GetKycSubmissionResponse&>(self);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  this_._internal_metadata_.Delete<::google::protobuf::UnknownFieldSet>();
+  ABSL_DCHECK(this_.GetArena() == nullptr);
+  delete this_._impl_.submission_;
+  this_._impl_.~Impl_();
+}
+
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const
+    ::google::protobuf::internal::ClassDataFull GetKycSubmissionResponse_class_data_ =
+        GetKycSubmissionResponse::InternalGenerateClassData_(GetKycSubmissionResponse_globals_._default);
+
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+GetKycSubmissionResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&GetKycSubmissionResponse_class_data_);
+  ::google::protobuf::internal::PrefetchToLocalCache(GetKycSubmissionResponse_class_data_.tc_table);
+  return GetKycSubmissionResponse_class_data_.base();
+}
+#else
+PROTOBUF_ATTRIBUTE_WEAK const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL
+GetKycSubmissionResponse::GetClassData() const {
+  ::google::protobuf::internal::PrefetchToLocalCache(&GetKycSubmissionResponse_globals_);
+  ::google::protobuf::internal::PrefetchToLocalCache(
+      ::google::protobuf::internal::MessageGlobalsBase::ToParseTableBase(&GetKycSubmissionResponse_globals_));
+  return GetKycSubmissionResponse_globals_.GetClassData();
+}
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+#ifndef PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_CONSTINIT
+PROTOBUF_ATTRIBUTE_INIT_PRIORITY1 const GetKycSubmissionResponse::ParseTableT_
+    GetKycSubmissionResponse::_table_ =
+        GetKycSubmissionResponse::InternalGenerateParseTable_(GetKycSubmissionResponse_class_data_.base());
+#endif  // !PROTOBUF_MESSAGE_GLOBALS
+PROTOBUF_NOINLINE void GetKycSubmissionResponse::Clear() {
+// @@protoc_insertion_point(message_clear_start:gridx.auth.v1.GetKycSubmissionResponse)
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void) cached_has_bits;
+
+  cached_has_bits = _impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    ABSL_DCHECK(_impl_.submission_ != nullptr);
+    _impl_.submission_->Clear();
+  }
+  _impl_._has_bits_.Clear();
+  _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::uint8_t* PROTOBUF_NONNULL GetKycSubmissionResponse::_InternalSerialize(
+    const ::google::protobuf::MessageLite& base, ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) {
+  const GetKycSubmissionResponse& this_ = static_cast<const GetKycSubmissionResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::uint8_t* PROTOBUF_NONNULL GetKycSubmissionResponse::_InternalSerialize(
+    ::uint8_t* PROTOBUF_NONNULL target,
+    ::google::protobuf::io::EpsCopyOutputStream* PROTOBUF_NONNULL stream) const {
+  const GetKycSubmissionResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    this_.CheckHasBitConsistency();
+  }
+  // @@protoc_insertion_point(serialize_to_array_start:gridx.auth.v1.GetKycSubmissionResponse)
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = this_._impl_._has_bits_[0];
+  // .gridx.auth.v1.KycSubmission submission = 1 [json_name = "submission"];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    target = ::google::protobuf::internal::WireFormatLite::InternalWriteMessage(
+        1, *this_._impl_.submission_, this_._impl_.submission_->GetCachedSize(), target,
+        stream);
+  }
+
+  if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
+    target =
+        ::_pbi::WireFormat::InternalSerializeUnknownFieldsToArray(
+            this_._internal_metadata_.unknown_fields<::google::protobuf::UnknownFieldSet>(::google::protobuf::UnknownFieldSet::default_instance), target, stream);
+  }
+  // @@protoc_insertion_point(serialize_to_array_end:gridx.auth.v1.GetKycSubmissionResponse)
+  return target;
+}
+
+#if defined(PROTOBUF_CUSTOM_VTABLE)
+::size_t GetKycSubmissionResponse::ByteSizeLong(const MessageLite& base) {
+  const GetKycSubmissionResponse& this_ = static_cast<const GetKycSubmissionResponse&>(base);
+#else   // PROTOBUF_CUSTOM_VTABLE
+::size_t GetKycSubmissionResponse::ByteSizeLong() const {
+  const GetKycSubmissionResponse& this_ = *this;
+#endif  // PROTOBUF_CUSTOM_VTABLE
+  // @@protoc_insertion_point(message_byte_size_start:gridx.auth.v1.GetKycSubmissionResponse)
+  ::size_t total_size = 0;
+
+  ::uint32_t cached_has_bits = 0;
+  // Prevent compiler warnings about cached_has_bits being unused
+  (void)cached_has_bits;
+
+   {
+    // .gridx.auth.v1.KycSubmission submission = 1 [json_name = "submission"];
+    cached_has_bits = this_._impl_._has_bits_[0];
+    if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+      total_size += 1 +
+                    ::google::protobuf::internal::WireFormatLite::MessageSize(*this_._impl_.submission_);
+    }
+  }
+  return this_.MaybeComputeUnknownFieldsSize(total_size,
+                                             &this_._impl_._cached_size_);
+}
+
+void GetKycSubmissionResponse::MergeImpl(::google::protobuf::MessageLite& to_msg,
+                      const ::google::protobuf::MessageLite& from_msg) {
+   auto* const _this = static_cast<GetKycSubmissionResponse*>(&to_msg);
+  auto& from = static_cast<const GetKycSubmissionResponse&>(from_msg);
+  if constexpr (::_pbi::DebugHardenCheckHasBitConsistency()) {
+    from.CheckHasBitConsistency();
+  }
+  ::google::protobuf::Arena* arena = _this->GetArena();
+  // @@protoc_insertion_point(class_specific_merge_from_start:gridx.auth.v1.GetKycSubmissionResponse)
+  ABSL_DCHECK_NE(&from, _this);
+  ::uint32_t cached_has_bits = 0;
+  (void)cached_has_bits;
+
+  cached_has_bits = from._impl_._has_bits_[0];
+  if (CheckHasBit(cached_has_bits, 0x00000001U)) {
+    ABSL_DCHECK(from._impl_.submission_ != nullptr);
+    if (_this->_impl_.submission_ == nullptr) {
+      _this->_impl_.submission_ = ::google::protobuf::Message::CopyConstruct(arena, *from._impl_.submission_);
+    } else {
+      _this->_impl_.submission_->MergeFrom(*from._impl_.submission_);
+    }
+  }
+  _this->_impl_._has_bits_[0] |= cached_has_bits;
+  _this->_internal_metadata_.MergeFrom<::google::protobuf::UnknownFieldSet>(
+      from._internal_metadata_);
+}
+
+void GetKycSubmissionResponse::CopyFrom(const GetKycSubmissionResponse& from) {
+  // @@protoc_insertion_point(class_specific_copy_from_start:gridx.auth.v1.GetKycSubmissionResponse)
+  if (&from == this) return;
+  Clear();
+  MergeFrom(from);
+}
+
+
+void GetKycSubmissionResponse::InternalSwap(GetKycSubmissionResponse* PROTOBUF_RESTRICT PROTOBUF_NONNULL other) {
+  using ::std::swap;
+  _internal_metadata_.InternalSwap(&other->_internal_metadata_);
+  swap(_impl_._has_bits_[0], other->_impl_._has_bits_[0]);
+  swap(_impl_.submission_, other->_impl_.submission_);
+}
+
+::google::protobuf::Metadata GetKycSubmissionResponse::GetMetadata() const {
   return ::google::protobuf::Message::GetMetadataImpl(GetClassData()->full());
 }
 // ===================================================================
