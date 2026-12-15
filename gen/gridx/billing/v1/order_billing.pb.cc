@@ -59,11 +59,11 @@ constexpr SettleTradeResponse::ParseTableT_ SettleTradeResponse::InternalGenerat
     {
       PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_._has_bits_),
       0, // no _extensions_
-      6, 56,  // max_field_number, fast_idx_mask
+      7, 56,  // max_field_number, fast_idx_mask
       offsetof(ParseTableT_, field_lookup_table),
-      4294967232,  // skipmap
+      4294967168,  // skipmap
       offsetof(ParseTableT_, field_entries),
-      6,  // num_field_entries
+      7,  // num_field_entries
       0,  // num_aux_entries
       offsetof(ParseTableT_, field_names),  // no aux_entries
       class_data,
@@ -95,10 +95,13 @@ constexpr SettleTradeResponse::ParseTableT_ SettleTradeResponse::InternalGenerat
        {40, 4, 0,
         PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.buyer_released_remainder_)}},
       // bool already_settled = 6 [json_name = "alreadySettled"];
-      {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(SettleTradeResponse, _impl_.already_settled_), 5>(),
-       {48, 5, 0,
+      {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(SettleTradeResponse, _impl_.already_settled_), 6>(),
+       {48, 6, 0,
         PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.already_settled_)}},
-      {::_pbi::TcParser::MiniParse, {}},
+      // int64 grid_fee_amount = 7 [json_name = "gridFeeAmount"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(SettleTradeResponse, _impl_.grid_fee_amount_), 5>(),
+       {56, 5, 0,
+        PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.grid_fee_amount_)}},
     }}, {{
       65535, 65535
     }}, {{
@@ -113,7 +116,9 @@ constexpr SettleTradeResponse::ParseTableT_ SettleTradeResponse::InternalGenerat
       // int64 buyer_released_remainder = 5 [json_name = "buyerReleasedRemainder"];
       {PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.buyer_released_remainder_), _Internal::kHasBitsOffset + 4, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // bool already_settled = 6 [json_name = "alreadySettled"];
-      {PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.already_settled_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+      {PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.already_settled_), _Internal::kHasBitsOffset + 6, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+      // int64 grid_fee_amount = 7 [json_name = "gridFeeAmount"];
+      {PROTOBUF_FIELD_OFFSET(SettleTradeResponse, _impl_.grid_fee_amount_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
     }},
     // no aux_entries
     {{
@@ -136,6 +141,7 @@ inline constexpr SettleTradeResponse::Impl_::Impl_(
         buyer_fee_{::int64_t{0}},
         seller_fee_{::int64_t{0}},
         buyer_released_remainder_{::int64_t{0}},
+        grid_fee_amount_{::int64_t{0}},
         already_settled_{false} {}
 
 template <typename>
@@ -697,11 +703,11 @@ constexpr SettleTradeRequest::ParseTableT_ SettleTradeRequest::InternalGenerateP
     {
       PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_._has_bits_),
       0, // no _extensions_
-      9, 120,  // max_field_number, fast_idx_mask
+      10, 120,  // max_field_number, fast_idx_mask
       offsetof(ParseTableT_, field_lookup_table),
-      4294966784,  // skipmap
+      4294966272,  // skipmap
       offsetof(ParseTableT_, field_entries),
-      9,  // num_field_entries
+      10,  // num_field_entries
       1,  // num_aux_entries
       offsetof(ParseTableT_, aux_entries),
       class_data,
@@ -741,14 +747,17 @@ constexpr SettleTradeRequest::ParseTableT_ SettleTradeRequest::InternalGenerateP
        {56, 7, 0,
         PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.price_per_kwh_)}},
       // bool buy_order_final = 8 [json_name = "buyOrderFinal"];
-      {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(SettleTradeRequest, _impl_.buy_order_final_), 8>(),
-       {64, 8, 0,
+      {::_pbi::TcParser::SingularVarintNoZag1<bool, offsetof(SettleTradeRequest, _impl_.buy_order_final_), 9>(),
+       {64, 9, 0,
         PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.buy_order_final_)}},
       // .google.protobuf.Timestamp executed_at = 9 [json_name = "executedAt"];
       {::_pbi::TcParser::FastMtS1,
        {74, 5, 0,
         PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.executed_at_)}},
-      {::_pbi::TcParser::MiniParse, {}},
+      // int64 grid_fee_per_kwh = 10 [json_name = "gridFeePerKwh"];
+      {::_pbi::TcParser::SingularVarintNoZag1<::uint64_t, offsetof(SettleTradeRequest, _impl_.grid_fee_per_kwh_), 8>(),
+       {80, 8, 0,
+        PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.grid_fee_per_kwh_)}},
       {::_pbi::TcParser::MiniParse, {}},
       {::_pbi::TcParser::MiniParse, {}},
       {::_pbi::TcParser::MiniParse, {}},
@@ -772,9 +781,11 @@ constexpr SettleTradeRequest::ParseTableT_ SettleTradeRequest::InternalGenerateP
       // int64 price_per_kwh = 7 [json_name = "pricePerKwh"];
       {PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.price_per_kwh_), _Internal::kHasBitsOffset + 7, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
       // bool buy_order_final = 8 [json_name = "buyOrderFinal"];
-      {PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.buy_order_final_), _Internal::kHasBitsOffset + 8, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
+      {PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.buy_order_final_), _Internal::kHasBitsOffset + 9, 0, (0 | ::_fl::kFcOptional | ::_fl::kBool)},
       // .google.protobuf.Timestamp executed_at = 9 [json_name = "executedAt"];
       {PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.executed_at_), _Internal::kHasBitsOffset + 5, 0, (0 | ::_fl::kFcOptional | ::_fl::kMessage | ::_fl::kTvTable)},
+      // int64 grid_fee_per_kwh = 10 [json_name = "gridFeePerKwh"];
+      {PROTOBUF_FIELD_OFFSET(SettleTradeRequest, _impl_.grid_fee_per_kwh_), _Internal::kHasBitsOffset + 8, 0, (0 | ::_fl::kFcOptional | ::_fl::kInt64)},
     }},
     {{
         #ifndef PROTOBUF_MESSAGE_GLOBALS
@@ -818,6 +829,7 @@ inline constexpr SettleTradeRequest::Impl_::Impl_(
         executed_at_{nullptr},
         qty_wh_{::int64_t{0}},
         price_per_kwh_{::int64_t{0}},
+        grid_fee_per_kwh_{::int64_t{0}},
         buy_order_final_{false} {}
 
 template <typename>
@@ -1152,7 +1164,7 @@ const ::uint32_t
         0,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_._has_bits_),
-        12, // hasbit index offset
+        13, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.trade_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.buy_order_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.sell_order_id_),
@@ -1162,6 +1174,7 @@ const ::uint32_t
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.price_per_kwh_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.buy_order_final_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.executed_at_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeRequest, _impl_.grid_fee_per_kwh_),
         0,
         1,
         2,
@@ -1169,22 +1182,25 @@ const ::uint32_t
         4,
         6,
         7,
-        8,
+        9,
         5,
+        8,
         0x081, // bitmap
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_._has_bits_),
-        9, // hasbit index offset
+        10, // hasbit index offset
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.settlement_id_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.trade_value_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.buyer_fee_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.seller_fee_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.buyer_released_remainder_),
         PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.already_settled_),
+        PROTOBUF_FIELD_OFFSET(::gridx::billing::v1::SettleTradeResponse, _impl_.grid_fee_amount_),
         0,
         1,
         2,
         3,
         4,
+        6,
         5,
 };
 
@@ -1195,7 +1211,7 @@ static const ::_pbi::MigrationSchema
         {24, sizeof(::gridx::billing::v1::ReleaseReservationRequest)},
         {31, sizeof(::gridx::billing::v1::ReleaseReservationResponse)},
         {36, sizeof(::gridx::billing::v1::SettleTradeRequest)},
-        {57, sizeof(::gridx::billing::v1::SettleTradeResponse)},
+        {59, sizeof(::gridx::billing::v1::SettleTradeResponse)},
 };
 static const ::_pbi::MessageGlobalsBase* PROTOBUF_NONNULL const
     file_message_globals[] = {
@@ -1224,7 +1240,7 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2forder_5fbilling_2epr
     "rder_id\030\001 \001(\tR\007orderId\0227\n\006reason\030\002 \001(\0162\037"
     ".gridx.billing.v1.ReleaseReasonR\006reason\""
     "E\n\032ReleaseReservationResponse\022\'\n\017release"
-    "d_amount\030\001 \001(\003R\016releasedAmount\"\337\002\n\022Settl"
+    "d_amount\030\001 \001(\003R\016releasedAmount\"\210\003\n\022Settl"
     "eTradeRequest\022\031\n\010trade_id\030\001 \001(\tR\007tradeId"
     "\022 \n\014buy_order_id\030\002 \001(\tR\nbuyOrderId\022\"\n\rse"
     "ll_order_id\030\003 \001(\tR\013sellOrderId\022\"\n\rbuyer_"
@@ -1233,30 +1249,32 @@ const char descriptor_table_protodef_gridx_2fbilling_2fv1_2forder_5fbilling_2epr
     "R\005qtyWh\022\"\n\rprice_per_kwh\030\007 \001(\003R\013pricePer"
     "Kwh\022&\n\017buy_order_final\030\010 \001(\010R\rbuyOrderFi"
     "nal\022;\n\013executed_at\030\t \001(\0132\032.google.protob"
-    "uf.TimestampR\nexecutedAt\"\372\001\n\023SettleTrade"
-    "Response\022#\n\rsettlement_id\030\001 \001(\tR\014settlem"
-    "entId\022\037\n\013trade_value\030\002 \001(\003R\ntradeValue\022\033"
-    "\n\tbuyer_fee\030\003 \001(\003R\010buyerFee\022\035\n\nseller_fe"
-    "e\030\004 \001(\003R\tsellerFee\0228\n\030buyer_released_rem"
-    "ainder\030\005 \001(\003R\026buyerReleasedRemainder\022\'\n\017"
-    "already_settled\030\006 \001(\010R\016alreadySettled*T\n"
-    "\tOrderType\022\032\n\026ORDER_TYPE_UNSPECIFIED\020\000\022\024"
-    "\n\020ORDER_TYPE_LIMIT\020\001\022\025\n\021ORDER_TYPE_MARKE"
-    "T\020\002*\241\001\n\rReleaseReason\022\036\n\032RELEASE_REASON_"
-    "UNSPECIFIED\020\000\022\034\n\030RELEASE_REASON_CANCELLE"
-    "D\020\001\022\032\n\026RELEASE_REASON_EXPIRED\020\002\022\031\n\025RELEA"
-    "SE_REASON_FILLED\020\003\022\033\n\027RELEASE_REASON_REJ"
-    "ECTED\020\0042\307\002\n\023OrderBillingService\022c\n\016Reser"
-    "veCredits\022\'.gridx.billing.v1.ReserveCred"
-    "itsRequest\032(.gridx.billing.v1.ReserveCre"
-    "ditsResponse\022o\n\022ReleaseReservation\022+.gri"
-    "dx.billing.v1.ReleaseReservationRequest\032"
-    ",.gridx.billing.v1.ReleaseReservationRes"
-    "ponse\022Z\n\013SettleTrade\022$.gridx.billing.v1."
-    "SettleTradeRequest\032%.gridx.billing.v1.Se"
-    "ttleTradeResponseBQZOgithub.com/p2p-ener"
-    "gy-trading-platform/go-sdk/v2/gen/gridx/"
-    "billing/v1;billingv1b\006proto3"
+    "uf.TimestampR\nexecutedAt\022\'\n\020grid_fee_per"
+    "_kwh\030\n \001(\003R\rgridFeePerKwh\"\242\002\n\023SettleTrad"
+    "eResponse\022#\n\rsettlement_id\030\001 \001(\tR\014settle"
+    "mentId\022\037\n\013trade_value\030\002 \001(\003R\ntradeValue\022"
+    "\033\n\tbuyer_fee\030\003 \001(\003R\010buyerFee\022\035\n\nseller_f"
+    "ee\030\004 \001(\003R\tsellerFee\0228\n\030buyer_released_re"
+    "mainder\030\005 \001(\003R\026buyerReleasedRemainder\022\'\n"
+    "\017already_settled\030\006 \001(\010R\016alreadySettled\022&"
+    "\n\017grid_fee_amount\030\007 \001(\003R\rgridFeeAmount*T"
+    "\n\tOrderType\022\032\n\026ORDER_TYPE_UNSPECIFIED\020\000\022"
+    "\024\n\020ORDER_TYPE_LIMIT\020\001\022\025\n\021ORDER_TYPE_MARK"
+    "ET\020\002*\241\001\n\rReleaseReason\022\036\n\032RELEASE_REASON"
+    "_UNSPECIFIED\020\000\022\034\n\030RELEASE_REASON_CANCELL"
+    "ED\020\001\022\032\n\026RELEASE_REASON_EXPIRED\020\002\022\031\n\025RELE"
+    "ASE_REASON_FILLED\020\003\022\033\n\027RELEASE_REASON_RE"
+    "JECTED\020\0042\307\002\n\023OrderBillingService\022c\n\016Rese"
+    "rveCredits\022\'.gridx.billing.v1.ReserveCre"
+    "ditsRequest\032(.gridx.billing.v1.ReserveCr"
+    "editsResponse\022o\n\022ReleaseReservation\022+.gr"
+    "idx.billing.v1.ReleaseReservationRequest"
+    "\032,.gridx.billing.v1.ReleaseReservationRe"
+    "sponse\022Z\n\013SettleTrade\022$.gridx.billing.v1"
+    ".SettleTradeRequest\032%.gridx.billing.v1.S"
+    "ettleTradeResponseBQZOgithub.com/p2p-ene"
+    "rgy-trading-platform/go-sdk/v2/gen/gridx"
+    "/billing/v1;billingv1b\006proto3"
 };
 static const ::_pbi::DescriptorTable* PROTOBUF_NONNULL const
     descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto_deps[1] = {
@@ -1266,7 +1284,7 @@ static ::absl::once_flag descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling
 PROTOBUF_CONSTINIT const ::_pbi::DescriptorTable descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto = {
     false,
     false,
-    1948,
+    2029,
     descriptor_table_protodef_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto,
     "gridx/billing/v1/order_billing.proto",
     &descriptor_table_gridx_2fbilling_2fv1_2forder_5fbilling_2eproto_once,
@@ -2539,7 +2557,11 @@ PROTOBUF_NOINLINE void SettleTradeRequest::Clear() {
         reinterpret_cast<char*>(&_impl_.price_per_kwh_) -
         reinterpret_cast<char*>(&_impl_.qty_wh_)) + sizeof(_impl_.price_per_kwh_));
   }
-  _impl_.buy_order_final_ = false;
+  if (BatchCheckHasBit(cached_has_bits, 0x00000300U)) {
+    ::memset(&_impl_.grid_fee_per_kwh_, 0, static_cast<::size_t>(
+        reinterpret_cast<char*>(&_impl_.buy_order_final_) -
+        reinterpret_cast<char*>(&_impl_.grid_fee_per_kwh_)) + sizeof(_impl_.buy_order_final_));
+  }
   _impl_._has_bits_.Clear();
   _internal_metadata_.Clear<::google::protobuf::UnknownFieldSet>();
 }
@@ -2632,7 +2654,7 @@ PROTOBUF_NOINLINE void SettleTradeRequest::Clear() {
   }
 
   // bool buy_order_final = 8 [json_name = "buyOrderFinal"];
-  if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000200U)) {
     if (this_._internal_buy_order_final() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteBoolToArray(
@@ -2645,6 +2667,15 @@ PROTOBUF_NOINLINE void SettleTradeRequest::Clear() {
     target = ::google::protobuf::internal::WireFormatLite::InternalWriteMessage(
         9, *this_._impl_.executed_at_, this_._impl_.executed_at_->GetCachedSize(), target,
         stream);
+  }
+
+  // int64 grid_fee_per_kwh = 10 [json_name = "gridFeePerKwh"];
+  if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+    if (this_._internal_grid_fee_per_kwh() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<10>(
+              stream, this_._internal_grid_fee_per_kwh(), target);
+    }
   }
 
   if (ABSL_PREDICT_FALSE(this_._internal_metadata_.have_unknown_fields())) {
@@ -2728,9 +2759,16 @@ PROTOBUF_NOINLINE void SettleTradeRequest::Clear() {
       }
     }
   }
-   {
-    // bool buy_order_final = 8 [json_name = "buyOrderFinal"];
+  if (BatchCheckHasBit(cached_has_bits, 0x00000300U)) {
+    // int64 grid_fee_per_kwh = 10 [json_name = "gridFeePerKwh"];
     if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+      if (this_._internal_grid_fee_per_kwh() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
+            this_._internal_grid_fee_per_kwh());
+      }
+    }
+    // bool buy_order_final = 8 [json_name = "buyOrderFinal"];
+    if (CheckHasBit(cached_has_bits, 0x00000200U)) {
       if (this_._internal_buy_order_final() != 0) {
         total_size += 2;
       }
@@ -2819,9 +2857,16 @@ void SettleTradeRequest::MergeImpl(::google::protobuf::MessageLite& to_msg,
       }
     }
   }
-  if (CheckHasBit(cached_has_bits, 0x00000100U)) {
-    if (from._internal_buy_order_final() != 0) {
-      _this->_impl_.buy_order_final_ = from._impl_.buy_order_final_;
+  if (BatchCheckHasBit(cached_has_bits, 0x00000300U)) {
+    if (CheckHasBit(cached_has_bits, 0x00000100U)) {
+      if (from._internal_grid_fee_per_kwh() != 0) {
+        _this->_impl_.grid_fee_per_kwh_ = from._impl_.grid_fee_per_kwh_;
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000200U)) {
+      if (from._internal_buy_order_final() != 0) {
+        _this->_impl_.buy_order_final_ = from._impl_.buy_order_final_;
+      }
     }
   }
   _this->_impl_._has_bits_[0] |= cached_has_bits;
@@ -2969,7 +3014,7 @@ PROTOBUF_NOINLINE void SettleTradeResponse::Clear() {
   if (CheckHasBit(cached_has_bits, 0x00000001U)) {
     _impl_.settlement_id_.ClearNonDefaultToEmpty();
   }
-  if (BatchCheckHasBit(cached_has_bits, 0x0000003eU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000007eU)) {
     ::memset(&_impl_.trade_value_, 0, static_cast<::size_t>(
         reinterpret_cast<char*>(&_impl_.already_settled_) -
         reinterpret_cast<char*>(&_impl_.trade_value_)) + sizeof(_impl_.already_settled_));
@@ -3044,11 +3089,20 @@ PROTOBUF_NOINLINE void SettleTradeResponse::Clear() {
   }
 
   // bool already_settled = 6 [json_name = "alreadySettled"];
-  if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+  if (CheckHasBit(cached_has_bits, 0x00000040U)) {
     if (this_._internal_already_settled() != 0) {
       target = stream->EnsureSpace(target);
       target = ::_pbi::WireFormatLite::WriteBoolToArray(
           6, this_._internal_already_settled(), target);
+    }
+  }
+
+  // int64 grid_fee_amount = 7 [json_name = "gridFeeAmount"];
+  if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+    if (this_._internal_grid_fee_amount() != 0) {
+      target =
+          ::google::protobuf::internal::WireFormatLite::WriteInt64ToArrayWithField<7>(
+              stream, this_._internal_grid_fee_amount(), target);
     }
   }
 
@@ -3077,7 +3131,7 @@ PROTOBUF_NOINLINE void SettleTradeResponse::Clear() {
 
   ::_pbi::Prefetch5LinesFrom7Lines(&this_);
   cached_has_bits = this_._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x0000003fU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000007fU)) {
     // string settlement_id = 1 [json_name = "settlementId"];
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!this_._internal_settlement_id().empty()) {
@@ -3113,8 +3167,15 @@ PROTOBUF_NOINLINE void SettleTradeResponse::Clear() {
             this_._internal_buyer_released_remainder());
       }
     }
-    // bool already_settled = 6 [json_name = "alreadySettled"];
+    // int64 grid_fee_amount = 7 [json_name = "gridFeeAmount"];
     if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+      if (this_._internal_grid_fee_amount() != 0) {
+        total_size += ::_pbi::WireFormatLite::Int64SizePlusOne(
+            this_._internal_grid_fee_amount());
+      }
+    }
+    // bool already_settled = 6 [json_name = "alreadySettled"];
+    if (CheckHasBit(cached_has_bits, 0x00000040U)) {
       if (this_._internal_already_settled() != 0) {
         total_size += 2;
       }
@@ -3137,7 +3198,7 @@ void SettleTradeResponse::MergeImpl(::google::protobuf::MessageLite& to_msg,
   (void)cached_has_bits;
 
   cached_has_bits = from._impl_._has_bits_[0];
-  if (BatchCheckHasBit(cached_has_bits, 0x0000003fU)) {
+  if (BatchCheckHasBit(cached_has_bits, 0x0000007fU)) {
     if (CheckHasBit(cached_has_bits, 0x00000001U)) {
       if (!from._internal_settlement_id().empty()) {
         _this->_internal_set_settlement_id(from._internal_settlement_id());
@@ -3168,6 +3229,11 @@ void SettleTradeResponse::MergeImpl(::google::protobuf::MessageLite& to_msg,
       }
     }
     if (CheckHasBit(cached_has_bits, 0x00000020U)) {
+      if (from._internal_grid_fee_amount() != 0) {
+        _this->_impl_.grid_fee_amount_ = from._impl_.grid_fee_amount_;
+      }
+    }
+    if (CheckHasBit(cached_has_bits, 0x00000040U)) {
       if (from._internal_already_settled() != 0) {
         _this->_impl_.already_settled_ = from._impl_.already_settled_;
       }

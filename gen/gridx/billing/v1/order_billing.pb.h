@@ -372,6 +372,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeResponse final : public 
     kBuyerFeeFieldNumber = 3,
     kSellerFeeFieldNumber = 4,
     kBuyerReleasedRemainderFieldNumber = 5,
+    kGridFeeAmountFieldNumber = 7,
     kAlreadySettledFieldNumber = 6,
   };
   // string settlement_id = 1 [json_name = "settlementId"];
@@ -429,6 +430,16 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeResponse final : public 
   void _internal_set_buyer_released_remainder(::int64_t value);
 
   public:
+  // int64 grid_fee_amount = 7 [json_name = "gridFeeAmount"];
+  void clear_grid_fee_amount() ;
+  [[nodiscard]] ::int64_t grid_fee_amount() const;
+  void set_grid_fee_amount(::int64_t value);
+
+  private:
+  ::int64_t _internal_grid_fee_amount() const;
+  void _internal_set_grid_fee_amount(::int64_t value);
+
+  public:
   // bool already_settled = 6 [json_name = "alreadySettled"];
   void clear_already_settled() ;
   [[nodiscard]] bool already_settled() const;
@@ -443,7 +454,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeResponse final : public 
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<3, 6,
+      ::google::protobuf::internal::TcParseTable<3, 7,
                           0, 58,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
@@ -477,6 +488,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeResponse final : public 
     ::int64_t buyer_fee_;
     ::int64_t seller_fee_;
     ::int64_t buyer_released_remainder_;
+    ::int64_t grid_fee_amount_;
     bool already_settled_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
@@ -1290,6 +1302,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeRequest final : public :
     kExecutedAtFieldNumber = 9,
     kQtyWhFieldNumber = 6,
     kPricePerKwhFieldNumber = 7,
+    kGridFeePerKwhFieldNumber = 10,
     kBuyOrderFinalFieldNumber = 8,
   };
   // string trade_id = 1 [json_name = "tradeId"];
@@ -1403,6 +1416,16 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeRequest final : public :
   void _internal_set_price_per_kwh(::int64_t value);
 
   public:
+  // int64 grid_fee_per_kwh = 10 [json_name = "gridFeePerKwh"];
+  void clear_grid_fee_per_kwh() ;
+  [[nodiscard]] ::int64_t grid_fee_per_kwh() const;
+  void set_grid_fee_per_kwh(::int64_t value);
+
+  private:
+  ::int64_t _internal_grid_fee_per_kwh() const;
+  void _internal_set_grid_fee_per_kwh(::int64_t value);
+
+  public:
   // bool buy_order_final = 8 [json_name = "buyOrderFinal"];
   void clear_buy_order_final() ;
   [[nodiscard]] bool buy_order_final() const;
@@ -1417,7 +1440,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeRequest final : public :
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<4, 9,
+      ::google::protobuf::internal::TcParseTable<4, 10,
                           1, 112,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
@@ -1454,6 +1477,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED SettleTradeRequest final : public :
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE executed_at_;
     ::int64_t qty_wh_;
     ::int64_t price_per_kwh_;
+    ::int64_t grid_fee_per_kwh_;
     bool buy_order_final_;
     PROTOBUF_TSAN_DECLARE_MEMBER
   };
@@ -2659,7 +2683,7 @@ inline void SettleTradeRequest::_internal_set_price_per_kwh(::int64_t value) {
 inline void SettleTradeRequest::clear_buy_order_final() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.buy_order_final_ = false;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
 }
 inline bool SettleTradeRequest::buy_order_final() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.SettleTradeRequest.buy_order_final)
@@ -2667,7 +2691,7 @@ inline bool SettleTradeRequest::buy_order_final() const {
 }
 inline void SettleTradeRequest::set_buy_order_final(bool value) {
   _internal_set_buy_order_final(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000200U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.SettleTradeRequest.buy_order_final)
 }
 inline bool SettleTradeRequest::_internal_buy_order_final() const {
@@ -2770,6 +2794,30 @@ inline void SettleTradeRequest::set_allocated_executed_at(::google::protobuf::Ti
 
   _impl_.executed_at_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
   // @@protoc_insertion_point(field_set_allocated:gridx.billing.v1.SettleTradeRequest.executed_at)
+}
+
+// int64 grid_fee_per_kwh = 10 [json_name = "gridFeePerKwh"];
+inline void SettleTradeRequest::clear_grid_fee_per_kwh() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grid_fee_per_kwh_ = ::int64_t{0};
+  ClearHasBit(_impl_._has_bits_[0], 0x00000100U);
+}
+inline ::int64_t SettleTradeRequest::grid_fee_per_kwh() const {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.SettleTradeRequest.grid_fee_per_kwh)
+  return _internal_grid_fee_per_kwh();
+}
+inline void SettleTradeRequest::set_grid_fee_per_kwh(::int64_t value) {
+  _internal_set_grid_fee_per_kwh(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000100U);
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.SettleTradeRequest.grid_fee_per_kwh)
+}
+inline ::int64_t SettleTradeRequest::_internal_grid_fee_per_kwh() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grid_fee_per_kwh_;
+}
+inline void SettleTradeRequest::_internal_set_grid_fee_per_kwh(::int64_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grid_fee_per_kwh_ = value;
 }
 
 // -------------------------------------------------------------------
@@ -2940,7 +2988,7 @@ inline void SettleTradeResponse::_internal_set_buyer_released_remainder(::int64_
 inline void SettleTradeResponse::clear_already_settled() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.already_settled_ = false;
-  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000040U);
 }
 inline bool SettleTradeResponse::already_settled() const {
   // @@protoc_insertion_point(field_get:gridx.billing.v1.SettleTradeResponse.already_settled)
@@ -2948,7 +2996,7 @@ inline bool SettleTradeResponse::already_settled() const {
 }
 inline void SettleTradeResponse::set_already_settled(bool value) {
   _internal_set_already_settled(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000040U);
   // @@protoc_insertion_point(field_set:gridx.billing.v1.SettleTradeResponse.already_settled)
 }
 inline bool SettleTradeResponse::_internal_already_settled() const {
@@ -2958,6 +3006,30 @@ inline bool SettleTradeResponse::_internal_already_settled() const {
 inline void SettleTradeResponse::_internal_set_already_settled(bool value) {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.already_settled_ = value;
+}
+
+// int64 grid_fee_amount = 7 [json_name = "gridFeeAmount"];
+inline void SettleTradeResponse::clear_grid_fee_amount() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grid_fee_amount_ = ::int64_t{0};
+  ClearHasBit(_impl_._has_bits_[0], 0x00000020U);
+}
+inline ::int64_t SettleTradeResponse::grid_fee_amount() const {
+  // @@protoc_insertion_point(field_get:gridx.billing.v1.SettleTradeResponse.grid_fee_amount)
+  return _internal_grid_fee_amount();
+}
+inline void SettleTradeResponse::set_grid_fee_amount(::int64_t value) {
+  _internal_set_grid_fee_amount(value);
+  SetHasBit(_impl_._has_bits_[0], 0x00000020U);
+  // @@protoc_insertion_point(field_set:gridx.billing.v1.SettleTradeResponse.grid_fee_amount)
+}
+inline ::int64_t SettleTradeResponse::_internal_grid_fee_amount() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  return _impl_.grid_fee_amount_;
+}
+inline void SettleTradeResponse::_internal_set_grid_fee_amount(::int64_t value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  _impl_.grid_fee_amount_ = value;
 }
 
 #ifdef __GNUC__
