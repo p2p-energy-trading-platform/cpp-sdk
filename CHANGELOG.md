@@ -194,3 +194,7 @@ Generated from p2p-energy-trading-platform/protobuf@v2.5.0.
 ## v2.5.1
 
 Generated from p2p-energy-trading-platform/protobuf@v2.5.1.
+
+## v2.6.0
+
+Generated from p2p-energy-trading-platform/protobuf@v2.6.0.

@@ -239,6 +239,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
     kSellOrderIdFieldNumber = 19,
     kTradeIdFieldNumber = 20,
     kExecutedAtFieldNumber = 13,
+    kDeliverySlotStartFieldNumber = 21,
     kExecutionPriceFieldNumber = 9,
     kGridFeePerKwhFieldNumber = 10,
     kQuantityFieldNumber = 11,
@@ -380,6 +381,22 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
   ::google::protobuf::Timestamp* PROTOBUF_NONNULL _internal_mutable_executed_at();
 
   public:
+  // .google.protobuf.Timestamp delivery_slot_start = 21 [json_name = "deliverySlotStart"];
+  [[nodiscard]] bool has_delivery_slot_start()
+      const;
+  void clear_delivery_slot_start() ;
+  [[nodiscard]] const ::google::protobuf::Timestamp& delivery_slot_start() const;
+  [[nodiscard]] ::google::protobuf::Timestamp* PROTOBUF_NULLABLE release_delivery_slot_start();
+  ::google::protobuf::Timestamp* PROTOBUF_NONNULL mutable_delivery_slot_start();
+  void set_allocated_delivery_slot_start(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value);
+  void unsafe_arena_set_allocated_delivery_slot_start(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value);
+  ::google::protobuf::Timestamp* PROTOBUF_NULLABLE unsafe_arena_release_delivery_slot_start();
+
+  private:
+  const ::google::protobuf::Timestamp& _internal_delivery_slot_start() const;
+  ::google::protobuf::Timestamp* PROTOBUF_NONNULL _internal_mutable_delivery_slot_start();
+
+  public:
   // int64 execution_price = 9 [json_name = "executionPrice"];
   void clear_execution_price() ;
   [[nodiscard]] ::int64_t execution_price() const;
@@ -424,8 +441,8 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
  private:
   class _Internal;
   using ParseTableT_ =
-      ::google::protobuf::internal::TcParseTable<4, 13,
-                          1, 140,
+      ::google::protobuf::internal::TcParseTable<4, 14,
+                          2, 140,
                           2>;
   static constexpr ParseTableT_ InternalGenerateParseTable_(
       const ::google::protobuf::internal::ClassData* PROTOBUF_NONNULL class_data);
@@ -462,6 +479,7 @@ class  PROTOBUF_FUTURE_ADD_EARLY_WARN_UNUSED TradeExecuted final : public ::goog
     ::google::protobuf::internal::ArenaStringPtr sell_order_id_;
     ::google::protobuf::internal::ArenaStringPtr trade_id_;
     ::google::protobuf::Timestamp* PROTOBUF_NULLABLE executed_at_;
+    ::google::protobuf::Timestamp* PROTOBUF_NULLABLE delivery_slot_start_;
     ::int64_t execution_price_;
     ::int64_t grid_fee_per_kwh_;
     ::int64_t quantity_;
@@ -684,7 +702,7 @@ inline void TradeExecuted::set_allocated_seller_user_id(::std::string* PROTOBUF_
 inline void TradeExecuted::clear_execution_price() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.execution_price_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000400U);
 }
 inline ::int64_t TradeExecuted::execution_price() const {
   // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.execution_price)
@@ -692,7 +710,7 @@ inline ::int64_t TradeExecuted::execution_price() const {
 }
 inline void TradeExecuted::set_execution_price(::int64_t value) {
   _internal_set_execution_price(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000200U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000400U);
   // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.execution_price)
 }
 inline ::int64_t TradeExecuted::_internal_execution_price() const {
@@ -708,7 +726,7 @@ inline void TradeExecuted::_internal_set_execution_price(::int64_t value) {
 inline void TradeExecuted::clear_grid_fee_per_kwh() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.grid_fee_per_kwh_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000400U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00000800U);
 }
 inline ::int64_t TradeExecuted::grid_fee_per_kwh() const {
   // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.grid_fee_per_kwh)
@@ -716,7 +734,7 @@ inline ::int64_t TradeExecuted::grid_fee_per_kwh() const {
 }
 inline void TradeExecuted::set_grid_fee_per_kwh(::int64_t value) {
   _internal_set_grid_fee_per_kwh(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000400U);
+  SetHasBit(_impl_._has_bits_[0], 0x00000800U);
   // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.grid_fee_per_kwh)
 }
 inline ::int64_t TradeExecuted::_internal_grid_fee_per_kwh() const {
@@ -732,7 +750,7 @@ inline void TradeExecuted::_internal_set_grid_fee_per_kwh(::int64_t value) {
 inline void TradeExecuted::clear_quantity() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.quantity_ = ::int64_t{0};
-  ClearHasBit(_impl_._has_bits_[0], 0x00000800U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00001000U);
 }
 inline ::int64_t TradeExecuted::quantity() const {
   // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.quantity)
@@ -740,7 +758,7 @@ inline ::int64_t TradeExecuted::quantity() const {
 }
 inline void TradeExecuted::set_quantity(::int64_t value) {
   _internal_set_quantity(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00000800U);
+  SetHasBit(_impl_._has_bits_[0], 0x00001000U);
   // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.quantity)
 }
 inline ::int64_t TradeExecuted::_internal_quantity() const {
@@ -756,7 +774,7 @@ inline void TradeExecuted::_internal_set_quantity(::int64_t value) {
 inline void TradeExecuted::clear_grid_rule_version() {
   ::google::protobuf::internal::TSanWrite(&_impl_);
   _impl_.grid_rule_version_ = 0u;
-  ClearHasBit(_impl_._has_bits_[0], 0x00001000U);
+  ClearHasBit(_impl_._has_bits_[0], 0x00002000U);
 }
 inline ::uint32_t TradeExecuted::grid_rule_version() const {
   // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.grid_rule_version)
@@ -764,7 +782,7 @@ inline ::uint32_t TradeExecuted::grid_rule_version() const {
 }
 inline void TradeExecuted::set_grid_rule_version(::uint32_t value) {
   _internal_set_grid_rule_version(value);
-  SetHasBit(_impl_._has_bits_[0], 0x00001000U);
+  SetHasBit(_impl_._has_bits_[0], 0x00002000U);
   // @@protoc_insertion_point(field_set:gridx.trade.v1.TradeExecuted.grid_rule_version)
 }
 inline ::uint32_t TradeExecuted::_internal_grid_rule_version() const {
@@ -1187,6 +1205,99 @@ inline void TradeExecuted::set_allocated_trade_id(::std::string* PROTOBUF_NULLAB
     _impl_.trade_id_.Set("", GetArena());
   }
   // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.trade_id)
+}
+
+// .google.protobuf.Timestamp delivery_slot_start = 21 [json_name = "deliverySlotStart"];
+inline bool TradeExecuted::has_delivery_slot_start() const {
+  bool value = CheckHasBit(_impl_._has_bits_[0], 0x00000200U);
+  PROTOBUF_ASSUME(!value || _impl_.delivery_slot_start_ != nullptr);
+  return value;
+}
+inline const ::google::protobuf::Timestamp& TradeExecuted::_internal_delivery_slot_start() const {
+  ::google::protobuf::internal::TSanRead(&_impl_);
+  const ::google::protobuf::Timestamp* p = _impl_.delivery_slot_start_;
+  return p != nullptr ? *p : *::google::protobuf::internal::MessageGlobalsBase::ToDefaultInstance<::google::protobuf::Timestamp>(&::google::protobuf::Timestamp_globals_);
+}
+inline const ::google::protobuf::Timestamp& TradeExecuted::delivery_slot_start() const ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  // @@protoc_insertion_point(field_get:gridx.trade.v1.TradeExecuted.delivery_slot_start)
+  return _internal_delivery_slot_start();
+}
+inline void TradeExecuted::unsafe_arena_set_allocated_delivery_slot_start(
+    ::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (GetArena() == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.delivery_slot_start_);
+  }
+  _impl_.delivery_slot_start_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  if (value != nullptr) {
+    SetHasBit(_impl_._has_bits_[0], 0x00000200U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+  }
+  // @@protoc_insertion_point(field_unsafe_arena_set_allocated:gridx.trade.v1.TradeExecuted.delivery_slot_start)
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE TradeExecuted::release_delivery_slot_start() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+  ::google::protobuf::Timestamp* released = _impl_.delivery_slot_start_;
+  _impl_.delivery_slot_start_ = nullptr;
+  if (::google::protobuf::internal::DebugHardenForceCopyInRelease()) {
+    auto* old = reinterpret_cast<::google::protobuf::MessageLite*>(released);
+    released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    if (GetArena() == nullptr) {
+      delete old;
+    }
+  } else {
+    if (GetArena() != nullptr) {
+      released = ::google::protobuf::internal::DuplicateIfNonNull(released);
+    }
+  }
+  return released;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NULLABLE TradeExecuted::unsafe_arena_release_delivery_slot_start() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  // @@protoc_insertion_point(field_release:gridx.trade.v1.TradeExecuted.delivery_slot_start)
+
+  ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+  ::google::protobuf::Timestamp* temp = _impl_.delivery_slot_start_;
+  _impl_.delivery_slot_start_ = nullptr;
+  return temp;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL TradeExecuted::_internal_mutable_delivery_slot_start() {
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (_impl_.delivery_slot_start_ == nullptr) {
+    auto* p = ::google::protobuf::Message::DefaultConstruct<::google::protobuf::Timestamp>(GetArena());
+    _impl_.delivery_slot_start_ = reinterpret_cast<::google::protobuf::Timestamp*>(p);
+  }
+  return _impl_.delivery_slot_start_;
+}
+inline ::google::protobuf::Timestamp* PROTOBUF_NONNULL TradeExecuted::mutable_delivery_slot_start()
+    ABSL_ATTRIBUTE_LIFETIME_BOUND {
+  SetHasBit(_impl_._has_bits_[0], 0x00000200U);
+  ::google::protobuf::Timestamp* _msg = _internal_mutable_delivery_slot_start();
+  // @@protoc_insertion_point(field_mutable:gridx.trade.v1.TradeExecuted.delivery_slot_start)
+  return _msg;
+}
+inline void TradeExecuted::set_allocated_delivery_slot_start(::google::protobuf::Timestamp* PROTOBUF_NULLABLE value) {
+  ::google::protobuf::Arena* message_arena = GetArena();
+  ::google::protobuf::internal::TSanWrite(&_impl_);
+  if (message_arena == nullptr) {
+    delete reinterpret_cast<::google::protobuf::MessageLite*>(_impl_.delivery_slot_start_);
+  }
+
+  if (value != nullptr) {
+    ::google::protobuf::Arena* submessage_arena = reinterpret_cast<::google::protobuf::Message*>(value)->GetArena();
+    if (message_arena != submessage_arena) {
+      value = ::google::protobuf::internal::GetOwnedMessage(message_arena, value, submessage_arena);
+    }
+    SetHasBit(_impl_._has_bits_[0], 0x00000200U);
+  } else {
+    ClearHasBit(_impl_._has_bits_[0], 0x00000200U);
+  }
+
+  _impl_.delivery_slot_start_ = reinterpret_cast<::google::protobuf::Timestamp*>(value);
+  // @@protoc_insertion_point(field_set_allocated:gridx.trade.v1.TradeExecuted.delivery_slot_start)
 }
 
 #ifdef __GNUC__
